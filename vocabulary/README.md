@@ -48,7 +48,7 @@ D:\Python314\python.exe export_wordlist.py
 
 ## 每日上限
 
-`new.perDay` 15, `rev.perDay` 200, 在 Anki 里点牌组右侧齿轮改. 脚本一律不写这张表: 早先 `set_limits` 每次重跑都把 30 盖回来, 已删.
+每日新卡与复习上限归 Anki 牌组选项面板, 改成多少就是多少, 脚本不读不写. 早先 `set_limits` 每次重跑都改写新卡数, 已删除; 重跑 `anki_deck.py` 只补卡和暂停前 150 词, 不碰上限.
 
 ## 文件
 

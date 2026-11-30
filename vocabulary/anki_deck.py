@@ -11,7 +11,8 @@ from anki.collection import Collection
 ROOT = Path(__file__).resolve().parent
 TSV = ROOT / "ngsl_nawl.tsv"
 COLL = r"C:\Users\wenje\AppData\Roaming\Anki2\账户 1\collection.anki2"
-DECK = "NGSL+NAWL"
+DECK = "en"
+NOTETYPE = "en"
 FIELDS = ["Word", "Answer", "Chinese"]
 
 CSS = """.card {
@@ -33,9 +34,9 @@ AFORMAT = "{{FrontSide}}<hr id=answer>{{Answer}}{{hint:Chinese}}"
 
 def ensure_notetype(col):
   mm = col.models
-  nt = mm.by_name(DECK)
+  nt = mm.by_name(NOTETYPE)
   if not nt:
-    nt = mm.new(DECK)
+    nt = mm.new(NOTETYPE)
     for name in FIELDS:
       mm.add_field(nt, mm.new_field(name))
     mm.add_template(nt, mm.new_template("Card 1"))
@@ -43,12 +44,12 @@ def ensure_notetype(col):
   for name in FIELDS:
     if name not in have:
       mm.add_field(nt, mm.new_field(name))
-  nt = mm.by_name(DECK)
+  nt = mm.by_name(NOTETYPE)
   nt["tmpls"][0]["qfmt"] = QFORMAT
   nt["tmpls"][0]["afmt"] = AFORMAT
   nt["css"] = CSS
   mm.update(nt)
-  return mm.by_name(DECK)
+  return mm.by_name(NOTETYPE)
 
 
 def ensure_deck(col):
@@ -67,19 +68,6 @@ def read_tsv():
         yield row[0], row[1], row[2], row[3]
       elif len(row) == 3:
         yield row[0], row[1], "", row[2]
-
-
-def suspend_common(col, limit=150):
-  path = ROOT / "data" / "NGSL_12_stats.csv"
-  with open(path, encoding="utf-8-sig", newline="") as f:
-    target = {r["Lemma"].strip().lower() for r in csv.DictReader(f)
-              if int(r["SFI Rank"]) <= limit}
-  cids = []
-  for nid in col.find_notes(f'deck:"{DECK}"'):
-    if col.get_note(nid)["Word"].strip().lower() in target:
-      cids.extend(col.find_cards(f"nid:{nid}"))
-  col.sched.suspend_cards(cids)
-  print(f"SUSPENDED {len(cids)} common words")
 
 
 def main():
@@ -106,7 +94,6 @@ def main():
     added += 1
     if added % 500 == 0:
       print(f"...{added}", flush=True)
-  suspend_common(col)
   cards = col.find_cards(f'deck:"{DECK}"')
   notes = col.find_notes(f'deck:"{DECK}"')
   print(f"ADDED {added}  SKIPPED {skipped}  CARDS {len(cards)}  NOTES {len(notes)}")

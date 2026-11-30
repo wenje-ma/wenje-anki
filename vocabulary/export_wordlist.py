@@ -3,8 +3,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SRC = ROOT / "ngsl_nawl.tsv"
-OUT = ROOT / "wordlist.txt"
+SRCS = [(ROOT / "ngsl_nawl.tsv", ROOT / "wordlist.txt"),
+        (ROOT / "extension.tsv", ROOT / "wordlist_ext.txt")]
 
 PH = re.compile(r'<div class="ph">(.*?)</div>')
 TAG = re.compile(r"<[^>]+>")
@@ -28,11 +28,11 @@ def clean_cn(cn):
   return "; ".join(uniq[:4])
 
 
-def load():
+def load(src):
   rows = []
-  with open(SRC, encoding="utf-8", newline="") as f:
+  with open(src, encoding="utf-8", newline="") as f:
     for row in csv.reader(f, delimiter="\t"):
-      if len(row) < 4:
+      if len(row) < 3:
         continue
       m = PH.search(row[1])
       phon = TAG.sub("", m.group(1)).strip() if m else ""
@@ -41,9 +41,14 @@ def load():
 
 
 def main():
-  rows = load()
+  for src, out in SRCS:
+    rows = load(src)
+    write(rows, out)
+
+
+def write(rows, out):
   width = len(str(len(rows)))
-  with open(OUT, "w", encoding="utf-8", newline="") as f:
+  with open(out, "w", encoding="utf-8", newline="") as f:
     for i, r in enumerate(rows, 1):
       parts = [str(i).rjust(width), r["word"]]
       if r["phon"]:
@@ -51,7 +56,7 @@ def main():
       if r["cn"]:
         parts.append(r["cn"])
       f.write("  ".join(parts) + "\n")
-  print(f"{len(rows)} words -> {OUT}")
+  print(f"{len(rows)} words -> {out}")
 
 
 if __name__ == "__main__":

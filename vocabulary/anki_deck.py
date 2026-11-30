@@ -60,14 +60,6 @@ def ensure_deck(col):
   return int(res.id) if hasattr(res, "id") else int(res)
 
 
-def set_limits(col, did):
-  d = col.decks
-  conf = d.config_dict_for_deck_id(did)
-  conf["new"]["perDay"] = 30
-  conf["rev"]["perDay"] = 200
-  d.update_config(conf)
-
-
 def read_tsv():
   with open(TSV, encoding="utf-8", newline="") as f:
     for row in csv.reader(f, delimiter="\t"):
@@ -94,7 +86,6 @@ def main():
   col = Collection(COLL)
   nt = ensure_notetype(col)
   did = ensure_deck(col)
-  set_limits(col, did)
   existing = set()
   for nid in col.find_notes(f'deck:"{DECK}"'):
     existing.add(col.get_note(nid)["Word"].strip().lower())

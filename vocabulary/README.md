@@ -38,7 +38,7 @@ Py_Main(2, @('python', 'D:\wenje-ma\wenje-anki\vocabulary\anki_deck.py'))
 
 在 `D:\Anki` 目录下跑系统 Python 3.14 会被同目录 `python313.dll` 劫持, `sqlite3` 直接 ImportError, 跑普通脚本前先 cd 到本目录.
 
-`anki_deck.py` 一并做四件事: 建 note type (Word, Answer, Chinese) 与牌组, 按 `ngsl_nawl.tsv` 补卡 (已存在的跳过), 设每日上限, 暂停 NGSL 频次前 150 的功能词.
+`anki_deck.py` 一并做三件事: 建 note type (Word, Answer, Chinese) 与牌组, 按 `ngsl_nawl.tsv` 补卡 (已存在的跳过), 暂停 NGSL 频次前 150 的功能词. 每日上限脚本不碰, 归 Anki 选项面板管.
 
 通读清单由 tsv 重出:
 
@@ -48,7 +48,7 @@ D:\Python314\python.exe export_wordlist.py
 
 ## 每日上限
 
-牌组配置 `new.perDay` 30, `rev.perDay` 200. 改上限: Anki 里点牌组右侧齿轮, 或改 `anki_deck.py` 的 `set_limits`.
+`new.perDay` 15, `rev.perDay` 200, 在 Anki 里点牌组右侧齿轮改. 脚本一律不写这张表: 早先 `set_limits` 每次重跑都把 30 盖回来, 已删.
 
 ## 文件
 
@@ -56,7 +56,7 @@ D:\Python314\python.exe export_wordlist.py
 | --- | --- |
 | `wordlist.txt` | 通读与筛词清单 |
 | `ngsl_nawl.tsv` | 全部卡片数据, 牌组的唯一来源 |
-| `anki_deck.py` | 建牌组, 灌卡, 设上限, 暂停前 150 词 |
+| `anki_deck.py` | 建牌组, 灌卡, 暂停前 150 词 |
 | `export_wordlist.py` | tsv 导出通读清单 |
 | `data/` | 官网原始词表与学习者释义 |
 

@@ -14,9 +14,6 @@ def clean_cn(cn):
   cn = cn.replace("<br>", "; ").replace("<br/>", "; ")
   cn = TAG.sub("", cn)
   cn = cn.replace("\\r", " ").replace("\\n", " ")
-  cut = cn.find("[")
-  if cut > 0:
-    cn = cn[:cut]
   parts = [x.strip(" .;,") for x in cn.split(";")]
   parts = [x for x in parts if x]
   seen, uniq = set(), []

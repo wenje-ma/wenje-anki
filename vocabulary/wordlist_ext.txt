@@ -112,7 +112,7 @@
  112  electrical  /i'lektrikәl/  a. 电的, 有关电的
  113  drill  /dril/  n. 钻孔机, 钻子, 播种机, 粗斜纹布; v. 训练, 钻孔
  114  headline  /'hedlain/  n. 大标题, 新闻摘要; vt. 为...做标题, 写标题
- 115  deputy  /'depjuti/  n. 副手，代理人
+ 115  deputy  /'depjuti/  n. 副手, 代理人
  116  parliament  /'pɑ:lәmәnt/  n. 国会, 议会
  117  commander  /kә'mɑ:ndә/  n. 司令官, 指挥官
  118  patch  /pætʃ/  n. 片, 补缀, 碎片, 斑, 傻瓜; vt. 补缀, 掩饰, 拼凑, 平息
@@ -272,7 +272,7 @@
  272  spoil  /spɒil/  n. 战利品, 赃物, 奖品, 变质, 次品; vt. 损坏, 破坏, 溺爱; vi. 腐坏, 掠夺
  273  sunny  /'sʌni/  a. 阳光充足的, 乐观的, 快乐的, 像太阳的
  274  medieval  /.medi'i:vl/  a. 中古的, 中世纪的
- 275  nightmare  /'naitmєә/  n. 梦魇, 恶梦, 可怕的事物(或情景、人物)
+ 275  nightmare  /'naitmєә/  n. 梦魇, 恶梦, 可怕的事物(或情景, 人物)
  276  retailer  /'ri:teilә/  n. 零售商人, 传播的人
  277  accommodate  /ә'kɒmәdeit/  vt. 使适应, 调和, 通融, 容纳, 向...提供; vi. 适应
  278  blast  /blæst/  n. 一阵风, 爆炸, 枯萎病; vt. 炸, 使枯萎; vi. 炸, 猛攻, 猛烈抨击, 枯萎
@@ -421,7 +421,7 @@
  421  caution  /'kɒ:ʃәn/  n. 小心, 慎重, 警示; vt. 警告
  422  adoption  /ә'dɒpʃәn/  n. 采用, 采纳, 收养
  423  prevention  /pri'venʃәn/  n. 阻止, 妨碍, 预防
- 424  dip  /dip/  v. 浸, 降下, 把(手、勺等)伸入, 舀取; n. 浸, 涉猎
+ 424  dip  /dip/  v. 浸, 降下, 把(手, 勺等)伸入, 舀取; n. 浸, 涉猎
  425  patent  /'pætnt. 'peitnt/  n. 专利权, 许可证, 执照, 专利品, 素质; a. 专利的, 特许的, 显著的, 新奇的; vt. 取得...的专利权, 请准专利
  426  exploration  /.eksplә'reiʃәn/  n. 探险, 踏勘, 探测
  427  honestly  /'ɒnistli/  adv. 真诚地, 公正地
@@ -503,10 +503,10 @@
  503  blanket  /'blæŋkit/  n. 毛毯, 毯子; vt. 掩盖, 覆盖; a. 总共的
  504  institute  /'institju:t/  n. 学会, 学院, 协会; vt. 创立, 开始, 制定, 任命
  505  confirmation  /.kɒnfә'meiʃәn/  n. 证实, 证明, 批准, 确认
- 506  desperately  /'despәrәtli/  adv. 拼命地；绝望地；极度地
+ 506  desperately  /'despәrәtli/  adv. 拼命地; 绝望地; 极度地
  507  bold  /bәuld/  a. 大胆的; n. 粗体
  508  genre  /'ʒɒŋrә/  n. 类型, 流派
- 509  receiver  /ri'si:vә/  n. 接收器；接受者；收信机；收款员, 接待者
+ 509  receiver  /ri'si:vә/  n. 接收器; 接受者; 收信机; 收款员, 接待者
  510  legislative  /'ledʒislәtiv/  n. 立法机构; a. 立法的, 有立法权的
  511  mandate  /'mændeit/  n. 命令, 指令, 要求; vt. 委任统治
  512  mud  /mʌd/  n. 泥, 诽谤; vt. 弄脏
@@ -708,7 +708,7 @@
  708  whistle  /'hwisl/  n. 口哨, 汽笛, 啸啸声, 口哨声; vi. 吹口哨, 鸣汽笛, 发嘘嘘声; vt. 用口哨或吹哨传意, 用口哨演奏
  709  cute  /kju:t/  a. 可爱的, 聪明的, 伶俐的
  710  presidency  /'prezidәnsi/  n. 总统职权, 总裁职位
- 711  reign  /rein/  v. 为王，为君；当政；统治; n. 为王，为君；当政；统治
+ 711  reign  /rein/  v. 为王, 为君; 当政; 统治; n. 为王, 为君
  712  seemingly  /'si:miŋli/  adv. 看来似乎, 表面上看来
  713  pond  /pɒnd/  n. 池塘; v. 筑成池塘
  714  poorly  /'puәli/  adv. 贫穷地, 不充分地, 贫乏地; a. 身体不舒服的
@@ -752,7 +752,7 @@
  752  despair  /di'spєә/  n. 绝望, 失望; vi. 绝望
  753  interim  /'intәrim/  a. 暂时的, 临时的, 间歇的; n. 过渡时期
  754  cheque  /tʃek/  n. 支票
- 755  workforce  n. 劳动力；工人总数, 职工总数
+ 755  workforce  n. 劳动力; 工人总数, 职工总数
  756  forthcoming  /'fɒ:θ'kʌmɑŋ/  a. 即将来临的; n. 来临
  757  deploy  /di'plɒi/  v. 展开, 配置
  758  contemplate  /'kɒntempleit/  vt. 注视, 沉思, 盘算; vi. 冥思苦想
@@ -878,12 +878,12 @@
  878  warranty  /'wɒ:rәnti/  n. 正当理由, 授权, 担保, 保证, 根据
  879  curse  /kә:s/  n. 咒骂, 诅咒; vt. 诅咒, 咒骂
  880  haul  /hɒ:l/  n. 用力拖拉, 拖运, 强拉, 捕获量, 拖运距离; vi. 拖, 拉, 改变方向, 改变主意; vt. 拖拉, 拖运
- 881  miserable  /'mizәrәbl/  a. 悲惨的；痛苦的；卑鄙的
+ 881  miserable  /'mizәrәbl/  a. 悲惨的; 痛苦的; 卑鄙的
  882  memo  /'memәu/  n. 备忘录
  883  elbow  /'elbәu/  n. 手肘, 弯头, 扶手; v. 用手肘推开, 推挤
  884  coastal  /'kәustәl/  a. 海岸的, 沿海的, 沿岸的
  885  ferry  /'feri/  n. 渡船, 渡口
- 886  privately  adv. 秘密地；私下地
+ 886  privately  adv. 秘密地; 私下地
  887  utterly  /'ʌtәli/  adv. 完全地, 全然, 绝对
  888  lyric  /'lirik/  n. 抒情诗, 歌词; a. 抒情的
  889  earthquake  /'ә:θkweik/  n. 地震
@@ -926,7 +926,7 @@
  926  shrug  /ʃrʌg/  n. 耸肩; v. 耸肩
  927  aboard  /ә'bɒ:d/  adv. 在船上, 在火车上, 在飞机上; prep. 在...之上
  928  tidy  /'taidi/  n. 椅子的背罩, 装杂物的容器; a. 整齐的, 有条理的; vt. 弄整齐, 收拾, 整理; vi. 整理, 收拾
- 929  auto  /'ɒ:tәu/  n. 汽车; pref. 表示"自己"、"本身", 表示"自己的", 表示"自动的"
+ 929  auto  /'ɒ:tәu/  n. 汽车; pref. 表示"自己", "本身", 表示"自己的", 表示"自动的"
  930  deadly  /'dedli/  a. 致命的, 致死的; adv. 非常, 如死一般地
  931  interactive  /,intәr'æktiv/  a. 相互作用的, 相互影响的
  932  supportive  /sә'pɔ:tiv/  a. 支撑, 支承, 资助, 赞助, 支援, 经受, 忍受, 扶养, 证实, 鼓励, 维持, 伴奏
@@ -940,7 +940,7 @@
  940  uncover  /.ʌn'kʌvә/  vt. 揭露, 揭开, 暴露, 脱帽致敬; vi. 脱帽致敬, 揭去盖子
  941  banker  /'bæŋkә/  n. 银行家, 庄家
  942  continually  /kәn'tinjuәli/  adv. 不断地, 频繁地
- 943  relevance  /'relivәns/  n. 中肯；关联；相关性
+ 943  relevance  /'relivәns/  n. 中肯; 关联; 相关性
  944  socialist  /'sәuʃәlist/  n. 社会主义者, 社会党党员
  945  unfold  /.ʌn'fәuld/  vt. 展开, 打开, 披露, 开展, 挑明; vi. 伸展, 开花, 呈现
  946  racism  /'reisizm/  n. 种族主义, 种族偏见
@@ -981,7 +981,7 @@
  981  buzz  /bʌz/  n. 嗡嗡声, 流言; vi. 发出嗡嗡声, 说闲话; vt. 使嗡嗡叫, 散布
  982  rental  /'rentl/  n. 租费, 租金收入; a. 租赁的, 收取租金的
  983  shatter  /'ʃætә/  n. 碎片, 粉碎, 落叶, 喷洒; vt. 打碎, 使散开, 粉碎, 破坏; vi. 粉碎, 损坏, 脱落
- 984  batter  /'bætә/  v. 连续猛打（尤其指妇女），猛击; n. 面糊（食物），击球员，打击手
+ 984  batter  /'bætә/  v. 连续猛打 (尤其指妇女) , 猛击; n. 面糊 (食物) , 击球员, 打击手
  985  olive  /'ɒliv/  n. 橄榄, 橄榄树, 橄榄色, 橄榄枝; a. 黄绿色的, 黄褐色的, 橄榄色的
  986  irritate  /'iriteit/  vt. 激怒, 使发怒, 使兴奋, 使发炎; vi. 引起不快
  987  passport  /'pæspɒ:t/  n. 护照, 手段, 通行证
@@ -1008,7 +1008,7 @@
 1008  additionally  adv. 另外, 此外
 1009  inherent  /in'hiәrәnt/  a. 固有的, 与生俱来的
 1010  soak  /sәuk/  n. 浸, 湿透, 大雨; vt. 使上下湿透, 浸, 吸入, 吸收, 浸洗掉; vi. 浸泡, 渗透
-1011  financially  adv. 金融上；财政上
+1011  financially  adv. 金融上; 财政上
 1012  erect  /i'rekt/  a. 直立的, 竖立的, 笔直的; vt. 使竖立, 使直立, 树立, 建立; vi. 勃起
 1013  pipeline  /'paiplain/  n. 管道, 传递途径
 1014  forge  /fɒ:dʒ/  n. 熔炉, 铁工厂; vt. 打制, 锻造, 伪造; vi. 锻造, 伪造
@@ -1037,7 +1037,7 @@
 1037  flu  /flu:/  n. 流感, 流行性感冒
 1038  evidently  /'evidәntli/  adv. 明显地, 根据现有证据来看
 1039  pavement  /'peivmәnt/  n. 路面, 人行道, 铺面路, 铺路材料
-1040  calorie  /'kælәri/  n. 卡路里（热量单位）
+1040  calorie  /'kælәri/  n. 卡路里 (热量单位)
 1041  bust  /bʌst/  n. 半身像, 胸部, 失败, 殴打; vt. 使爆裂, 使破产; vi. 爆裂, 破产
 1042  pine  /pain/  n. 松树, 松木; vi. 消瘦, 憔悴, 痛苦, 怀念, 渴望
 1043  wit  /wit/  n. 机智, 智力, 头脑, 理智, 妙语, 机智的人
@@ -1101,9 +1101,9 @@
 1101  bomber  /'bɒmә/  n. 轰炸机, 投弹手
 1102  incur  /in'kә:/  vt. 招致, 蒙受, 遭遇
 1103  hunter  /'hʌntә/  n. 猎人, 猎犬, 追求者
-1104  confrontation  /.kɔnfrʌn'teiʃәn/  n. 对抗；对质；面对
+1104  confrontation  /.kɔnfrʌn'teiʃәn/  n. 对抗; 对质; 面对
 1105  copyright  /'kɒpirait/  n. 版权, 著作权
-1106  genuinely  adv. 真诚地；诚实地
+1106  genuinely  adv. 真诚地; 诚实地
 1107  tailor  /'teilә/  n. 裁缝, 成衣匠; vt. 缝制, 制作, 使适应; vi. 做裁缝
 1108  franchise  /'fræntʃaiz/  n. 公民权, 特权, 特许经营权, 免赔额; vt. 给以特权, 给以...公民权
 1109  vet  /vet/  n. 兽医; vi. 当兽医; vt. 诊断, 检审
@@ -1186,7 +1186,7 @@
 1186  automobile  /'ɒ:tәmәbi:l/  n. 汽车
 1187  spit  /spit/  n. 唾液, 唾吐, 小雨, 炙叉, 一铲的深度; vt. 唾吐, 吐出, 降小雨, 用炙叉穿过; vi. 吐唾沫, 吐痰, 唾弃, 飘霏霏细雨
 1188  incorrect  /.inkә'rekt/  a. 不正确的
-1189  sexually  adv. 性别地；两性之间地
+1189  sexually  adv. 性别地; 两性之间地
 1190  slump  /slʌmp/  n. 暴跌, 垂头弯腰的姿态; vi. 猛然掉落, 陷入, 衰落(经济等)
 1191  quest  /kwest/  n. 探索, 寻求, 调查; v. 寻找, 找, 追寻猎物
 1192  rightly  /'raitli/  adv. 合适地, 正当地, 正确地
@@ -1195,7 +1195,7 @@
 1195  supper  /'sʌpә/  n. 晚餐
 1196  plague  /pleig/  n. 瘟疫, 天罚, 麻烦, 灾祸; vt. 折磨, 使苦恼, 使得灾祸
 1197  revenge  /ri'vendʒ/  n. 报仇, 复仇, 报复; vt. 报仇, 报复
-1198  euro  /'juәrәu/  n. 欧元（欧盟的统一货币单位）
+1198  euro  /'juәrәu/  n. 欧元 (欧盟的统一货币单位)
 1199  hurricane  /'hә:rikәn/  n. 飓风, 暴风, 暴风雨
 1200  breakthrough  /'breikθru:/  n. 突破
 1201  entail  /in'teil/  vt. 使成为必需, 需要, 使承担, 遗传给; n. 限定继承
@@ -1212,7 +1212,7 @@
 1212  skull  /skʌl/  n. 头盖骨, 头脑, 好学生
 1213  consistency  /kәn'sistәnsi/  n. 坚硬性, 黏稠度, 一致性
 1214  discard  /dis'kɑ:d/  vt. 丢弃, 抛弃; vi. 垫牌; n. 垫牌, 抛弃
-1215  cooperative  /kәu'ɔpәrәtiv/  a. 合作的；合作社的
+1215  cooperative  /kәu'ɔpәrәtiv/  a. 合作的; 合作社的
 1216  dam  /dæm/  n. 水坝, 障碍; v. 控制, 筑坝
 1217  weep  /wi:p/  n. 哭, 哭泣; vi. 哭泣, 流泪, 哀悼, 滴落; vt. 哭着使..., 悲叹, 滴下
 1218  lesbian  /'lezbiәn/  a. 女同性恋的; n. 女同性恋者
@@ -1251,7 +1251,7 @@
 1251  enact  /i'nækt/  vt. 制定法律, 扮演, 颁布
 1252  umbrella  /ʌm'brelә/  n. 伞, 雨伞, 保护伞; a. 伞的, 包罗万象的; vt. 用伞遮掩
 1253  distributor  /dis'tribjutә/  n. 分发者, 分布者, 散布者, 分配者, 销售者, 分配器, 配电盘, 自动拆版机
-1254  outsource  /aut'sɔ:s/  vt. 把…外包
+1254  outsource  /aut'sɔ:s/  vt. 把...外包
 1255  endanger  /in'deindʒә/  vt. 危及
 1256  midst  /midst/  n. 中间; prep. 在...中间
 1257  hockey  /'hɒki/  n. 冰球, 曲棍球
@@ -1532,7 +1532,7 @@
 1532  psychiatrist  /sai'kaiәtrist/  n. 精神病医生, 精神病学家
 1533  hood  /hud/  n. 头巾, 兜帽, 覆盖, 强盗; vt. 罩上, 覆盖
 1534  migrant  /'maigrәnt/  n. 候鸟, 移居者
-1535  homeowner  /'hәum.әunә/  n. 私房屋主；自己拥有住房者
+1535  homeowner  /'hәum.әunә/  n. 私房屋主; 自己拥有住房者
 1536  imagery  /'imidʒәri/  n. 肖像, 比喻, 雕刻
 1537  condom  /'kɒndәm/  n. 避孕套
 1538  litigation  /.liti'geiʃәn/  n. 诉讼, 起诉
@@ -1663,12 +1663,12 @@
 1663  facial  /'feiʃәl/  n. 美颜, 脸部按摩; a. 脸的, 表面的, 脸部用的
 1664  sunset  /'sʌnset/  n. 日落, 晚年
 1665  proponent  /prә'pәunәnt/  n. 建议者, 支持者
-1666  vietnamese  /'vjetnә'mi:z/  n. 越南人；越南语
+1666  vietnamese  /'vjetnә'mi:z/  n. 越南人; 越南语
 1667  gardener  /'gɑ:dәnә/  n. 园丁, 花匠, 园艺家
-1668  saudi  /'sajdi/  a. 沙乌地阿拉伯（人或语）的
+1668  saudi  /'sajdi/  a. 沙乌地阿拉伯 (人或语) 的
 1669  legitimacy  /li'dʒitimәsi/  n. 合法, 正统, 正当
 1670  intersection  /.intә'sekʃәn/  n. 交集, 十字路口, 交叉点
-1671  culturally  adv. 从文化角度, 文化意义上；在人文学方面
+1671  culturally  adv. 从文化角度, 文化意义上; 在人文学方面
 1672  reconciliation  /,rekәnsili'eiʃәn/  n. 和解, 和好, 复交, 调解, 调停, 和谐, 一致, 甘愿, 顺从
 1673  impairment  /im'peәmәnt/  n. 削弱, 减少, 损害, 损伤, 危害
 1674  foolish  /'fu:liʃ/  a. 愚蠢的, 傻的
@@ -1727,7 +1727,7 @@
 1727  fishery  /'fiʃәri/  n. 渔业
 1728  cosmic  /'kɒzmik/  a. 宇宙的, 宇宙航行的, 无限的, 有秩序的
 1729  ponder  /'pɒndә/  v. 沉思, 考虑
-1730  sanctuary  /'sæŋktʃuәri/  n. 圣所(指教堂、寺院等), 耶路撒冷的神殿, 避难所
+1730  sanctuary  /'sæŋktʃuәri/  n. 圣所(指教堂, 寺院等), 耶路撒冷的神殿, 避难所
 1731  denounce  /di'nauns/  vt. 告发, 抨击, 谴责
 1732  stool  /stu:l/  n. 凳子, 大便, 粪便, 厕所; vi. 长新枝; vt. 引诱, 诱捕
 1733  credible  /'kredәbl/  a. 可信的, 可靠的
@@ -1886,13 +1886,13 @@
 1886  awesome  /'ɒ:sәm/  a. 引起敬畏的, 可怕的
 1887  fictional  /'fikʃәnl/  a. 虚构的, 编造的, 小说式的
 1888  bait  /beit/  n. 饵; vt. 以饵引诱, 欺负; vi. 中途休息
-1889  subscale  /'sʌb,skeil/  内部
+1889  subscale  /'sʌb,skeil/  内部[扩散]氧化物
 1890  reef  /ri:f/  n. 暗礁, 礁, 缩帆; v. 缩(帆)
 1891  oath  /әuθ/  n. 誓约, 誓言, 咒骂
 1892  embargo  /im'bɑ:gәu/  n. 封港令, 禁运; vt. 禁止出入港口, 禁运
 1893  implant  /im'plɑ:nt/  vt. 深植, 灌输, 嵌入; n. 植入物, 植入管
 1894  nephew  /'nefju:/  n. 侄子, 外甥
-1895  vintage  /'vintidʒ/  n. 酒, 葡萄收获(期、量), 酿酒; v. 采葡萄; a. 佳酿的, 古典的, 老式的
+1895  vintage  /'vintidʒ/  n. 酒, 葡萄收获(期, 量), 酿酒; v. 采葡萄; a. 佳酿的, 古典的, 老式的
 1896  enrollment  /in'rәulmәnt/  n. 登记, 注册, 入伍
 1897  dietary  /'daiәtәri/  a. 饮食的; n. 规定食物
 1898  fertilizer  /'fә:tilaizә/  n. 肥料, 促进发展者, 受精媒介物
@@ -1930,7 +1930,7 @@
 1930  prestigious  /pre'stidʒiәs/  a. 享有声望的
 1931  discomfort  /dis'kʌmfәt/  n. 困苦, 不适
 1932  icy  /'aisi/  a. 冰的, 冰冷的, 冷淡的, 滑溜的
-1933  backpack  /'bækpæk/  n. 远足用的背包；双肩背包, 背包
+1933  backpack  /'bækpæk/  n. 远足用的背包; 双肩背包, 背包
 1934  massacre  /'mæsәkә/  n. 大屠杀; vt. 大屠杀, 残杀
 1935  trench  /trentʃ/  n. 渠, 沟渠, 战壕; vt. 在...开沟, 挖战壕于, 用战壕围住; vi. 挖战壕, 开沟
 1936  spirituality  /,spiritju'æliti/  n. 精神性, 灵性, 教士, 牧师
@@ -1976,7 +1976,7 @@
 1976  helpless  /'helplis/  a. 无助的, 无能为力的, 无依无靠的
 1977  statewide  /'steitwaid/  a. 全州的, 遍及全州的
 1978  compartment  /kәm'pɑ:tmәnt/  n. 分隔间, 卧车包房, 防水舱隔
-1979  policymaker  /'pɔlisi.meikә/  n. 政策制定者；决策人
+1979  policymaker  /'pɔlisi.meikә/  n. 政策制定者; 决策人
 1980  madness  /'mædnis/  n. 疯狂, 愚蠢的行为
 1981  hub  /hʌb/  n. 毂, 木片, 中心
 1982  asthma  /'æsmә/  n. 哮喘
@@ -2082,12 +2082,12 @@
 2082  greed  /gri:d/  n. 贪欲, 贪婪
 2083  environmentally  adv. 有关环境方面
 2084  hillside  /'hilsaid/  n. 山坡, 山腹
-2085  referendum  /.refә'rendәm/  n. （就重大政治或社会问题进行的）全民公决，全民投票
+2085  referendum  /.refә'rendәm/  n. (就重大政治或社会问题进行的) 全民公决, 全民投票
 2086  weary  /'wiәri/  a. 疲倦的, 萎靡的, 厌倦的, 厌烦的; vt. 使疲倦, 使厌烦; vi. 疲乏, 生厌, 不耐烦
 2087  lush  /lʌʃ/  a. 苍翠繁茂的, 多青草的, 丰富的; n. 酒, 酒鬼; v. 饮
 2088  mourn  /mɒ:n/  v. 哀悼, 忧伤, 服丧
 2089  millionaire  /.miljә'nєә/  n. 百万富翁, 大富豪
-2090  arguably  /'ɑ:ɡjuәbli/  adv. 可论证地；可争辩地；正如可提出证据加以证明的那样地
+2090  arguably  /'ɑ:ɡjuәbli/  adv. 可论证地; 可争辩地; 正如可提出证据加以证明的那样地
 2091  scarce  /skɑ:s/  a. 难得的, 稀罕的, 缺乏的
 2092  charitable  /'tʃæritәbl/  a. 大慈大悲的, 宽厚的, 慈善的
 2093  siege  /si:dʒ/  n. 包围, 围攻, 再三的努力; vt. 包围, 围攻
@@ -2101,7 +2101,7 @@
 2101  displace  /dis'pleis/  vt. 移置, 替换, 转移
 2102  territorial  /.teri'tɒ:riәl/  a. 领土的, 土地的, 地方的, 区域性的; n. 本土自卫队队员
 2103  homosexual  /.hɒmәu'sekjuәl/  a. 同性恋的; n. 同性恋者
-2104  multicultural  /.mʌlti'kʌltʃәrәl/  a. 融合或具有多种文化的；多种文化的
+2104  multicultural  /.mʌlti'kʌltʃәrәl/  a. 融合或具有多种文化的; 多种文化的
 2105  catalogue  /'kætәlɒg/  n. 目录, 大学情况一览; vt. 编入目录
 2106  marsh  /mɑ:ʃ/  n. 沼泽, 湿地; a. 沼泽的
 2107  solitary  /'sɒlitәri/  n. 独居者; a. 孤独的, 独居的
@@ -2140,7 +2140,7 @@
 2140  surpass  /sә'pɑ:s/  vt. 超越, 凌驾, 胜过
 2141  reflective  /ri'flektiv/  a. 反射的, 反映的, 沉思的
 2142  muscular  /'mʌskjulә/  a. 强壮的, 肌肉发达的, 有力的
-2143  landfill  /'lændfil/  n. 垃圾堆；垃圾填埋地
+2143  landfill  /'lændfil/  n. 垃圾堆; 垃圾填埋地
 2144  commute  /kә'mju:t/  vt. 交换, 折偿, 减轻; vi. 代偿, 经常乘车来往
 2145  bilateral  /bai'lætәrәl/  a. 有两边的, 双边的, 双方的
 2146  pluck  /plʌk/  n. 勇气, 猛拉, 动物内脏; vt. 摘, 猛拉, 拔, 拉, 扯, 采; vi. 拉, 拽
@@ -2192,7 +2192,7 @@
 2192  brightly  /'braitli/  adv. 生辉地, 明亮地, 鲜明地
 2193  tornado  /tɒ:'neidәu/  n. 旋风, 龙卷风, 大雷雨
 2194  camel  /'kæml/  n. 骆驼, 打捞浮筒
-2195  heck  /hek/  int. 真见鬼（hell的委婉说法）
+2195  heck  /hek/  int. 真见鬼 (hell的委婉说法)
 2196  cuff  /kʌf/  n. 袖口, 一巴掌; vt. 用巴掌打; vi. 殴斗
 2197  bud  /bʌd/  n. 芽, 花蕾; vi. 发芽, 萌芽; vt. 使发芽
 2198  shipment  /'ʃipmәnt/  n. 装船, 出货
@@ -2266,7 +2266,7 @@
 2266  communism  /'kɒmjunizm/  n. 共产主义
 2267  precaution  /pri'kɒ:ʃәn/  n. 预防, 留心, 警戒; vt. 预先警告
 2268  glide  /glaid/  n. 滑动, 滑过, 流水; vi. 滑动, 滑翔, 溜走, 流逝; vt. 使滑动
-2269  nervously  adv. 焦急地；神经质地；提心吊胆地
+2269  nervously  adv. 焦急地; 神经质地; 提心吊胆地
 2270  infrared  /.infrә'red/  a. 红外线的; n. 红外线
 2271  plaza  /'plɑ:zә/  n. 广场, 市场, 购物区
 2272  activism  /'æktivizm/  n. 激进主义, 行动主义, 能动论
@@ -2280,7 +2280,7 @@
 2280  metro  /'metrәu/  n. 地铁
 2281  folder  /'fәuldә/  n. 文件夹, 折纸机, 折叠式书本, 卷宗
 2282  exemption  /ig'zempʃәn/  n. 解除, 免除, 免税
-2283  saut  /sәj/  n.(芭蕾舞用语)跳
+2283  saut  /sәj/  n.(芭蕾舞用语)跳[字面意义: leap]
 2284  antenna  /æn'tenә/  n. 天线, 触须, 触角
 2285  subcommittee  /'sʌbkә.miti/  n. 小组委员会
 2286  someplace  /'sʌmpleis/  adv. 在某处; n. 某处
@@ -2298,7 +2298,7 @@
 2298  paralyze  /'pærәlaiz/  vt. 使瘫痪, 使麻痹
 2299  precinct  /'pri:siŋkt/  n. 区域, 管理区, 管辖区域
 2300  shrub  /ʃrʌb/  n. 矮树, 灌木, 果汁甜酒
-2301  underway  /'ʌndә'wei/  a. 航行中的；进行中的；起步的
+2301  underway  /'ʌndә'wei/  a. 航行中的; 进行中的; 起步的
 2302  grove  /grәuv/  n. 小树林
 2303  napkin  /'næpkin/  n. 餐巾, 餐巾纸, 尿布
 2304  stressful  a. 着重, 强调, 重读, 使受应力
@@ -2366,7 +2366,7 @@
 2366  fingerprint  /'fiŋgәprint/  n. 指纹; vt. 采指纹
 2367  renovation  /.renәu'veiʃәn/  n. 革新, 刷新, 修理
 2368  mural  /'mjuәrәl/  a. 壁的, 壁上的, 壁似的; n. 壁画
-2369  burger  /'bә:ɡә/  n. 汉堡包（等于hamburger）
+2369  burger  /'bә:ɡә/  n. 汉堡包 (等于hamburger)
 2370  chick  /tʃik/  n. 小鸡, 小鸟, 竹帘
 2371  chord  /kɒ:d/  n. 弦, 和音
 2372  sideline  /'saidlain/  n. 副业, 旁线, 界线, 兼职, 旁观者看法; vt. 使退出比赛场地
@@ -2376,7 +2376,7 @@
 2376  turbine  /'tә:bain/  n. 涡轮机
 2377  frenzy  /'frenzi/  n. 疯狂, 狂暴, 狂怒
 2378  mankind  /mæn'kaind/  n. 人类, 男性
-2379  serbian  /'sә:bjәn/  a. 塞尔维亚人（语）的；塞尔维亚的
+2379  serbian  /'sә:bjәn/  a. 塞尔维亚人 (语) 的; 塞尔维亚的
 2380  betrayal  /bi'treiәl/  n. 背叛, 辜负
 2381  baggage  /'bægidʒ/  n. 行李
 2382  condo  /kәn'dәu/  n. 共同统治, 共管下的政府, 共管, 多层公寓大楼, 由个人占用的一套公寓房间
@@ -2402,7 +2402,7 @@
 2402  torso  /'tɔ:sәu/  n. 躯干, 裸体躯干雕像
 2403  entitlement  n. 权利
 2404  stump  /stʌmp/  n. 残株, 树桩, 烟蒂, 讲演台; vt. 砍断, 挑战, 难住; vi. 蹒跚而走
-2405  openness  /'әupәnnis/  n. 公开；宽阔；率真
+2405  openness  /'әupәnnis/  n. 公开; 宽阔; 率真
 2406  fuzzy  /'fʌzi/  a. 有微毛的, 模糊的
 2407  ginger  /'dʒindʒә/  n. 姜, 精力, 姜黄色; a. 姜黄色的; vt. 用姜调味, 使活泼, 使有生气
 2408  comb  /kәum/  n. 头梳, 鸡冠; vt. 梳头发, 梳毛; vi. (浪)涌起
@@ -2423,7 +2423,7 @@
 2423  respectable  /ri'spektәbl/  a. 值得尊重的, 人格高尚的, 相当数量的; n. 品格高尚的人
 2424  examiner  /ig'zæminә/  n. 检查人, 审查人, 主考者
 2425  ignorant  /'ignәrәnt/  a. 无知识的, 不知道的, 由无知产生的
-2426  cohort  /'kәuhɒ:t/  n. 一群；步兵大队；支持者；共同特点的一群人
+2426  cohort  /'kәuhɒ:t/  n. 一群; 步兵大队; 支持者; 共同特点的一群人
 2427  multimedia  /.mʌlti'mi:diә/  n. 多媒体
 2428  prostate  /'prɒsteit/  a. 前列腺的; n. 前列腺
 2429  lipstick  /'lipstik/  n. 口红, 唇膏
@@ -2439,7 +2439,7 @@
 2439  keeper  /'ki:pә/  n. 监护人, 管理人, 看守人
 2440  negatively  /'ne^әtivli/  adv. 否定地, 消极地
 2441  basil  /'bæzil/  n. 罗勒属植物
-2442  hmm  abbr. 隐马尔可夫模型（Hidden Markov Model）；Hardware Maintenance Manual；Hyundai Merchant Marine
+2442  hmm  abbr. 隐马尔可夫模型 (Hidden Markov Model); Hardware Maintenance Manual; Hyundai Merchant Marine
 2443  ignite  /ig'nait/  vt. 点燃, 使灼热, 使兴奋
 2444  revolve  /ri'vɒlv/  v. (使)旋转, 反复考虑, 循环出现
 2445  spa  /spɑ:/  n. 矿泉, 温泉浴场, 矿泉治疗地
@@ -2518,7 +2518,7 @@
 2518  prophet  /'prɒfit/  n. 预言者, 先知, 提倡者
 2519  reminiscent  /.remi'nisnt/  a. 回忆的, 怀旧的; n. 往事叙述者, 回忆录作者
 2520  validate  /'vælideit/  vt. 使有效, 使生效, 确认, 证实, 验证
-2521  dime  /daim/  n. 10分硬币(美、加)
+2521  dime  /daim/  n. 10分硬币(美, 加)
 2522  undercover  /.ʌndә'kʌvә/  a. 秘密从事的, 秘密的, 从事间谍活动的
 2523  orphan  /'ɒ:fәn/  n. 孤儿; a. 无双亲的, 孤儿的; vt. 使成孤儿
 2524  persona  /pә:'sәunә/  n. 人, 人物, 角色, 外表印象, 人格面具
@@ -2552,7 +2552,7 @@
 2552  agony  /'ægәni/  n. 极大的痛苦, 挣扎
 2553  shorten  /'ʃɒ:tn/  vt. 弄短, 缩短, 减少; vi. 缩小, 变短
 2554  runoff  /'rʌnɒf/  n. 径流(量), 决赛, 决定性竞选
-2555  professionally  adv. 专业地；内行地
+2555  professionally  adv. 专业地; 内行地
 2556  empathy  /'empæθik/  n. 移情作用, 共鸣
 2557  collide  /kә'laid/  vi. 碰撞, 互撞, 抵触
 2558  ranger  /'reinʒә/  n. 王室守林人, 骑警, 漫游者
@@ -2567,7 +2567,7 @@
 2567  bypass  /'baipɑ:s/  n. 旁路; vt. 省略, 绕过, 忽视, 回避
 2568  creamy  /'kri:mi/  a. 含乳脂的, 乳脂状的, 奶油色的
 2569  playwright  /'pleirait/  n. 剧作家
-2570  phd  abbr. 哲学博士学位（Doctor of Philosophy）
+2570  phd  abbr. 哲学博士学位 (Doctor of Philosophy)
 2571  vent  /vent/  n. 排气口, 出口, 通风孔, 发泄; vt. 发泄, 排出, 给...开孔
 2572  eclipse  /i'klips/  n. 日食, 月食, (地位名誉等的)消失; vt. 引起日食, 引起月食, 使黯然失色
 2573  foresee  /fɒ:'si:/  vt. 预见, 预知
@@ -2579,7 +2579,7 @@
 2579  wade  /weid/  vi. 跋涉; vt. 涉水; n. 跋涉, 浅滩
 2580  poultry  /'pәultri/  n. 家禽
 2581  automaker  /'ɔ:tәu,meikә/  n. 汽车制造商
-2582  sitcom  /'sitkɔm/  abbr. 情景喜剧（situation comedy）
+2582  sitcom  /'sitkɔm/  abbr. 情景喜剧 (situation comedy)
 2583  patriotic  /.peitri'ɒtik/  a. 爱国的, 有爱国心的
 2584  cracker  /'krækә/  n. 饼干, 爆竹
 2585  advertiser  /'ædvәtaizә/  n. 做广告者, 广告客户
@@ -2618,7 +2618,7 @@
 2618  drainage  /'dreinidʒ/  n. 排水
 2619  implicate  /'implikeit/  vt. 涉及, 含意, 暗示, 牵连; n. 包含的东西
 2620  wartime  /'wɒ:taim/  n. 战时
-2621  navajo  /'nævәhәj/  n. 纳瓦霍人（美国最大的印第安部落）
+2621  navajo  /'nævәhәj/  n. 纳瓦霍人 (美国最大的印第安部落)
 2622  ordeal  /ɒ:'di:l/  n. 严酷考验, 痛苦经历, 煎熬
 2623  snapshot  /'snæpʃɒt/  n. 快照, 抽点打印
 2624  adore  /ә'dɒ:/  vt. 崇拜, 爱慕, 喜爱; vi. 崇拜, 爱慕
@@ -2769,7 +2769,7 @@
 2769  cardiovascular  /kɑ:diәu'væskjulә/  a. 心血管的
 2770  dropout  /'drɒpaut/  n. 退学学生, 中途退学
 2771  repay  /ri'pei/  v. 偿还, 报答, 报复
-2772  irresponsible  /.iri'spɔnsәbl/  a. 不负责任的；不可靠的
+2772  irresponsible  /.iri'spɔnsәbl/  a. 不负责任的; 不可靠的
 2773  stimulation  /.stimju'leiʃәn/  n. 刺激, 激励, 鼓舞
 2774  jeopardize  /'dʒepәdaiz/  vt. 危害, 使受危困, 使陷危地
 2775  neon  /'ni:ɒn/  n. 氖
@@ -2831,7 +2831,7 @@
 2831  headlight  /'hedlait/  n. 前灯, 桅灯
 2832  backlash  /'bæklæʃ/  n. 后冲, 强烈反对
 2833  bakery  /'beikәri/  n. 面包店
-2834  intern  /in'tә:n/  n. 实习生, 被拘留者; vi. 作实习医师(教师、实习生); vt. 拘留, 扣留
+2834  intern  /in'tә:n/  n. 实习生, 被拘留者; vi. 作实习医师(教师, 实习生); vt. 拘留, 扣留
 2835  consortium  /kәn'sɒ:tjәm/  n. 协会, 合伙, (国际性)财团
 2836  hesitation  /.hezi'teiʃәn/  n. 犹豫, 踌躇, 含糊, 口吃, 暂停
 2837  apron  /'eiprәn/  n. 围裙
@@ -2848,7 +2848,7 @@
 2848  thug  /θʌg/  n. 恶棍, 刺客, 凶手
 2849  preheat  /pri:'hi:t/  vt. 预热
 2850  mustache  /'mʌstæʃ/  n. 髭, 胡子
-2851  consciously  adv. 自觉地；有意识地
+2851  consciously  adv. 自觉地; 有意识地
 2852  aura  /'ɒ:rә/  n. 气氛, 气味
 2853  sic  /sik/  adv. 原文如此
 2854  honeymoon  /'hʌnimu:n/  n. 蜜月, 蜜月假期; vi. 渡蜜月
@@ -2903,7 +2903,7 @@
 2903  deception  /di'sepʃәn/  n. 欺骗, 诡计
 2904  expanse  /ik'spæns/  n. 宽阔区域, 宽阔, 天空
 2905  inventor  /in'ventә/  n. 发明家
-2906  reinvent  /.ri:in'vent/  vt. 重新使用；彻底改造；重复发明（在不知他人已发明的情况下）
+2906  reinvent  /.ri:in'vent/  vt. 重新使用; 彻底改造; 重复发明 (在不知他人已发明的情况下)
 2907  boxer  /'bɒksә/  n. 拳师
 2908  famine  /'fæmin/  n. 饥荒, 缺乏, 饥饿
 2909  systemic  /si'stemik/  a. 系统的, 体系的, 全身的
@@ -2933,7 +2933,7 @@
 2933  hinder  /'hindә/  a. 后面的; v. 阻碍, 打扰
 2934  irrational  /i'ræʃәnәl/  n. 无理数; a. 无理性的, 不合理的
 2935  pristine  /'pristi:n/  a. 太古的, 原来的, 古时的, 原始的
-2936  patiently  /'peiʃәntli/  adv. 耐心地；有毅力地
+2936  patiently  /'peiʃәntli/  adv. 耐心地; 有毅力地
 2937  paperback  /'peipәbæk/  n. 平装本, 纸面本
 2938  boutique  /bu:'ti:k/  n. 专卖流行衣服的小商店
 2939  navigation  /.nævi'geiʃәn/  n. 航行, 航海, 导航
@@ -2958,7 +2958,7 @@
 2958  inclusive  /in'klu:siv/  a. 包含的, 包括的
 2959  pilgrimage  /'pilgrimidʒ/  n. 朝圣, 漫游, 人生的一段经历; vi. 朝拜, 朝圣, 漫游
 2960  monumental  /.mɒnju'mentәl/  a. 纪念碑的, 做为纪念的, 不朽的
-2961  upscale  /'ʌpskeil/  a. 迎合高层次消费者的；质优价高的
+2961  upscale  /'ʌpskeil/  a. 迎合高层次消费者的; 质优价高的
 2962  thyme  /taim/  n. 百里香
 2963  superficial  /.sju:pә'fiʃәl/  n. 表面, 外表; a. 表面的, 肤浅的, 面积的
 2964  reviewer  /ri'vju:ә(r)/  n. 评论者, 书评作者, 评论家, 剧评家, 报刊评论家
@@ -3010,12 +3010,12 @@
 3010  clubhouse  /'klʌbhaus/  n. 俱乐部会所
 3011  grapple  /græpl/  v. 抓住, 掌握; n. 抓住, 系紧, 掌握, 与...扭打
 3012  floral  /'flɒ:rәl/  a. 花似的, 花的, 植物的
-3013  centerpiece  /'sentәpi:s/  n. 中心装饰品；放在餐桌中央的摆饰
+3013  centerpiece  /'sentәpi:s/  n. 中心装饰品; 放在餐桌中央的摆饰
 3014  compression  /kәm'preʃәn/  n. 压缩, 压紧
 3015  seriousness  /'siәriәsnis/  n. 严肃, 认真, 严重性
 3016  indifferent  /in'difәrәnt/  a. 漠不关心的, 无重要性的, 中立的
 3017  citation  /sai'teiʃәn/  n. 引用, 引证, 引用文
-3018  dude  /dju:d/  n.纨绔子弟，花花公子； 男人，家伙；; vt.打扮得讲究或花哨
+3018  dude  /dju:d/  n.纨绔子弟, 花花公子; 男人, 家伙; vt.打扮得讲究或花哨
 3019  respectful  /ri'spektful/  a. 表示尊敬的, 有礼貌的, 谦恭的
 3020  humidity  /hju:'miditi/  n. 湿气, 潮湿, 湿度
 3021  eternity  /i'tә:niti/  n. 永远, 来世, 不朽
@@ -3032,7 +3032,7 @@
 3032  vodka  /'vɒdkә/  n. 伏特加酒
 3033  farmhouse  /'fɑ:mhaus/  n. 农舍
 3034  relic  /'relik/  n. 遗物, 遗迹, 纪念物, 遗风, 残留物
-3035  hype  /haip/  n. 大肆宣传；皮下注射
+3035  hype  /haip/  n. 大肆宣传; 皮下注射
 3036  lightweight  /'laitweit/  n. 不到平均重量的人/物, 轻量级, 无足轻重的人, 性格不够强的人; a. 平均重量以下的, 重量轻的
 3037  jeopardy  /'dʒepәdi/  n. 危难, 危险
 3038  offseason  /ɔ:f'si:zn/  n. 淡季
@@ -3082,7 +3082,7 @@
 3082  lash  /læʃ/  n. 鞭子, 鞭打, 睫毛, 责骂, 讽刺; vt. 鞭打, 摆动, 扎捆, 冲击, 讽刺, 煽动; vi. 冲洗, 鞭打, 责骂
 3083  outskirts  /'autskә:ts/  n. 近郊, 市郊
 3084  abide  /ә'baid/  vi. 停留, 遵守, 居留, 继续下去; vt. 忍受, 经受, 屈从于
-3085  insulation  /.insju'leiʃәn. 'insә-/  n. 绝缘；隔离, 孤立
+3085  insulation  /.insju'leiʃәn. 'insә-/  n. 绝缘; 隔离, 孤立
 3086  darken  /'dɑ:kn/  vt. 弄暗, 使模糊; vi. 暗下来, 颜色变深
 3087  imprison  /im'prizn/  vt. 使下狱, 关闭, 拘禁, 限制
 3088  flare  /'flєә/  n. 闪光, 闪耀; vi. 闪光, 闪耀; vt. 用发光信号发出, 使闪耀, 使张开
@@ -3097,7 +3097,7 @@
 3097  hefty  /'hefti/  a. 重的, 肌肉发达的
 3098  parasite  /'pærәsait/  n. 寄生生物, 寄生虫, 食客
 3099  thicken  /'θikәn/  vi. 变浓, 变厚, 变得模糊, 变为复杂; vt. 使变厚, 加强, 使模糊
-3100  yep  /jep/  adv. 是（美国俚语=yes）
+3100  yep  /jep/  adv. 是 (美国俚语=yes)
 3101  handkerchief  /'hæŋkәtʃif/  n. 手帕, 头巾, 围巾
 3102  noticeable  /'nәutisәbl/  a. 显而易见的, 显著的, 值得注意的
 3103  complementary  /.kɒmpli'mentәri/  a. 补充的, 补足的
@@ -3154,7 +3154,7 @@
 3154  heavyweight  /'heviweit/  n. 重量级拳击运动员, (非正式)有影响的要人; a. 最重量级的
 3155  ape  /eip/  n. 无尾猿
 3156  drastically  /'dræstikәli/  adv. 激烈地, 彻底地
-3157  salsa  /'sɑ:lsә/  n. 洋葱做的辣调味汁；萨尔萨舞曲
+3157  salsa  /'sɑ:lsә/  n. 洋葱做的辣调味汁; 萨尔萨舞曲
 3158  moth  /mɒθ/  n. 蛾害, 蛾, 乌头叶菜豆
 3159  lighten  /'laitn/  vt. 照亮, 点亮, 减轻, 使轻松, 闪出; vi. 发亮, 打闪, 变轻
 3160  sprint  /sprint/  n. 短距离赛跑; vi. 全速跑, 冲刺; vt. 全速跑过
@@ -3190,10 +3190,10 @@
 3190  attest  /ә'test/  vi. 证明, 表明, 作证; vt. 为...作证
 3191  pneumonia  /nju:'mәunjә/  n. 肺炎
 3192  eyewitness  /ai'witnis/  n. 目击者, 见证人
-3193  commercially  adv. 商业上；通商上
+3193  commercially  adv. 商业上; 通商上
 3194  duct  /dʌkt/  n. 管, 输送管; vt. 通过管道输送
 3195  pathogen  /'pæθәdʒ(ә)n/  n. 病原体
-3196  uniquely  adv. 独特地；珍奇地
+3196  uniquely  adv. 独特地; 珍奇地
 3197  cradle  /'kreidl/  n. 摇篮, 发祥地, 孩提时代; vt. 放在摇篮内, 抚育; vi. 刈割
 3198  monarch  /'mɒnәk/  n. 帝王, 统治者, 元首
 3199  helm  /helm/  n. 舵, 驾驶盘, 枢机, 头盔; vt. 给...掌舵, 指挥, 给...戴头盔
@@ -3229,7 +3229,7 @@
 3229  deregulation  /di:.regju'leiʃәn/  n. 撤消(价格等的)管制规定, 解除控制
 3230  unrealistic  /.ʌnriә'listik/  a. 不切实际的, 幻想的
 3231  contraction  /kәn'trækʃәn/  n. 收缩, 缩写式, 害病
-3232  nanny  /'næni/  n. 保姆；母山羊
+3232  nanny  /'næni/  n. 保姆; 母山羊
 3233  municipality  /.mju:nisi'pæliti/  n. 自治区, 市当局, 市民
 3234  inaccurate  /in'ækjurit/  a. 错误的, 不准确的
 3235  commemorate  /kә'memәreit/  vt. 纪念
@@ -3237,13 +3237,13 @@
 3237  groom  /gru:m/  n. 马夫, 新郎, 男仆; vt. 喂马, 使...整洁, 推荐; vi. 打扮, 穿戴
 3238  simultaneous  /.simәl'teinjәs/  a. 同时的, 同时发生的
 3239  filthy  /'filθi/  a. 污秽的, 丑恶的
-3240  exceptionally  adv. 特殊地；异常地；例外地
+3240  exceptionally  adv. 特殊地; 异常地; 例外地
 3241  attacker  /ә'tækә/  n. 攻击者
 3242  outweigh  /.aut'wei/  vt. 比...重, 比...重要, 比...有价值
 3243  abrupt  /ә'brʌpt/  a. 突然的, 唐突的, 陡峭的, 不连贯的
 3244  rampant  /'ræmpәnt/  a. 猖獗的, 蔓生的, 猛烈的, 跃立作扑击状的
 3245  moss  /mɒs/  n. 苔藓, 泥沼; vt. 使长满苔藓
-3246  downside  /'daunsaid/  n. 底侧；下降趋势
+3246  downside  /'daunsaid/  n. 底侧; 下降趋势
 3247  nestle  /'nesl/  vi. 舒适地坐定, 挨靠, 偎依; vt. 抱, 安置
 3248  nonexistent  /.nɒnig'zistәnt/  a. 不存在的
 3249  stylish  /'stailiʃ/  a. 现代风格的, 流行的, 潇洒的
@@ -3257,7 +3257,7 @@
 3257  ailment  /'eilmәnt/  n. 病痛, 疾病
 3258  gunfire  /'gʌnfaiә/  n. 炮火, 号炮报时, 炮击
 3259  tier  /tiә/  n. 排, 层, 等级
-3260  amazingly  adv. 令人惊讶地；惊奇地
+3260  amazingly  adv. 令人惊讶地; 惊奇地
 3261  reunite  /.ri:ju:'nait/  v. (使)再联合
 3262  fugitive  /'fju:dʒitiv/  a. 逃亡的, 短暂的, 难捉摸的; n. 逃亡者, 亡命者, 难捕捉之物
 3263  intrusion  /in'tru:ʒәn/  n. 闯入, 侵扰
@@ -3343,7 +3343,7 @@
 3343  beginner  /bi'ginә/  n. 初学者
 3344  dangerously  adv. 危险, 不安全
 3345  popcorn  /'pɒpkɒ:n/  n. 爆米花
-3346  barracks  n. 兵营, 营房；简陋的房子；警察所（barrack的复数）
+3346  barracks  n. 兵营, 营房; 简陋的房子; 警察所 (barrack的复数)
 3347  smear  /smiә/  vt. 涂, 擦上, 玷污, 把...擦模糊; vi. 被弄脏; n. 污点, 污迹, 污蔑
 3348  assassinate  /ә'sæsineit/  vt. 暗杀, 行刺
 3349  liberalization  /.libәrәlai'zeiʃәn/  n. 自由主义化, 宽大
@@ -3369,14 +3369,14 @@
 3369  bankrupt  /'bæŋkrʌpt/  n. 破产者; a. 破产的; vt. 使破产
 3370  greatness  /'greitnis/  n. 大, 巨大, 广大
 3371  anomaly  /ә'nɒmәli/  n. 不规则, 反常事物, 畸形
-3372  intellectually  adv. 智力上；知性上；理智地
+3372  intellectually  adv. 智力上; 知性上; 理智地
 3373  insignificant  /.insig'nifikәnt/  a. 无关紧要的, 无意义的, 琐碎的
 3374  mogul  /mәu'^ʌl, 'mәu^ʌl/  n. 大人物, 有权势的人
 3375  wail  /weil/  n. 恸哭, 哀号, 嚎啕, 呼啸(声); vi. 恸哭, 呼啸, 悲叹, 哀号, 嚎啕
 3376  watcher  /'wɒtʃә/  n. 看守人, 守望者, 哨兵
 3377  overtake  /.әuvә'teik/  vt. 赶上, 突然降临于, 压倒, 代替
 3378  kinship  /'kinʃip/  n. 亲属关系
-3379  wonderfully  adv. 惊人地；极好地；精彩地
+3379  wonderfully  adv. 惊人地; 极好地; 精彩地
 3380  sequel  /'si:kwәl/  n. 继续, 续集, 后果
 3381  cache  /kæʃ/  n. 隐藏所, 隐藏的粮食或物资, 贮藏物, 高速缓冲存储器; vt. 隐藏, 窖藏
 3382  blender  /'blendә/  n. 混合者, 混合器, 搅拌器
@@ -3430,7 +3430,7 @@
 3430  discredit  /dis'kredit/  n. 无信用, 丢脸, 不名誉; vt. 不信, 怀疑, 使丢脸
 3431  ancestral  /æn'sestrәl/  a. 祖先的, 祖传的
 3432  bun  /bʌn/  n. 小面包
-3433  ooh  /u:/  int. （表示惊异、热心、高兴或不悦的叫声）哦！
+3433  ooh  /u:/  int. (表示惊异, 热心, 高兴或不悦的叫声) 哦!
 3434  procedural  /prә'si:dʒәrәl/  a. 程序上的
 3435  groundwater  /'graundwɒ:tә/  n. 地下水
 3436  factual  /'fæktʃuәl/  a. 事实的, 实际的
@@ -3506,7 +3506,7 @@
 3506  peacefully  adv. 平静地
 3507  fireman  /'faiәmәn/  n. 救火队员, 消防队员
 3508  bourgeois  /buә'ʒwɑ:/  n. 中产阶级分子, 商人, 资产阶级; a. 中产阶级的, 平庸的; n. 九点活字
-3509  ballpark  /'bɔl.pɑ:k/  n. （美）棒球场；活动领域；可变通范围
+3509  ballpark  /'bɔl.pɑ:k/  n. (美) 棒球场; 活动领域; 可变通范围
 3510  glamor  /'glæmә/  n. 魅力, 迷人的美, 魔法; vt. 迷惑
 3511  murky  /'mә:ki/  a. 黝暗的, 阴沉的, 朦胧的
 3512  rosemary  /'rәuzmәri/  n. 迷迭香
@@ -3550,7 +3550,7 @@
 3550  barber  /'bɑ:bә/  n. 理发师
 3551  cartridge  /'kɑ:tridʒ/  n. 弹药筒, 弹药, 一卷软片, 墨粉鼓
 3552  fallout  /'fɒ:laut/  n. 原子尘的降下, 辐射性微尘, 原子尘, 附带结果
-3553  scam  /skæm/  n. 骗局, 诡计；故事
+3553  scam  /skæm/  n. 骗局, 诡计; 故事
 3554  malaria  /mә'lєәriә/  n. 疟疾, 瘴气
 3555  horrific  /hɒ'rifik/  a. 令人毛骨悚然的, 感到恐惧的
 3556  unsafe  /.ʌn'seif/  a. 不安全的, 不安稳的, 危险的
@@ -3574,7 +3574,7 @@
 3574  hymn  /him/  n. 赞美诗, 圣歌; v. 唱赞美歌
 3575  gala  /'geilә/  n. 节日, 祝贺
 3576  jumper  /'dʒʌmpә/  n. 跳跃者, 工作服
-3577  tolerant  /'tɒlәrәnt/  a. 宽容的, 容忍的, (对冷、热)能耐的
+3577  tolerant  /'tɒlәrәnt/  a. 宽容的, 容忍的, (对冷, 热)能耐的
 3578  solemn  /'sɒlәm/  a. 严肃的, 郑重的, 庄严的
 3579  heave  /hi:v/  n. 举, 抛, 起伏, 鼓起; vt. 用力举起, 使举起, 使鼓起; vi. 抛出, 起伏, 喘息, 凸起
 3580  concur  /kәn'kә:/  vi. 同意, 一致, 同时发生
@@ -3617,7 +3617,7 @@
 3617  bedtime  /'bedtaim/  n. 就寝时间
 3618  instinctively  adv. 本能地, 直觉地
 3619  captive  /'kæptiv/  n. 俘虏, 迷恋者; a. 被俘的, 被迷住的
-3620  conservatism  /kәn'sә:vәtizәm/  n. 保守, 守旧性, 保守主义
+3620  conservatism  /kәn'sә:vәtizәm/  n. 保守, 守旧性, 保守主义, [the]保守党的主张和政策, 保守党
 3621  overt  /'әuvә:t/  a. 明显的, 公然的, 蓄意的
 3622  textual  /'tekstʃuәl/  a. 文本的, 原文的
 3623  cartel  /kɑ:'tel/  n. 卡特尔, 企业联合, 俘虏交换条约, 决斗挑战书
@@ -3673,7 +3673,7 @@
 3673  horseback  /'hɒ:sbæk/  n. 马背; adv. 在马背上, 骑在马上
 3674  numb  /nʌm/  a. 麻木的, 失去知觉的; vt. 使麻木, 使昏迷, 使失去知觉
 3675  hastily  /'heistili/  adv. 匆忙地, 急速地, 急躁地
-3676  academically  /.ækә'demikәli/  adv. 学术上；学业上
+3676  academically  /.ækә'demikәli/  adv. 学术上; 学业上
 3677  socialization  /.sәuʃәlai'zeiʃәn/  n. 社会化, 社会主义化
 3678  falter  /'fɒ:ltә/  vt. 支吾地说; vi. 支吾, 蹒跚地走; n. 颤抖, 支吾, 踌躇
 3679  fuss  /fʌs/  n. 大惊小怪, 小题大作, 忙乱; vi. 无事自扰, 焦急, 焦燥, 忙乱; vt. 使激动, 使烦燥
@@ -3689,7 +3689,7 @@
 3689  willingly  /'wiliŋli/  adv. 自动地, 欣然地
 3690  gravitational  /.grævi'teiʃәnәl/  a. 重力的
 3691  racially  /'reiʃәli/  adv. 按人种, 人种上
-3692  cherokee  /,tʃerә'ki:/  n. 彻罗基族人（北美印第安人之一族）
+3692  cherokee  /,tʃerә'ki:/  n. 彻罗基族人 (北美印第安人之一族)
 3693  tyranny  /'tirәni/  n. 专制, 暴政
 3694  breadth  /bredθ/  n. 宽度
 3695  vividly  adv. 鲜艳, 强烈, 明亮, 鲜明, 活泼, 有生气, 生动, 清晰, 逼真
@@ -3797,7 +3797,7 @@
 3797  limp  /limp/  n. 跛行; a. 柔软的, 无力的, 软弱的; vi. 跛行
 3798  motionless  /'mәuʃәnlis/  a. 不动的, 静止的
 3799  tickle  /'tikl/  n. 胳肢, 痒; vt. 胳肢, 使发痒, 使快乐, 逗乐; vi. 觉得痒, 使人痒
-3800  biotechnology  /.baiәutek'nɔlәdʒi/  n. 生物工艺学；生物技术
+3800  biotechnology  /.baiәutek'nɔlәdʒi/  n. 生物工艺学; 生物技术
 3801  bony  /'bәuni/  a. 如骨的, 多骨的, 瘦骨嶙峋的
 3802  scour  /'skauә/  vt. 擦亮, 洗涤, 清洗, 冲刷成, 急速穿过; vi. 擦, 洗, 冲刷, 腹泻, 急速穿行; n. 擦, 洗, 腹泻, 洗涤剂
 3803  wizard  /'wizәd/  n. 男巫, 术士, 奇才; a. 男巫的, 巫术的
@@ -3969,7 +3969,7 @@
 3969  orbital  /'ɒ:bitәl/  a. 轨道的, 眼眶的
 3970  backbone  /'bækbәun/  n. 脊椎, 志气, 骨干, 支柱
 3971  nope  /nәup/  adv. 不, 不是
-3972  furiously  adv. 狂暴地；猛烈地
+3972  furiously  adv. 狂暴地; 猛烈地
 3973  transnational  /træns'næʃәnl/  a. 超越国界的, 跨国的
 3974  greasy  /'gri:zi/  a. 油腻的, 含脂肪多的
 3975  checkpoint  /'tʃekpɒint/  n. 检查站
@@ -4037,7 +4037,7 @@
 4037  proprietary  /prә'praiәtәri/  a. 所有者的, 所有权的, 私有的; n. 所有者, 业主, 所有权
 4038  warhead  /'wɒ:hed/  n. 弹头
 4039  troublesome  /'trʌblsәm/  a. 麻烦的, 令人讨厌的
-4040  kinda  /'kaindә/  adv. 有几分；有一点
+4040  kinda  /'kaindә/  adv. 有几分; 有一点
 4041  wreath  /ri:θ/  n. 花圈, 花环, 圈状物
 4042  amidst  /ә'midst/  prep. 在...当中
 4043  managerial  /.mænә'dʒiәriәl/  a. 管理的
@@ -4067,7 +4067,7 @@
 4067  utilization  /.ju:tilai'zeiʃәn/  n. 利用
 4068  decor  /'deikɔ:(r); (?@) dei'kɔ:r/  n. 装饰, 布置
 4069  divisive  /di'vaisiv/  a. 区分的, 制造分裂的, 造成不和的
-4070  buyout  /ˈbaɪaʊt/  n. 全部买下; 买下（公司或产业）
+4070  buyout  /ˈbaɪaʊt/  n. 全部买下; 买下 (公司或产业)
 4071  unmistakable  /'ʌnmis'teikәbl/  a. 不会弄错的, 不会被误解的, 不会搞错的, 明白无误的, 清楚明白的
 4072  beware  /bi'wєә/  v. 小心, 谨防
 4073  melon  /'melәn/  n. 瓜, 甜瓜, 红利, 赃物
@@ -4128,7 +4128,7 @@
 4128  adherence  /әd'hiәrәns/  n. 依附, 固执, 坚持
 4129  showdown  /'ʃәudaun/  n. 摊牌, 暴露, 紧要关头
 4130  serum  /'siәrәm/  n. 浆液, 血清, 乳清
-4131  rehab  /'ri:hæb/  n. 修复（等于rehabilitation）
+4131  rehab  /'ri:hæb/  n. 修复 (等于rehabilitation)
 4132  traction  /'trækʃәn/  n. 曳, 牵引, 牵引力
 4133  sunscreen  /'sʌnskri:n/  n. (防晒油中的)遮光剂
 4134  graveyard  /'greivjɑ:d/  n. 墓地
@@ -4155,7 +4155,7 @@
 4155  botanical  /bә'tænikәl/  a. 植物学的; n. 植物性药材
 4156  divinity  /di'viniti/  n. 神, 神性
 4157  wane  /wein/  n. 减少, 衰微, 败落, 亏缺, 月亏; vi. 变小, 亏缺, 衰落, 消逝, 退潮
-4158  unfairly  adv. 不正当地；不公平地
+4158  unfairly  adv. 不正当地; 不公平地
 4159  savage  /'sævidʒ/  a. 未开化的, 野蛮的, 无礼的, 残酷的, 原始的, 粗鲁的, 未开发的; vt. 用暴力对付, 凶猛攻击; n. 原始人, 粗鲁人
 4160  forceful  /'fɒ:sful/  a. 有力的, 强烈的, 有说服力的
 4161  tack  /tæk/  n. 平头钉, 大头钉, 粗缝针脚, 行动方针, 食物; vt. 以大头针钉住, 附加
@@ -4220,7 +4220,7 @@
 4220  breathtaking  /'breθ.teikiŋ/  a. 惊人的, 惊险的
 4221  passionately  /'pæʃənətlɪ/  adv. 热情地, 激昂地
 4222  avalanche  /'ævәlɑ:ntʃ/  n. 雪崩, 山崩, 大量; vi. 崩塌; vt. 大量涌至
-4223  robotic  /rәu'bɔtik/  a. 自动的；机器人的, 像机器人的
+4223  robotic  /rәu'bɔtik/  a. 自动的; 机器人的, 像机器人的
 4224  squadron  /'skwɒdrәn/  n. 骑兵营, 分遣队, 小舰队
 4225  festive  /'festiv/  a. 庆祝的, 喜庆的, 欢乐的
 4226  coupon  /'ku:pɒn/  n. 息票, 赠券
@@ -4275,7 +4275,7 @@
 4275  electronically  adv. 电子地
 4276  osteoporosis  /.ɒstiәupә'rәusis/  n. 骨质疏松症
 4277  deplete  /di'pli:t/  vt. 耗尽, 使衰竭
-4278  martini  /mɑ:'ti:ni/  n. 马提尼（一种鸡尾酒, 等于Martini）
+4278  martini  /mɑ:'ti:ni/  n. 马提尼 (一种鸡尾酒, 等于Martini)
 4279  perverse  /pә'vә:s/  a. 乖张的, 故意作对的, 有悖常情的, 执迷不悟的, 歪曲的, 错误的, 不正当的
 4280  acoustic  /ә'ku:stik/  a. 听觉的, 声学的, 音响的
 4281  proficiency  /prә'fiʃәns/  n. 精通, 熟练, 精练
@@ -4309,7 +4309,7 @@
 4309  thrift  /θrift/  n. 节约, 茂盛, 海石竹
 4310  necessitate  /ni'sesiteit/  vt. 迫使, 使成为必需, 需要
 4311  installment  /in'stɒ:lmәnt/  n. 就职, 装设, 分期付款
-4312  daycare  /'deikεә/  n. 日托；日间照管儿童
+4312  daycare  /'deikεә/  n. 日托; 日间照管儿童
 4313  subsistence  /sәb'sistәns/  n. 生存, 生活
 4314  nourish  /'nә:riʃ/  vt. 滋养, 使健壮, 怀有
 4315  slug  /slʌg/  n. 鼻涕虫, 刺蛾, 懒汉, 弹丸, 金属小块, 重击; vi. 偷懒, 动作迟缓; vt. 重击
@@ -4353,8 +4353,8 @@
 4353  prehistoric  /'pri:his'tɔrik/  a. 历史以前的, 史前的
 4354  eloquent  /'elәkwәnt/  a. 雄辩的, 有口才的, 有说服力的
 4355  nicotine  /'nikәti:n/  n. 烟碱, 尼古丁
-4356  nongovernmental  /nɒnɡʌvnmenlt/  a. 非政府的, 非政治（上）的; 草野; 民间
-4357  regiment  /'redʒimәnt/  n. （军队）团, 大量（人或物）; v. 组编成团，组织，严格管制
+4356  nongovernmental  /nɒnɡʌvnmenlt/  a. 非政府的, 非政治 (上) 的; 草野; 民间
+4357  regiment  /'redʒimәnt/  n. (军队) 团, 大量 (人或物); v. 组编成团, 组织, 严格管制
 4358  ascent  /ә'sent/  n. 上升, 提高, 攀登, 上坡路
 4359  apricot  /'eiprikɒt/  n. 杏子, 杏树, 杏黄色; a. 杏黄色的
 4360  quaint  /kweint/  a. 古雅的, 离奇有趣的, 奇怪的
@@ -4380,7 +4380,7 @@
 4380  balk  /bɒ:k/  n. 障碍, 错误, 失败; vt. 阻止, 错过, 推诿; vi. 逡巡不前
 4381  monstrous  /'mɒnstrәs/  a. 巨大的, 畸形的, 怪异的
 4382  obese  /әu'bi:s/  a. 肥胖的
-4383  thoughtfully  adv. 沉思地；体贴地, 亲切地
+4383  thoughtfully  adv. 沉思地; 体贴地, 亲切地
 4384  profess  /prә'fes/  vt. 声称, 以...为业, 伪称, 讲授; vi. 表白, 承认, 当教授
 4385  unintended  /'ʌnin'tendid/  a. 不是存心的, 无心的, 非故意的
 4386  jihad  /dʒi'hɑ:d/  n. 讨伐异教徒, 拥护运动
@@ -4399,7 +4399,7 @@
 4399  disgrace  /dis'greis/  n. 耻辱, 不名誉; vt. 使受耻辱, 使失体面
 4400  resurgence  /ri'sә:dʒәns/  n. 再起, 复活, 再现
 4401  squirm  /skә:m/  vi. 蠕动, 辗转不安; n. 蠕动
-4402  grad  /ɡræd/  n. 毕业生；校友
+4402  grad  /ɡræd/  n. 毕业生; 校友
 4403  pixel  /'piksәl/  n. 像素
 4404  fledgling  /'fledʒliŋ/  n. 羽毛初长的雏鸟, 刚会飞的幼鸟, 无经验的人
 4405  brilliantly  /'brijәntli/  adv. 辉煌地, 光亮地, 灿烂地
@@ -4471,10 +4471,10 @@
 4471  speck  /spek/  n. 斑点, 有斑点的东西, 污点, 缺点, 微粒, 肥肉; vt. 使有斑点
 4472  zinc  /ziŋk/  n. 锌; vt. 镀锌于
 4473  tattered  /'tætәd/  a. 破烂的, 褴褛的
-4474  cellphone  /'selfәun/  n. 蜂窝式便携无线电话；大哥大
+4474  cellphone  /'selfәun/  n. 蜂窝式便携无线电话; 大哥大
 4475  rendition  /ren'diʃәn/  n. 译文, 施舍, 表演
 4476  saloon  /sә'lu:n/  n. 大厅, 沙龙, 酒吧, 会客室
-4477  pleasantly  adv. 和蔼地, 亲切地；友好地；愉快地
+4477  pleasantly  adv. 和蔼地, 亲切地; 友好地; 愉快地
 4478  preseason  /'pri:'si:zn/  a. 活跃季节前的,旺季前的
 4479  unanimously  adv. 全体一致, 无异议, 一致同意
 4480  curfew  /'kә:fju:/  n. 晚钟, 打晚钟时刻, 宵禁
@@ -4486,7 +4486,7 @@
 4486  yen  /jen/  n. 日元(日本货币单位), 渴望, 嗜好; vi. 渴望
 4487  rift  /rift/  n. 裂口, 空隙; vi. 裂开; vt. 使分开, 使割开
 4488  takeoff  /'teikɒ:f/  n. 起飞
-4489  gracefully  adv. 优雅地；温文地
+4489  gracefully  adv. 优雅地; 温文地
 4490  admirable  /'ædmәrәbl/  a. 可钦佩的, 极好的, 令人惊奇的
 4491  encyclopedia  /in.saiklәu'pi:diә/  n. 百科全书
 4492  remorse  /ri'mɒ:s/  n. 懊悔, 良心不安, 自责, 同情
@@ -4502,7 +4502,7 @@
 4502  affidavit  /.æfi'deivit/  n. 宣誓书, 书面陈述
 4503  satire  /'sætaiә/  n. 讽刺文学, 讽刺
 4504  cot  /kɒt/  n. 行军床, 小屋, (家畜等的)棚, (家畜等的)栏
-4505  makeover  n. 化妆美容；大转变
+4505  makeover  n. 化妆美容; 大转变
 4506  behold  /bi'hәuld/  vt. 看到, 注视; vi. 看
 4507  pew  /pju:/  n. 教堂长椅, 会众, 座位; vt. 为(教堂)安装座位, 把...围在一起
 4508  wring  /riŋ/  n. 扭绞, 拧, 挤; vt. 拧, 绞, 扭, 勒索, 折磨, 使痛苦; vi. 蠕动, 扭动, 绞, 扭, 感到痛苦
@@ -4530,7 +4530,7 @@
 4530  insecure  /.insi'kjuә/  a. 不安全的, 不牢靠的, 不坚固的, 不稳定的
 4531  majestic  /mә'dʒestik/  a. 宏伟的, 庄严的
 4532  mathematician  /.mæθәmә'tiʃәn/  n. 数学家
-4533  surreal  /sә'riәl/  a. 超现实主义的；离奇的；不真实的
+4533  surreal  /sә'riәl/  a. 超现实主义的; 离奇的; 不真实的
 4534  cleanse  /klenz/  vt. 使清洁, 净化, 使纯净
 4535  relocation  /.ri:lәu'keiʃәn/  n. 再布置, 变换布置
 4536  lotion  /'lәuʃәn/  n. 洗液
@@ -4542,7 +4542,7 @@
 4542  dynasty  /'dainæsti/  n. 朝代, 王朝
 4543  burglary  /'bә:^lәri/  n. 夜盗行为, 盗窃, 盗窃行为
 4544  coroner  /'kɒrәnә/  n. 验尸官
-4545  generously  adv. 宽大地；慷慨地；丰盛地
+4545  generously  adv. 宽大地; 慷慨地; 丰盛地
 4546  paradoxically  adv. 反论, 荒谬, 自相矛盾, 似非而可能是
 4547  boldly  /'bәuldli/  adv. 大胆地, 显眼地
 4548  preferable  /'prefәrәbl/  a. 更可取的, 更好的, 更合意的
@@ -4550,33 +4550,33 @@
 4550  hydraulic  /hai'drɒ:lik/  a. 与水有关的, 水力的, 水压的
 4551  rediscover  /.ri:dis'kʌvә/  vt. 重新发现
 4552  thee  /ði:/  pron. 你
-4553  forcefully  adv. 激烈地；强有力地；有说服力地
+4553  forcefully  adv. 激烈地; 强有力地; 有说服力地
 4554  rink  /riŋk/  n. 溜冰场, 室内溜冰场; vi. 溜冰
 4555  rafter  /'ræftә/  n. 椽, 筏夫; vt. 装椽于
 4556  resurrect  /.rezә'rekt/  vi. 复活; vt. 使复活, 复兴, 恢复, 盗掘
 4557  individualism  /.indi'vidʒuәlizm/  n. 个人主义, 个人特征
-4558  deli  /'deli/  n. 熟食店；熟食品（等于delicatessen）
+4558  deli  /'deli/  n. 熟食店; 熟食品 (等于delicatessen)
 4559  backfire  /.bæk'faiә/  n. 逆火, 回火, 放火; vi. 放逆火, 预先放火, 发生意外
 4560  resilience  /ri'ziliәns/  n. 弹回, 有弹力, 恢复力
 4561  downright  /'daunrait/  a. 明白的, 率直的, 十足的; adv. 全然, 彻底, 完全
-4562  delicately  adv. 优美地；微妙地；精致地
+4562  delicately  adv. 优美地; 微妙地; 精致地
 4563  menopause  /'menәupɒ:z/  n. 绝经期
-4564  yugoslav  /'ju:ɡәuslɑ:v/  a. 南斯拉夫的；南斯拉夫人的
+4564  yugoslav  /'ju:ɡәuslɑ:v/  a. 南斯拉夫的; 南斯拉夫人的
 4565  halftime  n. 中场休息
 4566  derail  /di'reil/  vt. 使出轨; n. 脱轨器
 4567  individuality  /'indi.vidʒu'æliti/  n. 个性, 个人, 特征
 4568  revitalize  /.ri:'vaitәlaiz/  vt. 使恢复生气, 使复活, 使复兴
 4569  reassurance  /.ri:ә'ʃurәns/  n. 安心, 放心, 再保证
-4570  downsize  /daun'saiz/  vt. 以较小尺寸设计；缩小尺寸；裁减人数
+4570  downsize  /daun'saiz/  vt. 以较小尺寸设计; 缩小尺寸; 裁减人数
 4571  impediment  /im'pedimәnt/  n. 妨碍, 障碍, 阻止, 口吃
 4572  captivity  /kæp'tiviti/  n. 囚禁, 被关
 4573  steward  /'stju:wәd/  n. 管理人, 招待员, 管家, 乘务员
 4574  watery  /'wɒ:tәri/  a. 水的, 湿的, 平淡的, 稀薄的, 水淋淋的
 4575  electromagnetic  /ilektrәj'mæ^nitik/  a. 电磁的, 由电磁石产生的
 4576  kayak  /'kaiæk/  n. 爱斯基摩人划子
-4577  teddy  /'tedi/  n. 连衫衬裤；泰迪玩具熊
+4577  teddy  /'tedi/  n. 连衫衬裤; 泰迪玩具熊
 4578  tentatively  /'tentətɪvlɪ/  adv. 试验性地, 暂时地; 权; 聊且
-4579  awkwardly  adv. 笨拙地；无技巧地
+4579  awkwardly  adv. 笨拙地; 无技巧地
 4580  storefront  /'stɒ:frʌnt/  n. 店面
 4581  bipolar  /bai'pәulә/  a. 有两极的, 双极的
 4582  manageable  /'mænidʒәbl/  a. 易办的, 易管理的, 易控制的
@@ -4639,7 +4639,7 @@
 4639  improbable  /im'prɒbәbl/  a. 不大可能的, 不象发生的, 荒谬可笑的
 4640  roadway  /'rәudwei/  n. 车道, 道路, 轨道
 4641  wrapper  /'ræpә/  n. 包装者, 包裹者, 包装物, 覆盖物, 外包烟叶, 包纸, 书的封皮, 妇女晨衣
-4642  ukrainian  /ju(:)'kreinjәn/  a. 乌克兰的；乌克兰人的
+4642  ukrainian  /ju(:)'kreinjәn/  a. 乌克兰的; 乌克兰人的
 4643  victimize  /'viktimaiz/  vt. 使牺牲, 使受害
 4644  unearth  /.ʌn'ә:θ/  vt. 发掘, 掘出, 从洞中赶出, 揭露, 发现
 4645  ambivalent  /æm'bivәlәnt/  a. 矛盾的, 模棱两可的
@@ -4662,7 +4662,7 @@
 4662  shard  /ʃɑ:d/  n. 陶瓷碎片, 鞘翅, 薄硬壳
 4663  fillet  /'filit/  n. 头带, 带子; vt. 用带缚
 4664  pretest  /'pri:test/  n. 预测; v. 进行预测
-4665  varsity  /'vɑ:sәti/  n. 大学运动代表队；大学
+4665  varsity  /'vɑ:sәti/  n. 大学运动代表队; 大学
 4666  arid  /'ærid/  a. 干燥的, 不毛的
 4667  kettle  /'ketl/  n. 茶壶, 罐
 4668  recruiter  /ri'kru:tә/  n. 招聘人员, 征兵人员
@@ -4689,7 +4689,7 @@
 4689  propulsion  /prә'pʌlʃәn/  n. 推进, 推进力
 4690  evergreen  /'evәgri:n/  n. 常绿树, 常绿植物; a. 常绿的
 4691  attire  /ә'taiә/  n. 服装, 盛装; vt. 使穿衣, 打扮
-4692  backcountry  /'bækkʌntri/  n. 偏僻地区；边远地区；穷乡僻壤; a. 偏僻地区的
+4692  backcountry  /'bækkʌntri/  n. 偏僻地区; 边远地区; 穷乡僻壤; a. 偏僻地区的
 4693  outfielder  /'ajtfi:ldә(r)/  n. 外野手
 4694  recurrence  /ri'kʌrәns/  n. 再现, 再发生, 反复, 循环
 4695  saucer  /'sɒ:sә/  n. 茶碟, 茶托
@@ -4835,7 +4835,7 @@
 4835  remarry  /.ri:'mæri/  v. (使)再婚
 4836  foreman  /'fɒ:mәn/  n. 领班, 工头, 陪审长
 4837  intrusive  /in'tru:siv/  a. 打扰的, 插入的
-4838  confidently  adv. 自信地；安心地
+4838  confidently  adv. 自信地; 安心地
 4839  metabolic  /.metә'bɒlik/  a. 变化的, 变形的, 新陈代谢的
 4840  memorandum  /.memә'rændәm/  n. 备忘录, 外交备忘录, 交易备忘录
 4841  infinitely  /'infinitli/  adv. 无限地, 无数地, 庞大地
@@ -4902,7 +4902,7 @@
 4902  hamstring  /'hæmstriŋ/  n. 后腿腱; vt. 切断腿腱使成跛腿, 使瘫痪
 4903  spearhead  /'spiәhed/  n. 矛尖, 先锋队, 先头部队; vt. 做先锋, 带头
 4904  argentine  /'ɑ:dʒәntain/  n. 银, 银白色金属, 银白色鱼鳞, 阿根廷人; a. 银的, 银色的, 阿根廷的
-4905  taiwanese  /,taiwɑ:'ni:z, -'ni:s/  a. 台湾人的；台湾的
+4905  taiwanese  /,taiwɑ:'ni:z, -'ni:s/  a. 台湾人的; 台湾的
 4906  shallot  /ʃә'lɒt/  n. 葱
 4907  goggle  /'gɒgl/  n. 眼睛瞪视, 护目镜; a. 突出的, 瞪眼的; vi. 瞪眼看, 眼珠转动; vt. 使瞪眼, 使眼珠转动
 4908  medicaid  /'medikeid/  n. 医疗补助方案, 医疗补助项目
@@ -4931,9 +4931,9 @@
 4931  pedagogical  /pedә'^ɔdʒikәl/  a. 教师的, 教学法的, 适宜于教师的
 4932  strikingly  adv. 显著地, 惊人地, 引人注目地
 4933  repository  /ri'pɔzitәri/  n. 贮藏所, 贮物器, 仓库, 博物馆, 店铺, 陈列室, 资源丰富地区, 墓地, 亲信, 知己
-4934  refute  /ri'fju:t. ri:-/  vt. 反驳, 驳斥；驳倒
+4934  refute  /ri'fju:t. ri:-/  vt. 反驳, 驳斥; 驳倒
 4935  spontaneously  adv. 自发, 一时冲动, 出自自然, 不依赖人工, 自然产生, 本能, 自动, 自然而优雅
-4936  mba  abbr. 工商管理学硕士（Master of Business Administration）；海洋生物协会（Marine Biological Association）；主要战区（Main Battle Area）
+4936  mba  abbr. 工商管理学硕士 (Master of Business Administration); 海洋生物协会 (Marine Biological Association); 主要战区 (Main Battle Area)
 4937  pee  /pi:/  n. (英)便士, 小便; vi. 小便
 4938  meticulous  /mә'tikjulәs/  a. 一丝不苟的, 精确的, 过细的
 4939  eminent  /'eminәnt/  a. 显赫的, 杰出的, 有名的
@@ -4964,7 +4964,7 @@
 4964  antioxidant  /.ænti'ɒksidәnt/  n. 抗氧化剂, 防老化剂
 4965  homecoming  /'hәumkʌmiŋ/  n. 归国, 省亲回家, 同学会
 4966  peacekeeper  /'pi:s,ki:pә(r)/  n. (交战国间的)停火执行者(或小组)
-4967  incorrectly  adv. 错误地；不适当地
+4967  incorrectly  adv. 错误地; 不适当地
 4968  forage  /'fɒridʒ/  n. 粮草, 饲料, 搜寻粮草; vt. 喂, 掠夺, 搜寻粮秣; vi. 搜寻粮草, 掠夺
 4969  blah  /blɑ:/  n. 废话
 4970  institutionalize  /,insti'tju:ʃәnәlaiz/  vt. 使制度化, 使成为惯常的行为, 使一成不变, 把...送进疯人院
@@ -5032,7 +5032,7 @@
 5032  frigid  /'frigid/  a. 寒冷的, 严寒的, 冷淡的
 5033  marina  /mә'rinә/  n. 码头
 5034  itinerary  /ai'tinәrәri/  n. 旅程, 旅行指南, 游记; a. 巡回的, 旅程的
-5035  ethos  /'i:θɔs/  n. 气质；民族精神；社会思潮
+5035  ethos  /'i:θɔs/  n. 气质; 民族精神; 社会思潮
 5036  puree  /'pjjәrei/  n. 菜泥, 果泥, 酱, 浓汤; vt. 把...制成浓汤/酱
 5037  nibble  /'nibl/  n. 少量食物, 细咬, 轻咬, 啃; v. 一点一点地咬, 细咬, 吹毛求疵
 5038  ghostly  /'gәustli/  a. 幽灵的, 影子似的, 精神的
@@ -5044,13 +5044,13 @@
 5044  adamant  /'ædәmәnt/  n. 坚硬的东西; a. 非常坚硬的, 坚强的, 固执的
 5045  gush  /gʌʃ/  n. 涌出, 滔滔不绝地讲话; v. 涌出, 迸出, 滔滔不绝的讲话
 5046  overrun  /.әuvә'rʌn/  n. 蔓延, 风行一时, 超过限度; vt. 蔓延, 蹂躏, 超过, 泛滥; vi. 泛滥, 超载限度
-5047  fella  /felә/  n. 小伙子；
+5047  fella  /felә/  n. 小伙子; [俚]伙伴, 伙计
 5048  mini  /'mini/  n. 同类中的极小者, 微型汽车, 超短裙; a. 微型的
 5049  convent  /'kɒnvәnt/  n. 女修道会
 5050  graphite  /'græfait/  n. 石墨
 5051  jig  /dʒig/  n. 吉格快步舞, 快步舞曲, 带锤子的钓钩, 夹具; v. 乱跳, 加工用钩钓鱼, 选筛
 5052  imaginable  /i'mædʒinәbl/  a. 可想像的, 可能的
-5053  unpublished  /.ʌn'pʌbliʃt/  a. 未公开出版的；未发表过的
+5053  unpublished  /.ʌn'pʌbliʃt/  a. 未公开出版的; 未发表过的
 5054  galley  /'gæli/  n. 战舰, 军舰
 5055  covenant  /'kʌvәnәnt/  n. 契约, 盟约; v. 立契约, 缔结盟约
 5056  expulsion  /ik'spʌlʃәn/  n. 逐出, 开除, 驱逐, 排气
@@ -5089,7 +5089,7 @@
 5089  rut  /rʌt/  n. 辙迹, 凹槽, 常规, 惯例, 发情期; vi. 交尾, 发情; vt. 挖槽于
 5090  symposium  /sim'pәuziәm/  n. 讨论会, 座谈会, 专题报告会, 专题论文集
 5091  upstream  /'ʌp'stri:m/  adv. 向上游, 逆流地; a. 向上游的, 逆流而上的
-5092  urgently  adv. 急切地；迫切地；紧急地
+5092  urgently  adv. 急切地; 迫切地; 紧急地
 5093  felon  /'felәn/  n. 重罪犯, 恶棍, 瘭疽
 5094  clarification  /.klærifi'keiʃәn/  n. 澄清, 净化
 5095  vulgar  /'vʌlgә/  a. 粗俗的, 庸俗的, 普通的, 通俗的, 方言的
@@ -5146,14 +5146,14 @@
 5146  palate  /'pælit/  n. 腭, 味觉, 趣味, 爱好
 5147  wreak  /ri:k/  vt. 发泄(怒火), 报仇
 5148  recurrent  /ri'kʌrәnt/  a. 再发生的, 定期重复的, 循环的
-5149  axe  n. 斧, 斧头; vt. 削减(人员、经费、计划、机构等)
+5149  axe  n. 斧, 斧头; vt. 削减(人员, 经费, 计划, 机构等)
 5150  wad  /wɒd/  n. 小软团, 小软块, 一卷, 填料, 大量; vt. 揉成一团, 填塞
 5151  depressive  /di'presiv/  a. 压抑的, 压下的, 沉闷的
 5152  gruesome  /'gru:sәm/  a. 可怕的, 令人毛骨悚然的, 阴森的
 5153  bidder  /'bidә/  n. 出价人, 投标人
 5154  skeletal  /'skelәtәl/  a. 骨骼的, 框架的
 5155  acutely  /ә'kju:tli/  adv. 尖锐地, 剧烈地
-5156  unsuccessfully  adv. 无用；失败地
+5156  unsuccessfully  adv. 无用; 失败地
 5157  hive  /haiv/  n. 蜂房, 闹区, 蜜蜂群; vi. 进入蜂房, 储藏蜜于蜂房, 如蜂般群居; vt. 使进蜂房, 储备
 5158  rodeo  /rәu'deiәu/  n. 竞技表演
 5159  measurable  /'meʒәrәbl/  a. 可测量的, 不久的, 重要的
@@ -5180,7 +5180,7 @@
 5180  drone  /drәun/  n. 雄蜂, 懒惰者, 嗡嗡的声音, 无人驾驶飞机(或船); vi. 嗡嗡作声, 混日子; vt. 低沉地说
 5181  commando  /kә'mɑ:ndәu/  n. 突击队, 突击队员, (南非)布尔人部队
 5182  sitter  /'sitә/  n. 坐着的人, 坐着被画像的人
-5183  modestly  adv. 适当地；谨慎地
+5183  modestly  adv. 适当地; 谨慎地
 5184  thrash  /θræʃ/  vt. 打, 使逆行, 胜过, 推敲, 鞭打; vi. 打谷, 痛打, 剧烈扭动, 逆行; n. 打谷, (划水)鞭状动作
 5185  geology  /dʒi'ɒlәdʒi/  n. 地质学, 地质情况
 5186  hospitalization  /,hɔspitәlai'zeiʃәn/  n. 医院收容, 住院治疗
@@ -5207,7 +5207,7 @@
 5207  fabrication  /.fæbri'keiʃәn/  n. 制造, 建造, 虚构的谎言
 5208  fearless  /'fiәlis/  a. 大胆的, 勇敢的, 无畏的
 5209  clockwise  /'klɒkwaiz/  a. 顺时针方向的; adv. 顺时针方向地
-5210  croat  /'krәuәt/  n. 克罗地亚人；克罗地亚语
+5210  croat  /'krәuәt/  n. 克罗地亚人; 克罗地亚语
 5211  microorganism  /.maikrәu'ɒ:gәnizm/  n. 微生物, 微小动植物
 5212  deceptive  /di'septiv/  a. 迷惑的, 虚伪的, 欺诈的
 5213  strut  /strʌt/  n. 高视阔步, 支柱, 压杆; vi. 趾高气扬地走, 肿胀; vt. 用支柱支撑, 炫耀
@@ -5228,7 +5228,7 @@
 5228  lunchtime  /'lʌntʃtaim/  n. 午餐时间
 5229  quiver  /'kwivә/  n. 震动, 颤抖, 箭袋; vi. 颤抖, 振动; vt. 使颤动; a. 敏捷的
 5230  duke  /dju:k/  n. 公爵
-5231  legitimize  /li'dʒitimaiz/  vt. 使…合法；立为嫡嗣
+5231  legitimize  /li'dʒitimaiz/  vt. 使...合法; 立为嫡嗣
 5232  lobe  /lәub/  n. 叶, 耳垂, 裂片
 5233  ingenious  /in'dʒi:njәs/  a. 灵敏的, 精巧的, 聪明的
 5234  labyrinth  /'læbәrinθ/  n. 迷宫, 难解事物, 迷路
@@ -5240,12 +5240,12 @@
 5240  contagious  /kәn'teidʒәs/  a. 触染性的, 会蔓延的
 5241  inspirational  /.inspә'reiʃәnәl/  a. 凭灵感的, 鼓舞人心的, 神感的
 5242  replay  /.ri:'plei/  vt. 重新比赛, 重演; n. 重赛
-5243  counterproductive  /.kauntәprә'dʌktiv/  a. 反生产的；使达不到预期目标的
+5243  counterproductive  /.kauntәprә'dʌktiv/  a. 反生产的; 使达不到预期目标的
 5244  saliva  /sә'laivә/  n. 唾液, 唾沫, 涎
 5245  disarmament  /dis'ɑ:mәmәnt/  n. 裁军
 5246  autobiographical  /ɔ:tәjbaiә'^ræfik(ә)l/  a. 自传的, 自传体的
 5247  enlighten  /in'laitn/  vt. 教育, 启发, 启蒙, 开导, 教导
-5248  sushi  /'su:ʃi/  n. 寿司（生鱼片冷饭团）
+5248  sushi  /'su:ʃi/  n. 寿司 (生鱼片冷饭团)
 5249  headphone  /'hedfәun/  n. 戴在头上的收话器, 耳机
 5250  sporadic  /spәu'rædik/  a. 偶尔发生的, 零星发生的, 分散的
 5251  sufferer  /'sʌfәrә/  n. 受难者, 被害者, 患者
@@ -5319,13 +5319,13 @@
 5319  transcendent  /træn'sendәnt/  a. 卓越的, 出类拔萃的, 超常的; n. 卓越的人, 超绝物
 5320  tremor  /'tremә/  n. 震动, 颤动
 5321  worrisome  /'wʌrisәm/  a. 令人烦恼的, 麻烦的, 劳碌命的
-5322  solidly  adv. 坚硬地；坚固地；团结一致地
+5322  solidly  adv. 坚硬地; 坚固地; 团结一致地
 5323  unheard  /.ʌn'hә:d/  a. 没有被听到的, 未予倾听的, 未予考虑的
 5324  occupancy  /'ɒkjupәnsi/  n. 占有, 居住, 占用
 5325  planter  /'plæntә/  n. 种植者, 耕作者, 种植机, 花盆
 5326  stormy  /'stɒ:mi/  a. 暴风雨的, 粗暴的, 激烈的
 5327  subjectivity  /,sʌbdʒek'tivәti/  n. 主观, 主观性
-5328  fastball  /'fɑ:stbɔ:l/  n
+5328  fastball  /'fɑ:stbɔ:l/  n. [棒](投手投出的)快球
 5329  knack  /næk/  n. 熟练技术, 巧妙手法, 诀窍
 5330  instructive  /in'strʌktiv/  a. 有益的, 增进知识的
 5331  languish  /'læŋgwiʃ/  vi. 憔悴, 凋萎, 苦思
@@ -5360,9 +5360,9 @@
 5360  medicinal  /me'disinәl/  a. 药用的, 药的, 有益的
 5361  wicker  /'wikә/  n. 柳条; a. 柳条编的
 5362  ketchup  /'ketʃәp/  n. 蕃茄酱
-5363  impatiently  adv. 不耐烦, 忍受不了, 急躁
+5363  impatiently  adv. 不耐烦, 忍受不了, 急躁, [表]急欲, 急切
 5364  matchup  /'mætʃ,ʌp/  n. 火柴, 比赛, 竞赛, 匹配, (足球, 捧球, 蓝球)比赛; v. 相配, 相称, 比赛, 相比, 匹配
-5365  restroom  /'restru:m/  n. 洗手间；休息室；更衣室；厕所
+5365  restroom  /'restru:m/  n. 洗手间; 休息室; 更衣室; 厕所
 5366  immature  /.imә'tjuә/  a. 不成熟的, 未完全发育的, 粗糙的
 5367  dishwasher  /'diʃwɒʃә/  n. 洗碗机, 洗碗工
 5368  harshly  /'hɑ:ʃli/  adv. 粗糙地, 粗暴地, 刺耳地
@@ -5438,7 +5438,7 @@
 5438  waft  /wɑ:ft/  vt. 随风传送, 使飘荡; vi. 飘荡; n. 吹拂, 飘荡
 5439  doorbell  /'dɒ:bel/  n. 门铃
 5440  moody  /'mu:di/  a. 心情不稳的, 郁郁寡欢的, 喜怒无常的
-5441  situational  /sitju'eiʃәnәl. -tʃu-/  a. 环境形成的；情形的
+5441  situational  /sitju'eiʃәnәl. -tʃu-/  a. 环境形成的; 情形的
 5442  guidebook  /'gaidbuk/  n. 指南, 手册, 要览
 5443  wasp  /wɒsp/  n. 黄蜂, 胡蜂, 易怒的人, 刻毒的人
 5444  existential  /.egzis'tenʃәl/  a. 有关存在的
@@ -5478,7 +5478,7 @@
 5478  fantasize  /'fæntәsaiz/  vt.vi. 想象, 出现幻想, 产生幻想, 使幻想化, 幻想
 5479  grassland  /'græslænd/  n. 牧草地, 草原
 5480  idealistic  /ai'diәlistik/  a. 理想主义的, 唯心论的, 唯心主义的, 唯心主义者的
-5481  alaskan  /ә'læskәn/  a. 阿拉斯加的；阿拉斯加州的
+5481  alaskan  /ә'læskәn/  a. 阿拉斯加的; 阿拉斯加州的
 5482  clandestine  /klæn'destin/  a. 偷偷摸摸的
 5483  propagate  /'prɒpәgeit/  vt. 繁殖, 传播, 传送; vi. 繁殖, 蔓延
 5484  weaponry  /'wepәnri/  n. 武器, 军备, 武器设计研制学
@@ -5493,19 +5493,19 @@
 5493  wag  /wæg/  vt. 摇摆, 摇动, 饶舌; vi. 摆动, 喋喋不休; n. 摇摆, 爱说笑打趣的人
 5494  eschew  /is'tʃu:/  vt. 避开, 远避
 5495  schizophrenia  /.skizәu'fri:niә/  n. 精神分裂症
-5496  thankfully  /'θæŋkfulli/  adv. 感激地；感谢地
+5496  thankfully  /'θæŋkfulli/  adv. 感激地; 感谢地
 5497  piety  /'paiәti/  n. 虔诚, 孝敬, 虔诚的行为
 5498  opium  /'әupjәm/  n. 鸦片
 5499  otter  /'ɒtә/  n. 水獭, 水獭皮
 5500  wither  /'wiðә/  vt. 使凋谢, 使消亡, 使畏缩; vi. 枯萎, 衰退
 5501  reimburse  /.ri:im'bә:s/  vt. 付还, 偿还, 赔偿
 5502  almighty  /ɒ:l'maiti/  a. 万能的, 全能的
-5503  bagel  /'beiɡәl/  n. 百吉饼（先蒸后烤的发面圈）；
+5503  bagel  /'beiɡәl/  n. 百吉饼 (先蒸后烤的发面圈); [俚] (体育比赛中) 零蛋
 5504  solace  /'sɒlis/  n. 安慰, 安慰之物; vt. 安慰, 抚慰, 给与安慰, 使轻松
 5505  carnival  /'kɑ:nivәl/  n. 嘉年华会, 狂欢节, 饮宴狂欢
 5506  cancellation  /kænsә'leiʃәn/  n. 取消, 作废, 注销戳
 5507  airliner  /'єәlainә/  n. 班机, 大型客机
-5508  bullpen  /'bjlpen/  n. 牛栏,大房间(尤指候审犯人用的)
+5508  bullpen  /'bjlpen/  n. 牛栏,大房间(尤指候审犯人用的),[棒球]候补队员区
 5509  grossly  /'grәusli/  adv. 非常, 很, 粗
 5510  stratum  /'streitәm/  n. 层, 地层, 阶层
 5511  tar  /tɑ:/  n. 焦油, 柏油, 水手; vt. 涂以焦油, 玷污, 怂恿; a. 焦油的
@@ -5536,14 +5536,14 @@
 5536  tamper  /'tæmpә/  vi. 干预, 拨弄, 贿赂, 损害, 篡改; vt. 篡改; n. 捣棒, 打夯机, 填塞者
 5537  scorn  /skɒ:n/  n. 轻蔑, 藐视, 嘲笑, 被嘲弄的人; vt. 轻蔑, 不屑做
 5538  mash  /mæʃ/  n. 碎麦芽, 饲料, 糊状物; vt. 调情, 捣碎
-5539  temp  /temp/  n
+5539  temp  /temp/  n. [口]临时雇员
 5540  conservationist  /,kәnsә'veiʃәnist/  n. 自然资源保护论者
 5541  scholastic  /skә'læstik/  a. 学校的, 学校教育的, 学者的, 学究的; n. 经院哲学家, 学究, 墨守成规者, 学生
 5542  bunny  /'bʌni/  n. 兔子
 5543  latch  /lætʃ/  n. 门闩; vi. 上闩, 抓住, 占有; vt. 闩上
 5544  mitigation  /.miti'geiʃәn/  n. 缓和, 减轻
 5545  recital  /ri'saitl/  n. 背诵, 吟诵, 详述
-5546  vinaigrette  /,vinei'^ret/  n. 一种油、醋、盐、香料等合成的浓烈调味品
+5546  vinaigrette  /,vinei'^ret/  n. 一种油, 醋, 盐, 香料等合成的浓烈调味品
 5547  munch  /mʌntʃ/  v. 用力咀嚼, 大声咀嚼
 5548  counterterrorism  /'kaʊntəˌterərɪzəm/  n. 以恐怖反恐怖主义, 报复性恐怖主义
 5549  exodus  /'eksәdәs/  n. 大批的离去
@@ -5577,4 +5577,4 @@
 5577  itch  /itʃ/  n. 痒, 渴望, 疥疮; vi. 发痒, 渴望
 5578  latent  /'leitnt/  a. 潜伏性的, 隐藏的; n. 隐约指纹
 5579  formality  /fɒ:'mæliti/  n. 礼节, 拘谨, 正式手续
-5580  facilitator  /fә'siliteitә/  n. 服务商；促进者
+5580  facilitator  /fә'siliteitә/  n. 服务商; 促进者

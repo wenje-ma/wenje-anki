@@ -9,6 +9,10 @@ GR = ROOT / "data" / "NGSL_GR_10_rank.csv"
 OUT = ROOT / "extension.tsv"
 
 PAT = re.compile(r"^[a-z]{3,}$")
+DOMAIN = re.compile(r"(?:[a-z]{1,5}\.\s*)?\[")
+REP = {"；": "; ", "，": ", ", "、": ", ", "：": ": ", "！": "! ", "？": "? ",
+       "（": " (", "）": ") ", "【": " [", "】": "] ", "〔": " (", "〕": ") ",
+       "…": "...", "　": " "}
 BLOCK = {
   "shit", "shits", "shitty", "fuck", "fucked", "fucking", "fucks", "fucker",
   "bitch", "bitches", "bastard", "asshole", "assholes", "damn", "dammit",
@@ -65,25 +69,27 @@ def is_inflection(word, cur):
   return False
 
 
+def norm(text):
+  text = text.replace("\\r", "").replace("\\n", "")
+  for a, b in REP.items():
+    text = text.replace(a, b)
+  return re.sub(r" {2,}", " ", text).strip()
+
+
 def clean_cn(text):
-  lines = [l.strip() for l in (text or "").split("\n") if l.strip()]
-  keep = [l for l in lines if not l.startswith("[")]
+  lines = [norm(l) for l in (text or "").split("\n")]
+  lines = [l for l in lines if l]
+  keep = [l for l in lines if not DOMAIN.match(l)]
+  if not keep:
+    keep = [l for l in lines if not l.startswith("[")]
   return "<br>".join(keep)
 
 
-def clean_def(text):
-  senses = [l.strip() for l in (text or "").split("\n") if l.strip()]
-  return "<br>".join(senses[:4])
-
-
-def block_html(phonetic, definition, source):
-  parts = []
-  if phonetic:
-    parts.append('<div class="ph">/%s/</div>' % phonetic.strip().strip("/"))
-  if definition:
-    parts.append('<div class="def">%s</div>' % definition)
-  parts.append('<div class="src">%s</div>' % source)
-  return "".join(parts)
+def block_html(phonetic):
+  ph = (phonetic or "").strip().strip("/")
+  if not ph:
+    return ""
+  return '<div class="ph">/%s/</div>' % ph
 
 
 def fetch(cur, word):
@@ -121,8 +127,7 @@ def main():
       continue
     if is_inflection(w, cur):
       continue
-    src = "NGSL-GR 1.0 #%s" % r["WordID"]
-    rows.append((w, block_html(row[1], clean_def(row[2]), src), clean_cn(row[3]), BANDS[0][0], DECK))
+    rows.append((w, block_html(row[1]), clean_cn(row[3]), BANDS[0][0], DECK))
     seen.add(w)
 
   for tag, label, lo, hi in BANDS[1:]:
@@ -138,8 +143,7 @@ def main():
         continue
       if is_inflection(w, cur):
         continue
-      src = "%s #%d" % (label, row[4])
-      rows.append((w, block_html(row[1], clean_def(row[2]), src), clean_cn(row[3]), tag, DECK))
+      rows.append((w, block_html(row[1]), clean_cn(row[3]), tag, DECK))
       seen.add(w)
 
   with open(OUT, "w", encoding="utf-8", newline="") as f:

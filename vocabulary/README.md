@@ -26,8 +26,8 @@
 | `data/NAWL_12_def_en.csv` | NAWL 学习者释义, 带词性 |
 | `data/NGSL_GR_10_rank.csv` | NGSL-GR 1.0, 5,050 词, 按频次排序只有 `WordID`, `Word` 两列, 无释义 |
 | `data/ecdict-repo/stardict.db` | ECDICT 1.0.28, 音标, 英文释义, 中文释义, COCA 与 BNC 频次, 变形表, 851 MB 不入库 |
-| `ngsl_nawl.tsv` | 第一层成品四列 (正面, 背面, 中文提示, 标签), 可重导入 |
-| `extension.tsv` | 扩展层五列 (正面, 背面, 中文提示, 标签, 牌组名), 可重导入 |
+| `ngsl_nawl.tsv` | 第一层成品四列 (正面, 音标, 中文释义, 标签), 可重导入 |
+| `extension.tsv` | 扩展层五列 (正面, 音标, 中文释义, 标签, 牌组名), 可重导入 |
 | `wordlist.txt` | 第一层通读清单, 序号 单词 音标 中文, 按频次从高到低 |
 | `wordlist_ext.txt` | 扩展层通读清单, 同上格式
  |
@@ -43,9 +43,11 @@ Browne, C., Culligan, B. & Phillips, J. (2013). The New General Service List / N
 
 ## 卡面
 
-正面只有单词. 背面三块: 音标, 英文释义, 词性与频次段. 中文在第三个字段 `Chinese`, 模板里写成 `{{hint:Chinese}}`, 渲染成"显示提示"链接, 点一下才出来.
+正面只有单词. 背面两块: 音标, 中文释义. 英文释义不上卡面, 频次段只留在标签里 (`tag:band-8000` 一类), 卡面上不再出现 `NGSL 1.2 #1` 这类来源行. 三个字段沿用旧名: `Word`, `Answer` (只存音标), `Chinese`.
 
-英文释义取 NGSL 与 NAWL 官网的学习者释义 (easy English, 用受控词汇写), 不用 ECDICT 的 WordNet 释义: 后者不控词汇难度, 还会出现 `the` 释作 "See Thee" 这类错条. 52 个补充词没有官方释义, 用 ECDICT 兜底.
+中文释义取 ECDICT, 直接显示在背面, 不再藏成提示. 释义先丢掉 `[计]` `[医]` 一类领域行, 只留普通义项; 整条都是领域行的词 (online, semi, multi) 则去掉方括号标签留正文. 全角标点按 STYLE.md §3 降半角.
+
+NGSL 与 NAWL 的学习者英文释义仍留在 `data/` 下, 只是不进卡面.
 
 标签 `NGSL` `ngsl-1k` `ngsl-2k` `ngsl-3k` `NAWL` `nawl-b1` 至 `nawl-b16` `NGSL-SUP`, 按频段筛选用 `tag:ngsl-2k`.
 

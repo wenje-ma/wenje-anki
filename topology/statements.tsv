@@ -1,0 +1,41 @@
+正面	背面	标签
+命题 1.1 (\(\mathbb{R}\) 中的连通集与紧集)	\(\mathbb{R}\) 的子集连通当且仅当它是区间; 紧当且仅当它闭且有界.	topo::S1
+定义 1.2 (拓扑空间)	集合 \(X\) 配上一族开集 \(\mathcal{O}\subset\mathcal{P}\left(X\right)\) 称为拓扑空间, 要求: (1) \(\emptyset,X\in\mathcal{O}\); (2) 任意 \(U,V\in\mathcal{O}\) 有 \(U\cap{}V\in\mathcal{O}\); (3) 任意 \(\mathcal{A}\subset\mathcal{O}\) 有 \(\bigcup\mathcal{A}\in\mathcal{O}\).	topo::S1
+定义 1.3 (闭集)	称 \(F\subset{}X\) 是闭集, 若 \(X-F\) 是开集; 度量空间中单点集是闭集.	topo::S1
+命题 1.4 (闭集的运算)	闭集族的任意交闭, 有限并闭; 开集族的任意并开, 有限交开.	topo::S1
+定义 1.5 (粗细, 平凡拓扑与离散拓扑)	若 \(\mathcal{O}\subset\mathcal{O}'\), 称 \(\mathcal{O}'\) 比 \(\mathcal{O}\) 细. 只有 \(\emptyset,X\) 开的是平凡拓扑, 所有子集都开的是离散拓扑.	topo::S1
+定义 1.6 (拓扑基)	一族子集 \(\mathcal{B}\) 称为 \(X\) 上某拓扑的基, 若 \(X=\bigcup_{B\in\mathcal{B}}B\), 且对任意 \(x\in{}X\) 与 \(B_1,B_2\in\mathcal{B}\) 满足 \(x\in{}B_1\cap{}B_2\), 存在 \(B_3\in\mathcal{B}\) 使 \(x\in{}B_3\subset{}B_1\cap{}B_2\); 该拓扑的开集恰为 \(\mathcal{B}\) 中元素之并.	topo::S1
+定理 1.7 (基判据)	\(\mathcal{B}\) 是拓扑 \(\mathcal{O}\) 的基当且仅当 \(\mathcal{B}\subset\mathcal{O}\), 且对任意 \(O\in\mathcal{O}\) 与 \(x\in{}O\) 存在 \(B\in\mathcal{B}\) 使 \(x\in{}B\subset{}O\).	topo::S1
+定义 1.8 (连续映射)	称 \(f:X\to{}Y\) 连续, 若对任意开集 \(U\subset{}Y\), 原像 \(f^{-1}\left(U\right)\) 是 \(X\) 中的开集.	topo::S1
+命题 1.9 (连续的复合与基上的判定)	连续映射的复合连续; 验证 \(f:X\to{}Y\) 连续只需对 \(Y\) 的基元素 \(U\) 验证 \(f^{-1}\left(U\right)\) 开.	topo::S1
+定义 1.10 (同胚)	连续双射 \(f:X\to{}Y\) 若其逆也连续, 称为同胚; \(x\mapsto{}px\) (\(p>0\)) 是 \(\mathbb{R}\) 的自同胚.	topo::S1
+定义 1.11 (闭包, 内部与边界)	\(A\subset{}X\) 的闭包 \(\overline{A}\) 是包含 \(A\) 的最小闭集; 内部是含于 \(A\) 的最大开集; 边界是 \(\overline{A}\) 与内部的差.	topo::S1
+定义 1.12 (稠密与可分)	称 \(A\subset{}X\) 稠密, 若 \(\overline{A}=X\); 有可数稠密子集的空间称为可分的.	topo::S1
+定义 1.13 (极限点与孤立点)	称 \(x\) 是 \(A\) 的极限点, 若 \(x\) 的每个邻域都含 \(A-\left\{x\right\}\) 的点; 不是极限点的 \(A\) 中点是孤立的.	topo::S1
+命题 1.14 (连续函数构成代数)	设 \(C\left(X\right)\) 是 \(X\) 上连续实值函数之集, 则它对加法与乘法封闭, 含常值 \(1\), 且绝对值仍连续.	topo::S1
+定义 1.15 (邻域与序列收敛)	\(x\) 的邻域是含 \(x\) 的开集. 称 \(x_n\to{}x\), 若对 \(x\) 的每个邻域 \(V\) 存在 \(N\) 使 \(n\ge{}N\) 时 \(x_n\in{}V\).	topo::S1
+命题 1.16 (乘积拓扑的刻画)	\(X\times{}Y\) 上的乘积拓扑以 \(U\times{}V\) 为基 (\(U,V\) 各自开); 它是使两个投影都连续的最粗拓扑. 映射 \(z\mapsto\left(f_1\left(z\right),f_2\left(z\right)\right)\) 连续当且仅当两个分量都连续. 任意乘积 \(\prod_{i\in{}I}X_i\) 同理, 其基是有限个坐标的非平凡开集之积 (柱集).	topo::S1
+定义 2.1 (连通空间)	称 \(X\) 连通, 若它不能写成两个不交非空开集之并; 子集 \(A\subset{}X\) 连通指它在子空间拓扑下连通.	topo::S2
+定理 2.2 (连续像连通)	若 \(f:X\to{}Y\) 连续且 \(X\) 连通, 则 \(f\left(X\right)\) 连通.	topo::S2
+定义 2.3 (凸集)	称 \(K\subset\mathbb{R}^n\) 凸, 若 \(K\) 中任意两点之间的连线段含于 \(K\); 凸集对凸组合封闭, 即 \(\sum_i\lambda_ix_i\in{}K\) 只要 \(x_i\in{}K\), \(\lambda_i\ge0\), \(\sum_i\lambda_i=1\).	topo::S2
+命题 2.4 (凸集路径连通)	\(\mathbb{R}^n\) 中的凸集路径连通, 从而连通.	topo::S2
+定理 2.5 (路径连通蕴含连通)	路径连通空间连通.	topo::S2
+定理 2.6 (夹逼与闭包保持连通)	若 \(E\) 连通且 \(E\subset{}D\subset\overline{E}\), 则 \(D\) 连通; 特别地连通集的闭包连通.	topo::S2
+定理 2.7 (连通族之并)	若连通集族中任意两个都可由族中有限个成员连成链 (例如有公共点), 则其并连通.	topo::S2
+定义 3.1 (开覆盖与紧致)	\(X\) 的开覆盖是一族开集 \(\left\{U_i\right\}\) 使 \(\bigcup_iU_i=X\); 若从中能取出有限个仍覆盖 \(X\), 称它有有限子覆盖. 每个开覆盖都有有限子覆盖的空间称为紧致空间.	topo::S3
+定理 3.2 (连续像紧)	紧空间的连续像是紧的: 若 \(f:X\to{}Y\) 连续且 \(X\) 紧, 则 \(f\left(X\right)\) 紧.	topo::S3
+定理 3.3 (紧空间的闭子集紧)	若 \(X\) 紧, 则 \(X\) 的每个闭子集紧.	topo::S3
+定理 3.4 (Hausdorff 空间中紧集闭)	若 \(X\) 是 Hausdorff 空间, 则 \(X\) 的每个紧子集闭.	topo::S3
+定理 3.5 (有限交性质)	设 \(X\) 紧, \(\mathcal{F}\) 是 \(X\) 的一族闭子集, 且其中任意有限个交非空, 则 \(\bigcap_{F\in\mathcal{F}}F\) 非空.	topo::S3
+命题 3.6 (\(\mathbb{R}^n\) 中的紧集)	\(\mathbb{R}^n\) 的子集紧当且仅当它闭且有界.	topo::S3
+定理 3.7 (紧集上的极值)	紧集上的连续实值函数取到最大值与最小值.	topo::S3
+定理 3.8 (Tychonoff 定理)	任意一族紧空间的乘积在乘积拓扑下紧.	topo::S3
+命题 4.1 (度量空间的序列刻画)	在度量空间中, \(x\) 是 \(A\) 的极限点当且仅当有 \(\left\{x_n\right\}\subset{}A-\left\{x\right\}\) 使 \(x_n\to{}x\); \(A\) 闭当且仅当其中收敛序列的极限仍在 \(A\) 中.	topo::S4
+定理 4.2 (序列紧度量空间有可数基)	序列紧的度量空间有可数基.	topo::S4
+定理 4.3 (度量空间中紧与序列紧)	度量空间紧当且仅当每个序列都有收敛子列.	topo::S4
+定义 4.4 (Cauchy 列)	度量空间中的序列 \(\left\{x_i\right\}\) 称为 Cauchy 列, 若 \(\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0\).	topo::S4
+定义 4.5 (完备度量空间)	每个 Cauchy 列都收敛 (极限属于该空间) 的度量空间称为完备的.	topo::S4
+定理 4.6 (完备空间的闭子集完备)	完备度量空间的闭子集在诱导度量下完备.	topo::S4
+命题 4.8 (\(\mathbb{R}^n\) 完备)	\(\mathbb{R}^n\) 在通常度量下完备.	topo::S4
+定理 4.10 (Baire 纲定理)	若 \(X\) 完备, 则可数个稠密开集之交仍稠密, 特别地非空.	topo::S4
+推论 4.11 (递增闭集的覆盖)	若 \(X\) 完备且 \(X=\bigcup_iF_i\), 其中 \(F_1\subset{}F_2\subset\cdots\) 是递增闭集, 则某个 \(F_i\) 有内点.	topo::S4

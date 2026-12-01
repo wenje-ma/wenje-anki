@@ -17,19 +17,17 @@ FIELDS = ["Word", "Answer", "Chinese"]
 
 CSS = """.card {
   font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
-  font-size: 22px;
+  font-size: 24px;
   text-align: center;
   color: #222;
   background: #fff;
 }
 .ph { color: #6b7280; font-size: 15px; margin-top: 6px; }
-.def { margin-top: 14px; line-height: 1.6; text-align: left; }
-.src { color: #9aa0a6; font-size: 12px; margin-top: 16px; }
-.hint { color: #9c3b58; font-size: 15px; }
+.def { margin-top: 14px; font-size: 20px; line-height: 1.6; text-align: left; }
 """
 
 QFORMAT = "{{Word}}"
-AFORMAT = "{{FrontSide}}<hr id=answer>{{Answer}}{{hint:Chinese}}"
+AFORMAT = '{{FrontSide}}<hr id=answer>{{Answer}}<div class="def">{{Chinese}}</div>'
 
 
 def ensure_notetype(col):

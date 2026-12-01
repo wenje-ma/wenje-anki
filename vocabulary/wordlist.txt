@@ -3,7 +3,7 @@
    3  and  /ænd/  conj. 和, 与
    4  of  /ɒv/  prep. 的, 属于
    5  to  /tu:/  prep. 到, 向, 趋于; adv. 向前
-   6  a  /ei/  第一个字母 A; 一个; 第一的; art
+   6  a  /ei/  第一个字母 A; 一个; 第一的
    7  in  /in/  prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着; adv. 进入, 朝里, 在里面, 在屋里; a. 在里面的, 在朝的
    8  have  /hæv/  vt. 有, 怀有, 拿, 进行; aux. 已经
    9  it  /it/  pron. 它
@@ -258,7 +258,7 @@
  258  spend  /spend/  vt. 花费, 浪费, 度过, 消耗, 消磨; vi. 花费, 用尽
  259  head  /hed/  n. 头, 头脑, 领袖, 脑袋, 最前的部分; vt. 为首, 朝向, 前进, 用头顶; vi. 朝特定方向行进, (作物)结穗
  260  car  /kɑ:/  n. 汽车, 客车
- 261  learn  /lә:n/  vt. 学习；认识到；得知
+ 261  learn  /lә:n/  vt. 学习; 认识到; 得知
  262  level  /'levl/  n. 水平, 水准, 平地; a. 同高的, 平坦的, 齐平的, 水平的; vt. 弄平, 夷平, 使同等, 瞄准, 对准
  263  person  /'pә:sn/  n. 人, 人身, 人称
  264  experience  /ik'spiәriәns/  n. 经历, 经验, 体验; vt. 经历, 经验, 体验
@@ -327,7 +327,7 @@
  327  base  /beis/  n. 底部, 垒, 基础, 基地; vt. 以...作基础; a. 卑鄙的, 低劣的
  328  probably  /'prɒbәbli/  adv. 大概, 或许
  329  suggest  /sәg'dʒest/  vt. 提议, 建议, 促成, 暗示, 启发, 使人想起
- 330  past  /pɑ:st/  n. 过去, 昔时, 往事, 早年经历, 过去时; a. 过去的, 结束的, 卸任的, 过去时的; prep. 越过, 晚于, 超越, 超出...的可能性(能力、范围等)
+ 330  past  /pɑ:st/  n. 过去, 昔时, 往事, 早年经历, 过去时; a. 过去的, 结束的, 卸任的, 过去时的; prep. 越过, 晚于, 超越, 超出...的可能性(能力, 范围等)
  331  power  /'pauә/  n. 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率; vt. 使...有力量, 供以动力, 激励
  332  test  /test/  n. 测试, 试验, 化验, 检验, 考验, 甲壳; vt. 测试, 试验, 化验; vi. 接受测验, 进行测试
  333  visit  /'vizit/  n. 拜访, 访问, 游览, 视察; vt. 拜访, 访问, 参观, 视察, 降临; vi. 访问, 参观, 闲谈
@@ -464,7 +464,7 @@
  464  maybe  /'meibi:/  adv. 也许, 大概; n. 可能性
  465  community  /kә'mju:niti/  n. 社区, 公众, 共有, 共同体
  466  else  /els/  a. 别的, 其他的; adv. 另外, 否则, 不然
- 467  particular  /pә'tikjulә/  n. 一项(或条、点), 个别项目, 详细说明; a. 特别的, 独有的, 挑剔的, 详尽的
+ 467  particular  /pә'tikjulә/  n. 一项(或条, 点), 个别项目, 详细说明; a. 特别的, 独有的, 挑剔的, 详尽的
  468  role  /rәul/  n. 角色, 职责, 任务
  469  join  /dʒɒin/  vi. 参加, 结合, 加入; vt. 连接, 结合, 参加, 加入; n. 连接, 结合, 接合点
  470  difficult  /'difikәlt/  a. 困难的
@@ -523,7 +523,7 @@
  523  list  /list/  n. 目录, 名单, 明细表, 布条, 条纹, 列表, 序列, 数据清单; vt. 列出, 列于表上, 记入名单内, 装布条; vi. 列于表上
  524  wish  /wiʃ/  n. 希望, 愿望, 祝愿, 命令, 请求; vt. 愿, 想要, 希望, 祝愿; vi. 希望
  525  therefore  /'ðєәfɒ:/  adv. 因此, 所以
- 526  wear  /wєә/  n. 穿着, 戴, 使用, 耗损, 服装, 耐久性; vt. 穿着, 戴, 留(须、发等), 呈现, 磨损, 磨成, 耗损, 使疲乏, 消磨; vi. 磨损, 变旧, 耐久, 渐变, 渐渐消失
+ 526  wear  /wєә/  n. 穿着, 戴, 使用, 耗损, 服装, 耐久性; vt. 穿着, 戴, 留(须, 发等), 呈现, 磨损, 磨成, 耗损, 使疲乏, 消磨; vi. 磨损, 变旧, 耐久, 渐变, 渐渐消失
  527  fund  /fʌnd/  n. 基金, 资金, 存款, 财源, 贮藏; vt. 提供资金, 积累
  528  rest  /rest/  n. 休息, 睡眠, 安息, 稍息, 静止, 支架, 休息处, 其余者, 剩余部分; vi. 休息, 睡, 长眠, 安心, 静止, 停止, 安置, 依赖; vt. 使休息, 使支撑, 把...寄托于
  529  kid  /kid/  n. 小山羊, 小山羊肉, 小孩, 欺骗; a. 小山羊皮制的; v. 哄骗, 嘲弄
@@ -559,7 +559,7 @@
  559  performance  /pә'fɒ:mәns/  n. 施行, 工作情况, 成绩, 行为, 表现, 演出
  560  chance  /tʃæns. tʃɑ:ns/  n. 机会, 意外, 可能性; vi. 偶然发生; vt. 冒险
  561  accept  /әk'sept/  vt. 接受, 承认, 同意, 相信, 赞成, 承担, 承兑, 采纳, 接纳, 容忍; vi. 同意
- 562  society  /sә'saiәti/  n. 社会；社交界；交往；社团
+ 562  society  /sә'saiәti/  n. 社会; 社交界; 交往; 社团
  563  technology  /tek'nɒlәdʒi/  n. 技术, 工业技术, 术语
  564  mention  /'menʃәn/  n. 提到, 言及, 陈述; vt. 提到, 提及
  565  choice  /tʃɒis/  n. 选择, 精选品, 选择权; a. 精选的, 挑三拣四的, 上等的
@@ -632,7 +632,7 @@
  632  attack  /ә'tæk/  n. 攻击, 抨击; vt. 攻击, 抨击, 动手干; vi. 攻击
  633  foreign  /'fɒ:rin/  a. 外国的, 外交的, 外省的, 外来的, 不相关的
  634  surprise  /sә'praiz/  n. 惊奇, 奇袭, 诧异; vt. 使惊奇, 撞见, 奇袭
- 635  feature  /'fi:tʃә/  n. 面孔的一部分(如眼、口等), 特征, 容貌, 特色, 特写; vt. 是...的特色, 特写, 放映; vi. 起重要作用
+ 635  feature  /'fi:tʃә/  n. 面孔的一部分(如眼, 口等), 特征, 容貌, 特色, 特写; vt. 是...的特色, 特写, 放映; vi. 起重要作用
  636  factor  /'fæktә/  n. 因素, 因数, 系数, 基因, 代理人
  637  pretty  /'priti/  a. 漂亮的, 优美的, 机灵的, 狡猾的, 恰当的; adv. 相当, 颇
  638  recently  /'ri:sntli/  adv. 最近
@@ -673,7 +673,7 @@
  673  worker  /'wә:kә/  n. 工人, 劳动者
  674  press  /pres/  n. 压, 揿, 按, 人群, 印刷机, 压力, 出版社, 记者, 报刊, 新闻舆论, 紧迫; vt. 压, 压榨, 紧抱, 逼迫, 推进, 强迫征募, 催逼; vi. 压, 重压, 催促, 拥挤, 奋力前进, 受压
  675  whatever  /hwɒt'evә/  pron. 无论什么
- 676  necessary  /'nesisәri/  a. 必要的；必然的；必需的
+ 676  necessary  /'nesisәri/  a. 必要的; 必然的; 必需的
  677  region  /'ri:dʒәn/  n. 区域, 地带, 地区, 领域, 范围, 区
  678  growth  /grәuθ/  n. 生长, 栽培, 增长
  679  evening  /'i:vniŋ/  n. 傍晚, 晚间, 末期
@@ -968,7 +968,7 @@
  968  university  /.ju:ni'vә:siti/  n. 大学
  969  easily  /'i:zili/  adv. 容易地, 轻易地, 流利地
  970  agency  /'eidʒәnsi/  n. 代理机构, 经销商, 中介
- 971  dollar  /'dɒlә/  n. 美元, 元(加、澳等国货币单位)
+ 971  dollar  /'dɒlә/  n. 美元, 元(加, 澳等国货币单位)
  972  garden  /'gɑ:dn/  n. 花园, 果园, 菜园; vi. 栽培花木; vt. 造园
  973  fix  /fiks/  vt. 使固定, 修理, 准备, 安装, 凝视, 牢记, 确定, 整理; vi. 固定, 注视, 确定; n. 困境, 方位, 维修, 贿赂
  974  ahead  /ә'hed/  a. 领先的, 预先的, 向前的; adv. 领先, 预先, 向前, 胜于, 在前面, 在将来
@@ -1519,7 +1519,7 @@
 1519  literature  /'litәrәtʃә/  n. 文学, 文艺, 著作
 1520  victim  /'viktim/  n. 受害人, 牺牲者, 牺牲品
 1521  threaten  /'θretn/  vt. 恐吓, 威胁, 预示...的凶兆; vi. 威胁, 恫吓, 可能来临
-1522  division  /di'viʒәn/  n. 分, 分开, 除法, 部门(如部、处、系等), 师
+1522  division  /di'viʒәn/  n. 分, 分开, 除法, 部门(如部, 处, 系等), 师
 1523  secure  /si'kjuә/  a. 无虑的, 安心的, 安全的, 可靠的, 保险的; vt. 固定, 获得, 保证, 使安全, 掩护, 招致; vi. 停止操作, 船抛锚
 1524  amaze  /ә'meiz/  vt. 使吃惊
 1525  device  /di'vais/  n. 装置, 设计, 策略, 发明物, 设备
@@ -1649,7 +1649,7 @@
 1649  mental  /'mentl/  a. 心智的, 精神病的, 心理的, 颏的; n. 精神病患者
 1650  participant  /pɑ:'tisipәnt/  n. 参加者, 参与者; a. 有份的, 参加的, 参与的
 1651  vision  /'viʒәn/  n. 视觉, 眼光, 视力, 幻想; vt. 梦见, 想象, 显示
-1652  personality  /.pә:sә'næliti/  n. 个性, 人格, (团体、地方、国家)特有特性, 名人
+1652  personality  /.pә:sә'næliti/  n. 个性, 人格, (团体, 地方, 国家)特有特性, 名人
 1653  specifically  /spi'sifikli/  adv. 特定地, 明确地, 按特性
 1654  fat  /fæt/  n. 脂肪, 脂油, 肥肉; a. 肥的, 胖的, 油腻的; n. 文件分配表
 1655  entry  /'entri/  n. 登录, 条目, 进入, 入口, 报关
@@ -1666,7 +1666,7 @@
 1666  shout  /ʃaut/  n. 呼喊, 喊声; vi. 呼喊, 喊叫, 嚷; vt. 高喊
 1667  yard  /jɑ:d/  n. 码, 庭院, 工场
 1668  constant  /'kɒnstәnt/  n. 常数, 恒量; a. 不变的, 一定的, 时常的
-1669  significantly  adv. 值得注目地；意味深长地
+1669  significantly  adv. 值得注目地; 意味深长地
 1670  hill  /hil/  n. 小山, 丘陵, 小土堆; vt. 作成土堆, 堆成小丘
 1671  considerable  /kәn'sidәrәbl/  a. 相当的, 可观的, 重要的
 1672  instruction  /in'strʌkʃәn/  n. 指令, 教导, 命令
@@ -1704,7 +1704,7 @@
 1704  latter  /'lætә/  a. 后者的, 较后的, 近来的
 1705  plate  /pleit/  n. 碟, 盘子, 盆中物, 金属板, 图版, 金银餐具, 印版, 金属牌(照); vt. 镀金, 电镀, 用金属板固定, 给...装钢板, 为...制印版
 1706  ban  /bæn/  n. 禁令; vt. 禁止, 取缔
-1707  steal  /sti:l/  vt. 剽窃；偷偷地做；偷窃；vi. 窃取；偷偷地行动；
+1707  steal  /sti:l/  vt. 剽窃; 偷偷地做; 偷窃; vi. 窃取
 1708  protest  /prә'test/  n. 抗议, 反对, 抗议书, 断言; v. 反对, 抗议, 断言
 1709  index  /'indeks/  n. 索引, 指针, 指数, 指标; vt. 编入索引中, 指出; vi. 做索引
 1710  sad  /sæd/  a. 忧愁的, 悲哀的
@@ -1791,7 +1791,7 @@
 1791  smell  /smel/  n. 味道, 气味, 嗅觉, 嗅, 臭味, 气息; vt. 闻, 探出, 察觉, 发出...的气味; vi. 嗅, 散发气味, 发臭
 1792  prior  /'praiә/  a. 更重要的, 较早的, 在先的; n. 小隐修院院长, 大隐修院副院长
 1793  priority  /prai'ɒriti/  n. 优先权, 优先
-1794  online  [计] 联机
+1794  online  联机
 1795  phrase  /freiz/  n. 惯用语, 词组, 成语, 措词, 乐句; vt. 用短语表达, 把(乐曲)分成短句
 1796  pilot  /'pailәt/  n. 飞行员, 领航员, 航船者, 导向器, 驾驶仪, 向导, 领导人; vt. 领航, 驾驶, 引导, 试用; a. 引导的, 控制的, 试点的
 1797  stable  /'steibl/  n. 马房, 牛棚; a. 稳定的, 安定的, 坚固的, 坚定的; vt. 赶入马房
@@ -1927,7 +1927,7 @@
 1927  mathematics  /.mæθә'mætiks/  n. 数学
 1928  upper  /'ʌpә/  a. 上面的, 较高的, 上级的, 上院的, 穿在外面的, 北部的, 地表的, 后期的; n. 鞋帮, 上齿
 1929  creation  /kri:'eiʃәn/  n. 创造, 创作物, 发明
-1930  occupy  /'ɒkjupai/  vt. 占领, 占(时间、空间等), 住进, 担任, 使从事, 使全神贯注
+1930  occupy  /'ɒkjupai/  vt. 占领, 占(时间, 空间等), 住进, 担任, 使从事, 使全神贯注
 1931  outline  /'autlain/  n. 大纲, 轮廓, 概要; vt. 描画轮廓, 描述要点; n. 大纲, 分级, 轮廓
 1932  sufficient  /sә'fiʃәnt/  a. 充分的, 足够的
 1933  update  /ʌp'deit/  vt. 更新, 使现代化; n. 更新
@@ -1968,7 +1968,7 @@
 1968  rapidly  /'ræpidli/  adv. 飞快地, 迅速地, 赶紧地
 1969  efficient  /i'fiʃәnt/  a. 有效率的, 能干的
 1970  revolution  /.revә'lu:ʃәn/  n. 革命, 大变革, 旋转, 转数, 循环
-1971  delight  /di'lait/  n. 高兴, 愉快; vt. 使高兴, 乐于; vi. 感到高兴(或愉快、快乐)
+1971  delight  /di'lait/  n. 高兴, 愉快; vt. 使高兴, 乐于; vi. 感到高兴(或愉快, 快乐)
 1972  spell  /spel/  n. 符咒, 魅力, 轮值, 轮班, 工作时间, 一次发作; vt. 拼写, 拼成, 琢磨, 理解, 招致, 轮换, 迷住; vi. 轮换, 拼字
 1973  premise  /'premis/  n. 前提, 房屋连地基, 上述各项; vt. 预先提出, 引出, 作为...的前提; vi. 作出前提
 1974  lean  /li:n/  n. 瘦肉, 倾斜, 倾斜度; a. 瘦的, 贫乏的, 歉收的; vi. 倚靠, 倾斜, 依赖
@@ -2003,7 +2003,7 @@
 2003  dominate  /'dɒmineit/  v. 支配, 占优势
 2004  supplier  /sә'plaiә/  n. 供应者, 供给国, 供应商
 2005  prize  /praiz/  n. 奖赏, 奖金, 奖品, 战利品, 捕获; a. 得奖的; vt. 珍视, 估价, 捕获, 撬, 撬动
-2006  typically  /'tipikәli/  adv. 代表性地；作为特色地
+2006  typically  /'tipikәli/  adv. 代表性地; 作为特色地
 2007  peer  /piә/  n. 同等的人, 匹敌, 贵族; vi. 凝视, 窥视, 费力地看, 隐现; vt. 与...同等, 封为贵族
 2008  pension  /'penʃәn/  n. 养老金, 退休金, 津贴, 年金, 抚恤金, 膳宿学校, 膳宿费; vt. 发给退休金, 用津贴拉拢
 2009  wing  /wiŋ/  n. 翅膀, 翼, 机翼, 派别; vt. 给...装上翼, 飞过, 使飞, 空运, 增加...速度; vi. 飞行
@@ -2740,7 +2740,7 @@
 2740  stir  /stә:/  n. 骚动, 轰动, 搅动, 监狱; vt. 移动, 摇动, 激起, 惹起, 搅拌; vi. 走动, 传播, 搅拌
 2741  excitement  /ik'saitmәnt/  n. 刺激, 兴奋
 2742  sigh  /sai/  n. 叹息; vi. 叹息, 渴望; vt. 叹息着说
-2743  pregnancy  /'preɡnәnsi/  n. 怀孕；丰富, 多产；意义深长
+2743  pregnancy  /'preɡnәnsi/  n. 怀孕; 丰富, 多产; 意义深长
 2744  experimental  /ik.speri'mentәl/  a. 实验的, 根据实验的
 2745  institutional  /.insti'tju:ʃәnәl/  a. 制度的, 公共机构的, 学会的
 2746  slice  /slais/  n. 薄的切片, 一部分, 菜刀; vt. 切成薄片, 切下; vi. 切
@@ -2761,7 +2761,7 @@
 2761  tongue  /tʌŋ/  n. 舌, 语言能力, 讲话方式, 语言; vt. 舔, 斥责, 发...的音; vi. 使用舌头, 吹管乐器
 2762  server  /'sә:vә/  n. 服伺者, 上菜用具, 发球员; n. 服务器
 2763  structural  /'strʌktʃәrәl/  a. 结构的, 建筑的
-2764  website  n. 网站（全球资讯网的主机站）
+2764  website  n. 网站 (全球资讯网的主机站)
 2765  fool  /fu:l/  n. 愚人, 受骗者, 奶油拌水果; vt. 愚弄, 欺骗, 浪费; vi. 干傻事, 开玩笑, 游荡
 2766  alongside  /ә'lɒŋ'said/  adv. 在旁边, 靠拢着; prep. 在...旁边, 与...在一起
 2767  unite  /ju:'nait/  vi. 联合, 接合, 混合; vt. 使联合, 统一, 使粘合, 使结合
@@ -2805,7 +2805,7 @@
 2805  insure  /in'ʃuә/  vt. 保险, 确保; vi. 投保
 2806  ashamed  /ә'ʃeimd/  a. 惭愧的, 羞耻的
 2807  found  /faund/  vt. 建立, 创立, 铸造; find的过去式和过去分词
-2808  blog  n. 博客；部落格；网络日志
+2808  blog  n. 博客; 部落格; 网络日志
 2809  thirst  /θә:st/  n. 口渴, 渴望; vi. 口渴, 渴望
 2810  repertoire  /'repәtwɑ:/  n. 全部剧目, 全部技能, 全部节目, 全部作品
 2811  obtain  /әb'tein/  vt. 获得, 达到; vi. 流行, 得到公认
@@ -2921,7 +2921,7 @@
 2921  maternal  /mә'tә:nl/  a. 母亲的, 母系的, 母方的
 2922  axis  /'æksis/  n. 轴
 2923  rational  /'ræʃәnl/  a. 理性的, 合理的; n. 有理数
-2924  locus  /'lәukәs/  n. 轨迹；地点, 所在地
+2924  locus  /'lәukәs/  n. 轨迹; 地点, 所在地
 2925  elite  /ei'li:t/  n. 精华, 精锐, 中坚分子
 2926  approximation  /ә.prɒksi'meiʃәn/  n. 接近, 近似值
 2927  thesis  /'θi:sis/  n. 论题, 论文
@@ -2934,7 +2934,7 @@
 2934  adolescent  /.ædәu'lesәnt/  a. 青春期的, 青少年的; n. 青少年
 2935  vocabulary  /vә'kæbjulәri/  n. 词汇(量), 词汇表
 2936  utterance  /'ʌtәrәns/  n. 发声, 言辞, 表达, 说话的方式, 死
-2937  encode  /in'kәud/  vt. 把(电文、情报等)译成密码
+2937  encode  /in'kәud/  vt. 把(电文, 情报等)译成密码
 2938  facilitate  /fә'siliteit/  vt. 使容易, 促进, 帮助
 2939  incidence  /'insidәns/  n. 发生, 发生率, 影响, 负担者, 入射, 倾角
 2940  induction  /in'dʌkʃәn/  n. 归纳法, 感应, 就职, 入门
@@ -2958,7 +2958,7 @@
 2958  emergence  /i'mә:dʒәns/  n. 出现, 浮现, 发生
 2959  overlap  /.әuvә'læp/  n. 重叠, 重复, 部分的同时发生; vt. 重叠, 重复, 与...同时发生; vi. 迭盖, 部分的同时发生
 2960  substitution  /.sʌbsti'tju:ʃәn/  n. 代替, 替换, 代替物
-2961  explicitly  adv. 明确地；明白地
+2961  explicitly  adv. 明确地; 明白地
 2962  evident  /'evidәnt/  a. 显然的, 明显的
 2963  conceptual  /kәn'septʃuәl/  a. 概念的
 2964  detection  /di'tekʃәn/  n. 发现, 察觉, 探测
@@ -2992,7 +2992,7 @@
 2992  nonlinear  /nɒn'liniә/  a. 非线性的
 2993  deviation  /.di:vi'eiʃәn/  n. 背离
 2994  compact  /kәm'pækt/  a. 紧凑的, 紧密的, 简洁的; vt. 使紧密结合, 压缩; vi. 变坚实
-2995  diagram  /'daiәɡræm/  n. 图表；图解
+2995  diagram  /'daiәɡræm/  n. 图表; 图解
 2996  tropical  /'trɒpikl/  a. 热带的, 热情的
 2997  morphology  /mɒ:'fɒlәdʒi/  n. 形态学, 词法, 形态
 2998  thereby  /'ðєәbai/  adv. 因此
@@ -3067,7 +3067,7 @@
 3067  effectiveness  /i'fektivnis/  n. 效力
 3068  insect  /'insekt/  n. 昆虫, 卑鄙的人
 3069  logical  /'lɒdʒikәl/  a. 合乎逻辑的, 合理的
-3070  calculus  /'kælkjulәs/  n. 结石；微积分学
+3070  calculus  /'kælkjulәs/  n. 结石; 微积分学
 3071  usage  /'ju:sidʒ/  n. 用法, 使用, 习惯, 惯用法, 习惯法
 3072  longitudinal  /.lɒndʒi'tju:dinәl/  a. 经度的, 经线的, 纵的
 3073  neutral  /'nju:trәl/  n. 中立者, 中立国, 非彩色, 空档; a. 中立的, 中性的, 无色的
@@ -3109,7 +3109,7 @@
 3109  partially  /'pɑ:ʃәli/  adv. 部分地, 一部分地, 不公平地
 3110  preliminary  /pri'liminәri/  n. 初步做法, 初步措施, 预试, 预选赛; a. 初步的, 开始的, 预备的
 3111  philosophical  /.filә'sɒfikl/  a. 哲学的, 冷静的, 达观的, 哲学上的, 哲学家似的
-3112  pre  abbr. 炼油工程师（Petroleum Refining Engineer）
+3112  pre  abbr. 炼油工程师 (Petroleum Refining Engineer)
 3113  transaction  /træn'sækʃәn/  n. 交易, 办理, 学报, 和解协议
 3114  prominent  /'prɒminәnt/  a. 卓越的, 显著的, 突出的, 凸出的
 3115  indigenous  /in'didʒinәs/  a. 本土的, 国产的, 固有的
@@ -3201,7 +3201,7 @@
 3201  substrate  /'sʌbstreit/  n. 底层, 地层, 衬底, 基底, 基质, 酶作用物, 酶解物
 3202  straightforward  /streit'fɒ:wәd/  a. 笔直的, 率直的, 明确的, 简单的, 直接的
 3203  discrimination  /dis.krimi'neiʃәn/  n. 差别, 岐视, 辨别力
-3204  separately  /'sepәrәtli/  adv
+3204  separately  /'sepәrәtli/  adv. 分开, 不相连, 分隔, 分离, 不同, 单独, 独立, 各自, 各别, 脱离肉体, 灵魂
 3205  randomize  /'rændәmaiz/  vt. 使随机化
 3206  sensory  /'sensәri/  a. 知觉的, 感觉的, 传递感觉的
 3207  confine  /kәn'fain/  vt. 限制, 使不外出, 禁闭; vi. 邻接, 交界; n. 边缘, 范围, 区域
@@ -3300,7 +3300,7 @@
 3300  grid  /grid/  n. 格子, 栅格
 3301  curriculum  /kә'rikjulәm/  n. 课程
 3302  displacement  /dis'pleismәnt/  n. 换置, 移位, 移动, 取代
-3303  coherent  /kәu'hiәrәnt/  a. 互相耦合的, 清晰的, 明了的，凝聚性的, 连贯的
+3303  coherent  /kәu'hiәrәnt/  a. 互相耦合的, 清晰的, 明了的, 凝聚性的, 连贯的
 3304  standardize  /'stændәdaiz/  vt. 使标准化, 使合于标准, 用标准检验
 3305  civilization  /si.vilai'zeiʃәn/  n. 文明, 教化
 3306  positively  adv. 明确地, 肯定地, 无疑地, (非正式)确实地, 真正地
@@ -3326,7 +3326,7 @@
 3326  manipulate  /mә'nipjuleit/  vt. 操纵, 利用, 操作, 巧妙地处理, 假造
 3327  alliance  /ә'laiәns/  n. 联盟, 联合
 3328  crystal  /'kristl/  n. 水晶, 水晶装饰品, 结晶; a. 水晶的, 水晶一样的, 透明的
-3329  importantly  adv. 重要地；大量地；有名望地；自命不凡地
+3329  importantly  adv. 重要地; 大量地; 有名望地; 自命不凡地
 3330  stack  /stæk/  n. 堆叠, 堆, 大量, 书库, 枪架, 烟囱, 堆积, 存贮栈; vt. 堆积, 堆满, 暗中对...做手脚; vi. 堆起
 3331  drift  /drift/  n. 漂流物, 漂流, 动向; v. (使)漂流
 3332  nest  /nest/  n. 巢, 窝, 休息所, 隐匿处; vi. 筑巢, 找鸟巢; vt. 为...设窝, 使套叠
@@ -3350,7 +3350,7 @@
 3350  terminology  /.tә:mi'nɒlәdʒi/  n. 术语, 术语学
 3351  vegetation  /.vedʒi'teiʃәn/  n. 植物
 3352  triangle  /'traiæŋgl/  n. 三角形, 三个一组, 三角关系
-3353  traditionally  adv. 传统上；传说上；习惯上
+3353  traditionally  adv. 传统上; 传说上; 习惯上
 3354  execute  /'eksikju:t/  vt. 执行, 实行, 完成, 处死, 制成
 3355  intensive  /in'tensiv/  a. 加强的, 内涵的, 集中的; n. 加强器
 3356  reconstruct  /.ri:kәns'trʌkt/  vt. 重建, 改造
@@ -3389,7 +3389,7 @@
 3389  actively  /'æktivli/  adv. 活跃地, 积极地
 3390  quotation  /kwәu'teiʃәn/  n. 引用语, 语录, 牌价, 报价
 3391  composite  /kәm'pɒzit/  a. 合成的, 混合成的, 菊科的; n. 合成物, 复合材料, 菊科
-3392  historically  /his'tɔrikәli/  adv. 历史上地；从历史观点上说
+3392  historically  /his'tɔrikәli/  adv. 历史上地; 从历史观点上说
 3393  textbook  /'tekstbuk/  n. 教科书
 3394  bundle  /'bʌndl/  n. 捆, 束; vt. 包扎, 胡乱塞进; vi. 匆忙离开
 3395  elementary  /.eli'mentәri/  a. 初步的, 基本的
@@ -3467,7 +3467,7 @@
 3467  infectious  /in'fekʃәs/  a. 有传染性的, 易传染的
 3468  individually  /.indi'vidʒuәli/  adv. 以个人身分, 各个地, 独特地
 3469  psychologist  /sai'kɒlәdʒist/  n. 心理学家
-3470  trans  [电] transimitter的简写
+3470  trans  transimitter的简写
 3471  irrigation  /.iri'geiʃәn/  n. 灌溉, 冲洗
 3472  diary  /'daiәri/  n. 日记
 3473  treaty  /'tri:ti/  n. 条约, 谈判
@@ -3518,7 +3518,7 @@
 3518  surplus  /'sә:plәs/  n. 剩余, 过剩, 盈余; a. 过剩的, 剩余的
 3519  capillary  /kæ'pilәri/  n. 毛细管; a. 毛状的, 毛细管的
 3520  directive  /di'rektiv/  a. 指导的, 指挥的, 方向的; n. 指令
-3521  globalization  /,^lәjbәlai'zeiʃәn;-li'z-/  [计] 全球化, 普及到世界范围
+3521  globalization  /,^lәjbәlai'zeiʃәn;-li'z-/  全球化, 普及到世界范围
 3522  alien  /'eiljәn/  n. 外国人, 外侨; a. 外国的, 相异的
 3523  portfolio  /pɒ:t'fәuliәu/  n. 皮包, 公文包, 部长职务, 有价证券财产目录, 艺术代表作选辑
 3524  monopoly  /mә'nɒpәli/  n. 垄断, 专卖权, 独占事业
@@ -3653,7 +3653,7 @@
 3653  indifference  /in'difәrәns/  n. 不重视, 无兴趣, 漠不关心
 3654  erase  /i'reis/  vt. 抹去, 擦掉
 3655  powder  /'paudә/  n. 粉, 粉末, 火药; vt. 搽粉于, 搽粉, 撒粉, 使成粉末; vi. 搽粉, 变成粉末
-3656  micro  [计] 表示"小","微","微量","百分之一"
+3656  micro  表示"小","微","微量","百分之一"
 3657  clip  /klip/  n. 修剪, 夹子, 回形针, 剪下来的东西; vt. 修剪, 痛打, 夹牢, 剪报; vi. 剪报
 3658  solute  /'sɒlju:t/  n. 溶解物, 溶质
 3659  dissection  /di'sekʃәn/  n. 解剖, 切开
@@ -3706,7 +3706,7 @@
 3706  neat  /ni:t/  a. 整洁的, 巧妙的, 匀称的, 简洁的; n. 牛
 3707  factorial  /fæk'tɒ:riәl/  a. 因子的, 阶乘的, 代理商的; n. 阶乘
 3708  lever  /'levә/  n. 杠杆, 似杠杆之工具; vt. 撬开; vi. 使用杠杆
-3709  descriptor  /dis'kriptә/  [计] 描述符; 描述词; 解说符
+3709  descriptor  /dis'kriptә/  描述符; 描述词; 解说符
 3710  semester  /si'mestә/  n. 学期
 3711  underneath  /.ʌndә'ni:θ/  adv. 在下面; prep. 在...的下面
 3712  reactor  /ri'æktә/  n. 反应者, 反应器, 反应堆, 电抗器
@@ -3730,10 +3730,10 @@
 3730  halfway  /'hɑ:f'wei/  a. 中途的, 不彻底的, 部分的; adv. 半路地, 在中途, 在半途
 3731  deadline  /'dedlain/  n. 最后期限, 截止期限
 3732  bang  /bæŋ/  n. 重击, 突然巨响, 刘海; v. 发巨响, 重击; adv. 砰然地, 突然巨响地, 直接地
-3733  semi  /'semi/  [计] 半
+3733  semi  /'semi/  半
 3734  slash  /slæʃ/  v. 猛砍, 乱砍; n. 猛砍, 乱砍, 删减
 3735  ridiculous  /ri'dikjulәs/  a. 荒谬的, 可笑的
-3736  multi  [计] 多
+3736  multi  多
 3737  homework  /'hәumwә:k/  n. 家庭作业, 家里做的工作
 3738  volition  /vәu'liʃәn/  n. 行使意志, 意志力, 决定
 3739  tricky  /'triki/  a. 狡猾的, 机敏的
@@ -3750,7 +3750,7 @@
 3750  connector  /kә'nektә/  n. 连结者, 联系者, 连结物
 3751  nasty  /'nɑ:sti/  a. 污秽的, 下流的, 险恶的
 3752  incredibly  /in'kredәbli/  adv. 不能相信地
-3753  neo  [计] 最新式
+3753  neo  最新式
 3754  entrant  /'entrәnt/  n. 新会员, 新成员, 进入者
 3755  hawk  /hɒ:k/  n. 鹰, 掠夺者, 鹰派成员; vi. 放鹰行猎, 像鹰一般地袭击, 清嗓, 咳嗽; vt. 捕捉, 咳出, 兜售, 叫卖, 散播
 3756  handout  /'hændaut/  n. 施舍物, 救济品, 分发的印刷品资料, 广告物品
@@ -3813,4 +3813,4 @@
 3813  billion  /'biljәn/  num. 十亿, 十亿个
 3814  trillion  /'triljәn/  n. 大量
 3815  quadrillion  /kwɔ'driljәn/  n. 千的五次方, 百万之四次方; a. 千之五次方的
-3816  quintillion  /kwin'tiljәn/  n. (美、法) 百万的三次方, (英、德)百万的五次方
+3816  quintillion  /kwin'tiljәn/  n. (美, 法) 百万的三次方, (英, 德)百万的五次方

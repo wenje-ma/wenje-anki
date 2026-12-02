@@ -8,7 +8,7 @@
 定理 1.7 (基判据)	$\mathcal{B}$ 是拓扑 $\mathcal{O}$ 的基当且仅当 $\mathcal{B}\subset\mathcal{O}$, 且对任意 $O\in\mathcal{O}$ 与 $x\in{}O$ 存在 $B\in\mathcal{B}$ 使 $x\in{}B\subset{}O$.	topo::S1
 定义 1.8 (连续映射)	称 $f:X\to{}Y$ 连续, 若对任意开集 $U\subset{}Y$, 原像 $f^{-1}\left(U\right)$ 是 $X$ 中的开集.	topo::S1
 命题 1.9 (连续的复合与基上的判定)	连续映射的复合连续; 验证 $f:X\to{}Y$ 连续只需对 $Y$ 的基元素 $U$ 验证 $f^{-1}\left(U\right)$ 开.	topo::S1
-定义 1.10 (同胚)	连续双射 $f:X\to{}Y$ 若其逆也连续, 称为同胚; $x\mapsto{}px$ ($p>0$) 是 $\mathbb{R}$ 的自同胚.	topo::S1
+定义 1.10 (同胚)	连续双射 $f:X\to{}Y$ 若其逆也连续, 称为同胚; $x\mapsto{}px$ ($p&gt;0$) 是 $\mathbb{R}$ 的自同胚.	topo::S1
 定义 1.11 (闭包, 内部与边界)	$A\subset{}X$ 的闭包 $\overline{A}$ 是包含 $A$ 的最小闭集; 内部是含于 $A$ 的最大开集; 边界是 $\overline{A}$ 与内部的差.	topo::S1
 定义 1.12 (稠密与可分)	称 $A\subset{}X$ 稠密, 若 $\overline{A}=X$; 有可数稠密子集的空间称为可分的.	topo::S1
 定义 1.13 (极限点与孤立点)	称 $x$ 是 $A$ 的极限点, 若 $x$ 的每个邻域都含 $A-\left\{x\right\}$ 的点; 不是极限点的 $A$ 中点是孤立的.	topo::S1
@@ -39,5 +39,3 @@
 命题 4.8 ($\mathbb{R}^n$ 完备)	$\mathbb{R}^n$ 在通常度量下完备.	topo::S4
 定理 4.10 (Baire 纲定理)	若 $X$ 完备, 则可数个稠密开集之交仍稠密, 特别地非空.	topo::S4
 推论 4.11 (递增闭集的覆盖)	若 $X$ 完备且 $X=\bigcup_iF_i$, 其中 $F_1\subset{}F_2\subset\cdots$ 是递增闭集, 则某个 $F_i$ 有内点.	topo::S4
-定义 5.1 (拓扑向量空间)	赋范线性空间是拓扑向量空间: 加法与数乘连续, 平移与伸缩是同胚, 范数诱导度量与拓扑.	topo::S5
-命题 5.2 (线性映射连续的条件)	赋范线性空间之间的线性映射连续当且仅当它在 $0$ 连续, 当且仅当存在 $C$ 使 $|f(x)|\le C|x|$.	topo::S5

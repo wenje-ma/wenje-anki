@@ -1,39 +1,42 @@
 正面	背面	标签
-\(\mathbb{R}\) 与开区间 \((0,1)\) 同胚的见证映射	\(\tan:(-\pi/2,\pi/2)\to\mathbb{R}\). 整体大小不是拓扑不变量.	topo::L1
-闭集 \(A\) 的导集是什么, Cantor 集与可数闭集为何不同	\(A'\) 为 \(A\) 的全体极限点. Cantor 集 \(K'=K\) 且不含区间; 可数闭集由 Baire 必有孤立点, 故 \(A'\ne A\).	topo::L1
-\(X=\mathbb{R}\) 取闭集为 \(\mathbb{R}\) 与全部可数子集, \(B(0,1)\) 的闭包是什么, 序列刻画为何失效	闭包是 \(\mathbb{R}\). 但 \(B\) 中任何序列的值域可数, 本身已是闭集, 故没有序列收敛到 \(2\in\overline{B}\).	topo::L1
-下限拓扑 \(\mathbb{R}_l\) 中 \(x_n\to x\) 的条件	当且仅当通常意义收敛且 \(x_n\ge x\) 对充分大的 \(n\). \(i:\mathbb{R}_l\to\mathbb{R}\) 连续而反向不连续, \(\mathbb{R}_l\) 不可度量化.	topo::L1
-乘积拓扑 \(X\times Y\) 的两条刻画	使两个投影都连续的最粗拓扑; \(f=(f_1,f_2)\) 连续当且仅当两个分量都连续.	topo::L1
-字典序方形 \(I^2_o\) 的拓扑与通常拓扑差在哪	内部的开集仍开, 且 \(b\in(0,1)\) 时 \(\{a\}\times(b',b'')\) 是开集; 但 \((a,1)\) 的小邻域必含某个 \(\{a'\}\times S\), 故在通常意义下不开.	topo::L1
-子空间拓扑 \(\mathcal{O}_A=\{U\cap A\}\) 的万有性质	它是唯一使 \(f:Z\to A\) 连续当且仅当 \(\iota\circ f\) 连续的拓扑, 即使包含映射连续的最粗拓扑.	topo::L2
-证 \([0,1]\) 连通的关键一步	反设 \([0,1]=U\cup V\) 为不交开集之并, 取 \(a=\sup\{x:[0,x)\subset U\}\). \(U\) 开给 \(a\notin U\) 故 \(a\in V\), 而 \(V\) 开使上确界还能再大, 矛盾.	topo::L2
-\(y=\pm 1/x\) 两支之并在 \(\mathbb{R}^2\) 中不连通, 怎么证	上半与下半开半平面各自截住一支, 故每支在子空间拓扑下既开又闭.	topo::L2
-Sierpiński 空间 \(X=\{0,1\}\), 开集族 \(\{\emptyset,X,\{1\}\}\), 道路连通吗	连通且道路连通: 取 \(f(0)=0\) 与 \(t>0\) 时 \(f(t)=1\), 因 \(f^{-1}(\{1\})=(0,1]\) 在 \([0,1]\) 中开.	topo::L2
-梳子空间与去点梳子空间各是什么, 连通性与道路连通性如何	梳子 \(C\) 连通且道路连通. 去点梳子 \(D=\{(0,1)\}\cup(K\times[0,1])\cup([0,1]\times\{0\})\) 连通但不道路连通.	topo::L2
-去点梳子空间连通性的证明靠哪条结论	\(E\subset D\subset\overline{E}\) 且 \(E\) 连通则 \(D\) 连通. 取 \(E\) 为梳子去掉 \(\{0\}\times(0,1]\), 则 \(D\subset\overline{E}\).	topo::L2
-去点梳子空间中 \((0,1)\) 到 \((1,0)\) 无道路, 证法的骨架	反设道路 \(f\), 证 \(f^{-1}(\{(0,1)\})\) 在 \([0,1]\) 中既开又闭. 开性靠: 若 \(f(U)\) 还含 \((1/n,z)\), 竖直线即给出分离, 与 \(U\) 连通矛盾.	topo::L2
-拓扑学家的正弦曲线指什么, 性质是什么	\(y=\sin(1/x)\) 在 \((0,1]\) 上的图像并上 \(\{0\}\times[-1,1]\). 它是 \(\mathbb{R}^2\) 中闭, 连通, 不道路连通的子集.	topo::L2
-可数度量空间为何全不连通	距离集 \(D=\{d(x,y):y\in X\}\) 可数, 取 \(r_n\to0\) 且 \(r_n\notin D\), 球 \(B(x,r_n)\) 既开又闭, 因球面上没有 \(X\) 的点.	topo::L2
+让&nbsp;$\mathbb{R}$ 与开区间 $(0,1)$ 同胚的映射	$\tan:(-\pi/2,\pi/2)\to\mathbb{R}$.	topo::L1
+闭集 $A$ 的导集是什么, Cantor 集与可数闭集关于各自的导集有何不同	$A'$ 为 $A$ 的全体极限点. Cantor 集 $K'=K$ 且均是孤立点; 可数闭集由 Baire 纲定理必有孤立点, 故 $A'\ne A$.	topo::L1
+在余可数拓扑下, $X=\mathbb{R}$ 的闭集为 $\mathbb{R}$ 与全部可数子集, $B(0,1)$ 的闭包是什么, 为什么 $B(0,1)$ 里没有任何一个序列收敛到 $2$	$B(0,1)$ 的闭包是 $\mathbb{R}$. $B$ 中任何序列的值域可数, 本身已是闭集, 故没有序列收敛到 $2\in\overline{B}$.	topo::L1
+定义在 $\mathbb{R}$ 上的下限拓扑的拓扑基形如 $[a,b)$, 装备了此拓扑的实直线记作 $\mathbb{R}_l$.&nbsp;那么 $\mathbb{R}_l$ 中 $x_n\to x$ 的条件是	当且仅当通常意义收敛, 且对于充分大的 $n$, 都有 $x_n\ge x$.	topo::L1
+乘积拓扑 $X\times Y$ 的两条刻画	使两个投影都连续的最粗拓扑; $f=(f_1,f_2)$ 连续当且仅当两个分量都连续.	topo::L1
+令 $I=[0,1]$. 定义 $I\times{}I$ 中的基为 $((a,b),(c,d))=\{p\in{}I\times{}I:(a,b)\prec{}p\prec(c,d)\}$, 其中 $(x,y)\prec(u,v)\Leftrightarrow{}x&lt;{}u$, 或者 $x=u$ 且 $y&lt;{}v$. 这个空间叫做字典序方形 $I^2_o$. 该拓扑与通常拓扑差在哪	字典序拓扑的开集更多. $b&lt;{}b'\in(0,1)$ 时 $\{a\}\times(b,b')$ 是字典序中的 (基) 开集, 但不是通常拓扑中的开集.	topo::L1
+$A$ 的子空间 $Z$ 上的子空间拓扑 $\mathcal{O}_A=\{U\cap A\}$ 的性质	它是使包含映射 $\iota:Z\to{}A$ 连续的最粗拓扑.	topo::L2
+证 $[0,1]$ 连通的关键一步	反设 $[0,1]=U\cup V$ 为不交开集之并, 取 $a=\sup\{x:[0,x)\subset U\}$. 若 $a\in U$ 且 $U$ 开, 则存在 $\delta$ 使得 $a+\delta\in{}U$ 与 $a$ 为上确界矛盾, 故 $a\in{}V$, 但 $V$ 同理存在矛盾.	topo::L2
+如何证明 $y=\pm 1/x$ 两支之并在 $\mathbb{R}^2$ 中不连通	I, III平面与 II, IV 平面各自截住一支, 说明可以用两个开集将他们分开, 故不连通.	topo::L2
+Sierpiński 空间的拓扑为 $\{\emptyset,\{1\},\{0,1\}\}$, 则其道路连通吗	连通且道路连通. 只需考虑在 $\{0\}$ 与 $\{1\}$ 间造一个函数. 取 $f(t)=\chi_{t&gt;0}$. 则 $f^{-1}(\{1\})=(0,1]$ 在 $[0,1]$ 中开故连续, 其满足 $f(0)=0$ 且 $f(1)=1$ 故的确是个道路.	topo::L2
+梳子空间与去点梳子空间各是什么, 连通性与道路连通性如何	设 $K=\{\frac1n:n\in\mathbb{N}^+\}$, 梳子 $C=\{\{0\}\times[0,1]\}\cup(K\times[0,1])\cup([0,1]\times\{0\})$ 连通且道路连通. 去点梳子 $D=\{(0,1)\}\cup(K\times[0,1])\cup([0,1]\times\{0\})$ 连通但不道路连通.	topo::L2
+去点梳子空间连通性的证明靠哪条结论	取 $E$ 为梳子 $C$ 去掉 $\{0\}\times(0,1]$, 则 $\overline{E}=C$, 且 $E\subset D\subset\overline{E}$ 且 $E$ 连通则 $D$ 连通.&nbsp;则 $D\subset\overline{E}$.	topo::L2
+去点梳子空间中 $(0,1)$ 到 $(1,0)$ 无道路, 证法的骨架	反设道路 $f$, 证 $f^{-1}(\{(0,1)\})$ 在 $[0,1]$ 中既开又闭. 但 $[0,1]$ 连通, 则 $f^{-1}(\{(0,1)\})\equiv[0,1]$, 即 $f(t)\equiv(0,1)$, 与 $f(1)=(1,0)$ 矛盾.	topo::L2
+拓扑学家的正弦曲线指什么, 性质是什么	$S=\{(x,\sin\frac1x):0&lt;{}x\le1\}\cup\{(0,y):y\in[-1,1]\}$. 它是 $\mathbb{R}^2$ 中闭, 连通, 不道路连通的子集.	topo::L2
+可数度量空间 $(X,d)$, 若对每个 $x\in{}X$, 集合 $D_x=\{d(x,y):y\in{}X\}$ 是可数集, 则 $X$ 全不连通	取 $r_n\to0$ 且 $r_n\notin D$, 因球面上没有 $X$ 的点, 则球 $B(x,r_n)$ 既开又闭.	topo::L2
 Bing sticky foot 说明了什么	存在可数, Hausdorff, 连通的空间, 它不可度量化也不道路连通; 连通性来自任意两个非空开集闭包相交.	topo::L2
-\(\mathbb{R}\) 与 \((0,1]\) 不紧的覆盖	\(\mathbb{R}\): \(U_i=(i-1,i+1)\), \(i\in\mathbb{Z}\). \((0,1]\): \(U_i=(1/i,1]\). 两者都无有限子覆盖.	topo::L3
-证 \([0,1]\) 紧的骨架	令 \(A=\{x:[0,x]\) 有有限子覆盖\(\}\). 证 \(A\) 既开又闭, \(0\in A\), 再由 \([0,1]\) 连通得 \(A=[0,1]\).	topo::L3
-\(\mathbb{R}^n\) 中紧集为何有界	\(\{B(0,n)\}\) 是 \(K\) 的开覆盖, 取有限子覆盖即有界; 闭性用 \(\mathbb{R}^n\) 是 Hausdorff.	topo::L3
-Fibonacci 相邻项之比与闭区间套	\([1,2],[3/2,2],[3/2,5/3],[8/5,5/3],\ldots\) 之交是 \((1+\sqrt5)/2\), 靠闭集的有限交性质.	topo::L3
-局部紧的定义, 与紧的关系	每点有紧邻域. 紧必局部紧, 反之不真: \(\mathbb{R}^n\) 局部紧而不紧.	topo::L3
+intricated double comb 是什么	梳子空间的一个变体, 出现在 Ahlfors 关于共形不变量的工作中.	topo::L2
+$\mathbb{R}$ 与 $(0,1]$ 不紧的覆盖	$\mathbb{R}$: $U_i=(i-1,i+1)$, $i\in\mathbb{Z}$. $(0,1]$: $U_i=(1/i,1]$. 两者都无有限子覆盖.	topo::L3
+证 $[0,1]$ 紧的骨架	令 $A=\{x:[0,x]$ 有有限子覆盖$\}$. 证 $A$ 既开又闭, $0\in A$, 再由 $[0,1]$ 连通得 $A=[0,1]$.	topo::L3
+$\mathbb{R}^n$ 中紧集为何有界	$\{B(0,n)\}$ 是 $K$ 的开覆盖, 取有限子覆盖即有界; 闭性用 $\mathbb{R}^n$ 是 Hausdorff.	topo::L3
+Fibonacci 相邻项之比与闭区间套	$[1,2],[3/2,2],[3/2,5/3],[8/5,5/3],\ldots$ 之交是 $(1+\sqrt5)/2$, 靠闭集的有限交性质.	topo::L3
+局部紧的定义, 与紧的关系	每点有紧邻域. 紧必局部紧, 反之不真: $\mathbb{R}^n$ 局部紧而不紧.	topo::L3
 逆紧映射的定义与度量空间中的序列刻画	紧集的原像紧. 在度量空间中等价于: 逃逸到无穷的序列其像也逃逸到无穷.	topo::L3
-van der Waerden 定理说什么	\(\mathbb{Z}\) 的任何 \(k\)-染色中, 至少有一种颜色含任意有限长的等差数列.	topo::L3
-Szemerédi 定理与素数情形	正密度集含任意长等差数列. Green-Tao 证素数集亦然; Erdős-Turán 猜想用 \(\sum1/a_n=\infty\) 替代正密度, 仍未解.	topo::L3
-Furstenberg 对 van der Waerden 的拓扑版陈述	\(X\) 紧, \(T:X\to X\) 同胚, \(\{V_\alpha\}\) 开覆盖. 则对任意 \(l\) 存在 \(n\) 与 \(V\in\{V_\alpha\}\) 使 \(V\cap T^{-n}V\cap\cdots\cap T^{-(l-1)n}V\ne\emptyset\).	topo::L3
-topological van der Waerden 的两步骨架	给 \(\{1,\ldots,k\}\) 离散拓扑, Tychonoff 使 \(\{1,\ldots,k\}^{\mathbb{Z}}\) 紧; 移位 \(T\) 是自同胚; 取 \(X=\overline{\{T^nf:n\in\mathbb{Z}\}}\), 紧且 \(T(X)=X\).	topo::L3
-度量空间紧的充要条件	完备且完全有界. 证明走序列紧: 有限个半径 \(r\) 的球覆盖, 抽屉原理给直径至多 \(2r\) 的无穷多项, 对角线化得 Cauchy 子列.	topo::L4
-Lebesgue 数的定义与存在性	紧度量空间中任一开覆盖有 \(\delta>0\), 任一直径小于 \(\delta\) 的子集落在某个 \(A_i\) 内. 取 \(f=\frac1n\sum_i d(x,C_i)\), \(C_i=X\setminus A_i\) 紧, 在紧集上取最小值.	topo::L4
-\(Y^X\) 上逐点收敛拓扑的子基是什么	\(S(x,U)=\{f:f(x)\in U\}\). 它就是 \(Y^X\) 上的乘积拓扑, 因 \(S(x,U)=\pi_x^{-1}(U)\).	topo::L4
-\(\sup|f-g|\) 为何不是度量, 怎样修	可取到 \(+\infty\). 改成 \(d(f,g)=\min\{\sup_x|f(x)-g(x)|,1\}\), 即一致度量.	topo::L4
-连续函数的一致极限连续, 关键不等式	取 \(N\) 使 \(d(f_n,g)<r/2\). \(U_n=f_n^{-1}(B(y,r/2))\subset g^{-1}(B(y,r))\subset U\), 且 \(x\in U_n\) 对充分大的 \(n\).	topo::L4
-为何 \(C(K)\) 在紧 \(K\) 下是完备度量空间	\(Y\) 完备使一致度量下 \(Y^X\) 完备; 一致极限连续使 \(C(X,Y)\) 闭; 闭子集完备.	topo::L4
-\(C([0,1])\) 的单位球不紧, 举两个无收敛子列的序列	\(f_n(x)=x^n\) 与 \(g_n(x)=\sin(nx)\). 原因是变化速度不一致有界, 如 \(|f_n'(1)|=n\to\infty\).	topo::L4
-等度连续的定义与连续模刻画	对任意 \(\epsilon\) 存在 \(\delta\), 对所有 \(f\in F\) 同时有 \(d(x,y)<\delta\Rightarrow|f(x)-f(y)|<\epsilon\). 等价于 \(\delta\to0\) 时 \(\sup_{f\in F}w_f(\delta)\to0\).	topo::L4
+van der Waerden 定理说什么	$\mathbb{Z}$ 的任何 $k$-染色中, 至少有一种颜色含任意有限长的等差数列.	topo::L3
+Szemerédi 定理与素数情形	正密度集含任意长等差数列. Green-Tao 证素数集亦然; Erdős-Turán 猜想用 $\sum1/a_n=\infty$ 替代正密度, 仍未解.	topo::L3
+Furstenberg 对 van der Waerden 的拓扑版陈述	$X$ 紧, $T:X\to X$ 同胚, $\{V_\alpha\}$ 开覆盖. 则对任意 $l$ 存在 $n$ 与 $V\in\{V_\alpha\}$ 使 $V\cap T^{-n}V\cap\cdots\cap T^{-(l-1)n}V\ne\emptyset$.	topo::L3
+topological van der Waerden 的两步骨架	给 $\{1,\ldots,k\}$ 离散拓扑, Tychonoff 使 $\{1,\ldots,k\}^{\mathbb{Z}}$ 紧; 移位 $T$ 是自同胚; 取 $X=\overline{\{T^nf:n\in\mathbb{Z}\}}$, 紧且 $T(X)=X$.	topo::L3
+$L^2([0,1])$ 是怎么得到的, 属于哪一类空间	$C([0,1])$ 按范数 $\left\|f-g\right\|_2=\left(\int_0^1|f-g|^2\,\mathrm{d}x\right)^{1/2}$ 完备化所得, 是 Hilbert 空间. 需要完备化的场合来自可数个完备空间的无穷乘积, 如 $l^2$ 是有限非零序列在 $l^2$ 范数下的完备化.	topo::L4
+度量空间紧的充要条件	完备且完全有界. 证明走序列紧: 有限个半径 $r$ 的球覆盖, 抽屉原理给直径至多 $2r$ 的无穷多项, 对角线化得 Cauchy 子列.	topo::L4
+Lebesgue 数的定义与存在性	紧度量空间中任一开覆盖有 $\delta>0$, 任一直径小于 $\delta$ 的子集落在某个 $A_i$ 内. 取 $f=\frac1n\sum_i d(x,C_i)$, $C_i=X\setminus A_i$ 紧, 在紧集上取最小值.	topo::L4
+补集至多可数的拓扑下, $A=[0,1)$ 的闭包是什么, 为什么没有序列收敛到 $1$	取 $I=[0,1]$, 非空开集即补集至多可数的集合, 则 $\overline{A}=I$ 因 $\{1\}$ 不开. 任取 $\{x_n\}\subset A$, 值集可数, 其补是含 $1$ 的开集, 故 $x_n$ 不收敛到 $1$. 该空间在 $1$ 处不是第一可数, 序列不足以刻划闭包.	topo::L4
+$Y^X$ 上逐点收敛拓扑的子基是什么	$S(x,U)=\{f:f(x)\in U\}$. 它就是 $Y^X$ 上的乘积拓扑, 因 $S(x,U)=\pi_x^{-1}(U)$.	topo::L4
+$\sup|f-g|$ 为何不是度量, 怎样修	可取到 $+\infty$. 改成 $d(f,g)=\min\{\sup_x|f(x)-g(x)|,1\}$, 即一致度量.	topo::L4
+连续函数的一致极限连续, 关键不等式	取 $N$ 使 $d(f_n,g)<r/2$. $U_n=f_n^{-1}(B(y,r/2))\subset g^{-1}(B(y,r))\subset U$, 且 $x\in U_n$ 对充分大的 $n$.	topo::L4
+为何 $C(K)$ 在紧 $K$ 下是完备度量空间	$Y$ 完备使一致度量下 $Y^X$ 完备; 一致极限连续使 $C(X,Y)$ 闭; 闭子集完备.	topo::L4
+$C([0,1])$ 的单位球不紧, 举两个无收敛子列的序列	$f_n(x)=x^n$ 与 $g_n(x)=\sin(nx)$. 原因是变化速度不一致有界, 如 $|f_n'(1)|=n\to\infty$.	topo::L4
+等度连续的定义与连续模刻画	对任意 $\epsilon$ 存在 $\delta$, 对所有 $f\in F$ 同时有 $d(x,y)<\delta\Rightarrow|f(x)-f(y)|<\epsilon$. 等价于 $\delta\to0$ 时 $\sup_{f\in F}w_f(\delta)\to0$.	topo::L4
 Arzelà-Ascoli 定理陈述	紧度量空间上一族一致有界且等度连续的函数是紧的.	topo::L4
-Arzelà-Ascoli 在 \([0,1]\) 上的证明骨架	证完全有界: 在 \(1/n\) 网格上挑有限个 \(g_n\) 使每个 \(f\) 与某个 \(g_n\) 网格距离 \(<1/n\); 中值定理给 \(|f-g_n|\le2/n\), 故 \(B(g_n,3/n)\) 覆盖.	topo::L4
-能否找到开集列使 \(\bigcap_iU_i=\mathbb{Q}\)	不能. 从 \(U_i\) 挖去有限个有理点得稠密开集 \(V_i\), 其交为空, 违反 Baire.	topo::L4
-Liouville 数为何是 generic 的	Liouville 集 \(=\bigcap_k U_k-\mathbb{Q}\), \(U_k=\bigcup B(p/q,1/q^k)\). 每个 \(U_k-\mathbb{Q}\) 稠密, Baire 保稠密.	topo::L4
+Arzelà-Ascoli 在 $[0,1]$ 上的证明骨架	证完全有界: 在 $1/n$ 网格上挑有限个 $g_n$ 使每个 $f$ 与某个 $g_n$ 网格距离 $<1/n$; 中值定理给 $|f-g_n|\le2/n$, 故 $B(g_n,3/n)$ 覆盖.	topo::L4
+能否找到开集列使 $\bigcap_iU_i=\mathbb{Q}$	不能. 从 $U_i$ 挖去有限个有理点得稠密开集 $V_i$, 其交为空, 违反 Baire.	topo::L4
+Liouville 数为何是 generic 的	Liouville 集 $=\bigcap_k U_k-\mathbb{Q}$, $U_k=\bigcup B(p/q,1/q^k)$. 每个 $U_k-\mathbb{Q}$ 稠密, Baire 保稠密.	topo::L4

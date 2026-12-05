@@ -246,7 +246,7 @@ def emit(rows, slot, cards, book, recall):
       back.append("读完能认出: " + esc(r))
     back.append("读完点 Good, 没读完点 Again")
     rows.append(["\n\n".join(front), "\n\n".join(back), f"read::{book_key(book)}",
-                 f"读书::{slot}::{book_key(book)}"])
+                 f"读书::{book_key(book)}"])
 
 
 def book_key(book):

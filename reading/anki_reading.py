@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """把 reading.tsv 灌进集合, 走 mdmath 笔记类型, 一本书一个牌组.
 
-十一本每天各读一段, 所以牌组就是这一本的进度条: `读书::精读::ed4dse` 与
-`读书::通读::java` 这样的十一层, 每层新卡上限 1 张, 一天见面一次.
+十一本平铺在 `读书` 下 (`读书::java`, `读书::ed4dse`), 不按精读通读再分一层: 强度分区写在
+`reading/README.md` 里给人看, 牌组只负责每天发一张. 每层新卡上限 1 张, 一天见面一次.
 整批重建; 旧卡进过复习就拒绝动手, 除非加 --force.
 """
 import sys
@@ -19,7 +19,7 @@ TSV = ROOT / "reading.tsv"
 COLL = r"C:\Users\wenje\AppData\Roaming\Anki2\账户 1\collection.anki2"
 NOTETYPE = "mdmath"
 PRESET = ("读书-日读", 1)
-OLD_PRESETS = ("读书",)
+OLD_PRESETS = ("读书-精读", "读书-通读")
 EMPTY = "读书-停"
 PARENT = "读书::"
 
@@ -88,6 +88,10 @@ def main():
     cid = make_preset(col, deck, name, per_day)
     col.decks.set_config_id_for_deck_dict(col.decks.get(col.decks.id_for_name(deck)), cid)
   for c in [c for c in col.decks.all_config() if c["name"] == EMPTY]:
+    col.decks.remove_config(c["id"])
+  used = {col.decks.config_dict_for_deck_id(n.id)["name"] for n in col.decks.all_names_and_ids()}
+  for c in [c for c in col.decks.all_config()
+            if c["name"] in OLD_PRESETS and c["name"] not in used]:
     col.decks.remove_config(c["id"])
 
   for deck in want:

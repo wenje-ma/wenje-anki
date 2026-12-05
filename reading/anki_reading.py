@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""把 reading.tsv 灌进集合, 走 mdmath 笔记类型, 一个槽一个牌组.
+"""把 reading.tsv 灌进集合, 走 mdmath 笔记类型, 一本书一个牌组.
 
-牌组就是队列: 读书::精读 里依次是当前该读的精读书, 一本读完的尾巴直接接下一本的
-开头, 不再按书分牌组 —— 牌组数量就是同时进行的进度条数. 卡顺序 = 读书顺序.
+十一本每天各读一段, 所以牌组就是这一本的进度条: `读书::精读::ed4dse` 与
+`读书::通读::java` 这样的十一层, 每层新卡上限 1 张, 一天见面一次.
 整批重建; 旧卡进过复习就拒绝动手, 除非加 --force.
 """
 import sys
@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parent
 TSV = ROOT / "reading.tsv"
 COLL = r"C:\Users\wenje\AppData\Roaming\Anki2\账户 1\collection.anki2"
 NOTETYPE = "mdmath"
-PRESET = "读书"
+PRESET = ("读书-日读", 1)
+OLD_PRESETS = ("读书",)
 EMPTY = "读书-停"
 PARENT = "读书::"
 
@@ -38,14 +39,14 @@ def read_tsv():
   return rows
 
 
-def make_preset(col):
-  conf = col.decks.config_dict_for_deck_id(col.decks.id_for_name(PARENT + "精读"))
+def make_preset(col, base_deck, name, per_day):
+  conf = col.decks.config_dict_for_deck_id(col.decks.id_for_name(base_deck))
   conf.pop("id", None)
-  conf["name"] = PRESET
-  conf["new"]["perDay"] = 1
-  cid = next((c["id"] for c in col.decks.all_config() if c["name"] == PRESET), None)
+  conf["name"] = name
+  conf["new"]["perDay"] = per_day
+  cid = next((c["id"] for c in col.decks.all_config() if c["name"] == name), None)
   if cid is None:
-    return col.decks.add_config_returning_id(PRESET, conf)
+    return col.decks.add_config_returning_id(name, conf)
   conf["id"] = cid
   col.decks.update_config(conf)
   return cid
@@ -82,8 +83,9 @@ def main():
       note.tags = tags
       col.add_note(note, did)
 
-  cid = make_preset(col)
   for deck in want:
+    name, per_day = PRESET
+    cid = make_preset(col, deck, name, per_day)
     col.decks.set_config_id_for_deck_dict(col.decks.get(col.decks.id_for_name(deck)), cid)
   for c in [c for c in col.decks.all_config() if c["name"] == EMPTY]:
     col.decks.remove_config(c["id"])
@@ -91,10 +93,14 @@ def main():
   for deck in want:
     n = len(col.find_cards('deck:"%s"' % deck))
     print(f"{deck:16s} {n:4d} 张")
+  def walk(node, depth=0):
+    for g in node.children:
+      if depth:
+        print(f"NEW_IN {'  ' * (depth - 1)}{g.name:24s} {g.new_count}")
+      walk(g, depth + 1)
   for child in col.sched.deck_due_tree().children:
     if child.name == "读书":
-      for g in child.children:
-        print(f"NEW_IN {g.name:16s} {g.new_count}")
+      walk(child)
   col.close()
   print("DONE")
 

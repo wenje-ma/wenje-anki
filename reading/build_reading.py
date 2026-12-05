@@ -2,7 +2,8 @@
 """洗出读书卡 tsv: 正面是本段读哪几页, 起止两句原文用作锚点, 背面是小节与要点.
 
 卡面不出现"第 N 段": 数不清的东西不给, 只给页号与该页第一句, 数错页也找得回来.
-ED4DSE 与 Ching 是仅有的两本逐页精读, 分段写在本文件的常量里; 其余九本技术书读 toturial 的 README, 一律通读.
+十一本每天各一张卡: 一张卡就是这本书当天的量, 段长即日配额 (DAILY), 不是"读完这本再下一本".
+ED4DSE 与 Ching 是仅有的两本逐页精读, 分段表写在本文件的常量里; 其余九本技术书读 toturial 的 README, 按通读走.
 """
 from pathlib import Path
 import re
@@ -54,10 +55,11 @@ CHING = [
   ("Conclusion 结语", "Concl", 472, 472),
 ]
 
-CHUNK = {
-  "LippmanSB-2013": (20, 20), "MatthesE-2023": (20, 20), "WickhamH-2023": (20, 20),
-  "BerryK-2026": (20, 20), "EijkhoutV-2007": (20, 20), "AvigadJ-2026": (20, 20),
-  "ChaconS-2014": (20, 20), "RobbinsJN-2025": (20, 20), "HorstmannCS-2024": (20, 20),
+DAILY = {
+  "ed4dse": 7, "ching": 8,
+  "HorstmannCS-2024": 7, "RobbinsJN-2025": 5, "LippmanSB-2013": 4,
+  "WickhamH-2023": 4, "ChaconS-2014": 4, "MatthesE-2023": 3,
+  "EijkhoutV-2007": 3, "AvigadJ-2026": 3, "BerryK-2026": 2,
 }
 
 BOOKS = {
@@ -164,30 +166,31 @@ def split_seg(name, short, a, b, size, strength=None, recall=None):
     q = min(p + size - 1, b)
     out.append(dict(name=name, short=short, a=p, b=q, strength=strength, recall=recall))
     p = q + 1
-  if len(out) > 1 and out[-1]["b"] - out[-1]["a"] + 1 < 5:
+  if len(out) > 1 and out[-1]["b"] - out[-1]["a"] + 1 < min(5, size):
     out[-2]["b"] = out[-1]["b"]
     out.pop()
   return out
 
 
-def plan_ed4dse():
-  parts = [(0, 3, 6), (3, 8, 16), (8, 10, 6), (10, 12, 3)]
-  cards = []
-  for s, e, n in parts:
-    pages = []
-    for seg in ED4DSE[s:e]:
-      pages += [(p, seg) for p in range(seg[2], seg[3] + 1)]
-    chunk = len(pages) / n
-    for k in range(n):
-      lo = int(round(k * chunk))
-      hi = min(int(round((k + 1) * chunk)) - 1, len(pages) - 1)
-      if hi < lo:
-        continue
-      p0, s0 = pages[lo]
-      p1, s1 = pages[hi]
-      label = s0[0] if s0[1] == s1[1] else f"{s0[0]} → {s1[0]}"
-      cards.append(dict(name=label, short=s0[1], a=p0, b=p1))
-  return cards
+def plan_daily(segments, size):
+  """按段表摊平页序, 每 size 页一张卡; 跨章时卡名写 A → B.
+
+  页序里有洞 (前言, 空页) 时只走表里列出的页, 洞不补.
+  """
+  pages = []
+  for name, short, a, b in segments:
+    pages += [(p, name, short) for p in range(a, b + 1)]
+  out, i = [], 0
+  while i < len(pages):
+    j = min(i + size, len(pages)) - 1
+    p0, n0, s0 = pages[i]
+    p1, n1, _ = pages[j]
+    out.append(dict(name=n0 if n0 == n1 else f"{n0} → {n1}", short=s0, a=p0, b=p1))
+    i = j + 1
+  if len(out) > 1 and out[-1]["b"] - out[-1]["a"] + 1 < min(5, size):
+    out[-2]["b"] = out[-1]["b"]
+    out.pop()
+  return out
 
 
 def page_text(c):
@@ -242,7 +245,8 @@ def emit(rows, slot, cards, book, recall):
     if r:
       back.append("读完能认出: " + esc(r))
     back.append("读完点 Good, 没读完点 Again")
-    rows.append(["\n\n".join(front), "\n\n".join(back), f"read::{book_key(book)}", f"读书::{slot}"])
+    rows.append(["\n\n".join(front), "\n\n".join(back), f"read::{book_key(book)}",
+                 f"读书::{slot}::{book_key(book)}"])
 
 
 def book_key(book):
@@ -265,29 +269,28 @@ def chapters():
 
 
 def plan(book, books):
-  se, so = CHUNK[book]
+  size = DAILY[book]
   cards = []
   for name, short, a, b, st in books[book]:
-    cards += split_seg(name, short, a, b, se if st == "●" else so, st)
+    cards += split_seg(name, short, a, b, size, st)
   cards.sort(key=lambda c: c["a"])
   return cards
 
 
 def main():
   books, recall = chapters()
-  ching = sum((split_seg(n, s, a, b, 12) for n, s, a, b in CHING), [])
   queue = {
-    "精读": [("ed4dse", plan_ed4dse()), ("ching", ching)],
+    "精读": [("ed4dse", plan_daily(ED4DSE, DAILY["ed4dse"])),
+             ("ching", plan_daily(CHING, DAILY["ching"]))],
     "通读": [(b, plan(b, books)) for b in (
-      "MatthesE-2023", "WickhamH-2023", "LippmanSB-2013", "HorstmannCS-2024",
-      "RobbinsJN-2025", "ChaconS-2014", "EijkhoutV-2007", "BerryK-2026", "AvigadJ-2026")],
+      "HorstmannCS-2024", "RobbinsJN-2025", "LippmanSB-2013", "WickhamH-2023",
+      "ChaconS-2014", "MatthesE-2023", "EijkhoutV-2007", "AvigadJ-2026", "BerryK-2026")],
   }
   rows = []
   for slot, items in queue.items():
     for book, cards in items:
       emit(rows, slot, cards, book, recall)
-      print(f"{slot} {book:16s} {len(cards):3d} 段")
-    print(f"{slot} 合计 {sum(1 for r in rows if r[3] == '读书::' + slot)} 段")
+      print(f"{slot} {book:16s} {len(cards):3d} 段, 每天 {DAILY[book]} 页, 约 {len(cards)} 天")
 
   with open(OUT, "w", encoding="utf-8", newline="") as f:
     f.write("正面\t背面\t标签\t牌组名\n")

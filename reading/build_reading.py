@@ -56,10 +56,10 @@ CHING = [
 ]
 
 DAILY = {
-  "ed4dse": 7, "ching": 8,
-  "HorstmannCS-2024": 7, "RobbinsJN-2025": 5, "LippmanSB-2013": 4,
-  "WickhamH-2023": 4, "ChaconS-2014": 4, "MatthesE-2023": 3,
-  "EijkhoutV-2007": 3, "AvigadJ-2026": 3, "BerryK-2026": 2,
+  "ed4dse": 7, "ching": 3,
+  "HorstmannCS-2024": 4, "RobbinsJN-2025": 3, "LippmanSB-2013": 2,
+  "WickhamH-2023": 2, "ChaconS-2014": 3, "MatthesE-2023": 2,
+  "EijkhoutV-2007": 2, "AvigadJ-2026": 1, "BerryK-2026": 1,
 }
 
 BOOKS = {
@@ -231,11 +231,11 @@ def emit(rows, slot, cards, book, recall):
     stop = bk.snippet(c["b"] + 1, heads) if c["b"] + 1 <= len(bk.reader.pages) else ""
     if len(stop.split()) < 4:
       stop = ""
-    front = [f"**{book_title(book)}** · {page_text(c)}" + (f" · {c['strength']}" if c.get('strength') else ""),
+    front = [f"**{book_title(book)}** · {page_text(c)}",
              c["name"],
              f'起 p.{c["a"]} "{start}"',
              f'止 p.{c["b"] + 1} "{stop}" 之前' if stop else f"止 读完 p.{c['b']}"]
-    back = [f"{page_text(c)} · {c['name']}" + (f" · {c['strength']}" if c.get("strength") else "")]
+    back = [f"{page_text(c)} · {c['name']}"]
     if book == "ed4dse":
       back.append(f"第 {i + 1} 天 / 共 {len(cards)} 天")
     secs = bk.sections(c["a"], c["b"], heads)

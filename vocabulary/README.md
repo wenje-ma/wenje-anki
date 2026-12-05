@@ -58,7 +58,7 @@ NGSL 与 NAWL 的学习者英文释义仍留在 `data/` 下, 只是不进卡面.
 ```
 Set-Location D:\Anki
 # Add-Type 声明 python313.dll 的 Py_Main, 见 STYLE.md §5
-Py_Main(2, @('python', 'D:\wenje-ma\wenje-anki\vocabulary\anki_deck.py'))
+Py_Main(2, @('python', 'D:\Documents\wenje-anki\vocabulary\anki_deck.py'))
 ```
 
 在 `D:\Anki` 目录下跑系统 Python 3.14 会被同目录 `python313.dll` 劫持, `sqlite3` 直接 ImportError, 跑普通脚本前先 cd 到本目录.

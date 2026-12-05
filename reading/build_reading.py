@@ -11,12 +11,12 @@ import re
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent
-TUT = Path(r"D:\wenje-ma\wenje-codes\toturial")
+TUT = Path(r"D:\Documents\wenje-codes\toturial")
 OUT = ROOT / "reading.tsv"
 
 PDF = {
-  "ed4dse": Path(r"D:\wenje-ma\ed4dse\ED4DSE.pdf"),
-  "ching": Path(r"D:\wenje-ma\wenje-mc\ChingFDK-2023.pdf"),
+  "ed4dse": Path(r"D:\Documents\ed4dse\ED4DSE.pdf"),
+  "ching": Path(r"D:\Documents\wenje-mc\ChingFDK-2023.pdf"),
   "LippmanSB-2013": TUT / "cpp" / "LippmanSB-2013.pdf",
   "MatthesE-2023": TUT / "py" / "MatthesE-2023.pdf",
   "WickhamH-2023": TUT / "r" / "WickhamH-2023.pdf",

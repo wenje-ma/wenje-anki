@@ -172,7 +172,7 @@ def split_seg(name, short, a, b, size, strength=None, recall=None):
   return out
 
 
-def plan_daily(segments, size):
+def plan_daily(segments, size, strength=None):
   """按段表摊平页序, 每 size 页一张卡; 跨章时卡名写 A → B.
 
   页序里有洞 (前言, 空页) 时只走表里列出的页, 洞不补.
@@ -185,7 +185,7 @@ def plan_daily(segments, size):
     j = min(i + size, len(pages)) - 1
     p0, n0, s0 = pages[i]
     p1, n1, _ = pages[j]
-    out.append(dict(name=n0 if n0 == n1 else f"{n0} → {n1}", short=s0, a=p0, b=p1))
+    out.append(dict(name=n0 if n0 == n1 else f"{n0} → {n1}", short=s0, a=p0, b=p1, strength=strength))
     i = j + 1
   if len(out) > 1 and out[-1]["b"] - out[-1]["a"] + 1 < min(5, size):
     out[-2]["b"] = out[-1]["b"]
@@ -280,8 +280,8 @@ def plan(book, books):
 def main():
   books, recall = chapters()
   queue = {
-    "精读": [("ed4dse", plan_daily(ED4DSE, DAILY["ed4dse"])),
-             ("ching", plan_daily(CHING, DAILY["ching"]))],
+    "精读": [("ed4dse", plan_daily(ED4DSE, DAILY["ed4dse"], "精")),
+             ("ching", plan_daily(CHING, DAILY["ching"], "精"))],
     "通读": [(b, plan(b, books)) for b in (
       "HorstmannCS-2024", "RobbinsJN-2025", "LippmanSB-2013", "WickhamH-2023",
       "ChaconS-2014", "MatthesE-2023", "EijkhoutV-2007", "AvigadJ-2026", "BerryK-2026")],

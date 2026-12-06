@@ -20,7 +20,7 @@ TMP = r"C:\Users\wenje\AppData\Local\Temp"
 
 NODE_SRC = r'''
 const fs=require("fs");
-const fix=require("D:/Documents/wenje-anki/mdmath/mdmath_mathfix.js");
+const fix=require("D:/Documents/anki-mdmath/assets/mathfix.js");
 const katex=require(process.argv[4]);
 function html(t){
   let h;

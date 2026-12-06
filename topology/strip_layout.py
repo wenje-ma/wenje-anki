@@ -82,24 +82,8 @@ def delimiter_end(s, i):
     return j if j > i + 1 else min(i + 2, len(s))
 
 
-def strip_span(s):
-    """返回 (新串, 状态)。状态: changed / same / skip:<原因>"""
-    left = len(re.findall(r"\\left(?![A-Za-z])", s))
-    right = len(re.findall(r"\\right(?![A-Za-z])", s))
-    if left != right:
-        return s, "skip:left/right 数量不等"
-    if re.search(r"\\(?:left|right)\s*\.", s):
-        return s, "skip:含隐形定界符 ."
-    if re.search(r"\\middle(?![A-Za-z])", s):
-        return s, "skip:含 \\middle"
-    # 渲染层只配对单竖线 |, 不认范数用的 \|, 删了补不回来 -> 整段留着
-    if re.search(r"\\(?:left|right)\s*\\\|", s):
-        return s, "skip:范数 \\left\\| 无法自动还原"
-    bars = len(re.findall(r"(?<!\\)((?:\\\\)*)\|", s))
-    if bars % 2:
-        return s, "skip:| 个数为奇数"
-
-    # 保护区: 文字参数、可选参数、列格式、\\[..] 的换行参数
+def protected_mask(s):
+    """保护区: 文字参数、可选参数、列格式、\\[..] 的换行参数"""
     n = len(s)
     mask = bytearray(n)
     for m in TEXT_ARG.finditer(s):
@@ -118,6 +102,58 @@ def strip_span(s):
             mask[m.end() - 1:e] = b"\x01" * (e - m.end() + 1)
     for m in BRK_OPT.finditer(s):
         mask[m.start():m.end()] = b"\x01" * (m.end() - m.start())
+    return mask
+
+
+NORM_BAR = re.compile(r"(?<!\\)(?:\\\\)*\\\|")
+
+
+def norm_bars(s):
+    """\\| 按奇偶改成 \\lVert / \\rVert。
+
+    渲染层认 \\lvert \\rvert \\lVert \\rVert 是成对定界符 (会补 \\left \\right),
+    但不认范数用的 \\|, 所以先把 \\| 换成 \\lVert \\rVert, \\left \\right 才删得掉。
+    返回 (新串, 是否成功)。
+    """
+    mask = protected_mask(s)
+    pos = [m.end() - 2 for m in NORM_BAR.finditer(s) if not mask[m.end() - 2]]
+    if len(pos) % 2:
+        return s, False
+    out = []
+    last = 0
+    for k, p in enumerate(pos):
+        out.append(s[last:p])
+        rep = "\\lVert" if k % 2 == 0 else "\\rVert"
+        nxt = s[p + 2] if p + 2 < len(s) else ""
+        if nxt and nxt.isalpha():
+            rep += " "          # \lVertf 会被读成一个命令名
+        out.append(rep)
+        last = p + 2
+    out.append(s[last:])
+    return "".join(out), True
+
+
+def strip_span(s):
+    """返回 (新串, 状态)。状态: changed / same / skip:<原因>"""
+    orig = s
+    left = len(re.findall(r"\\left(?![A-Za-z])", s))
+    right = len(re.findall(r"\\right(?![A-Za-z])", s))
+    if left != right:
+        return s, "skip:left/right 数量不等"
+    if re.search(r"\\(?:left|right)\s*\.", s):
+        return s, "skip:含隐形定界符 ."
+    if re.search(r"\\middle(?![A-Za-z])", s):
+        return s, "skip:含 \\middle"
+    bars = len(re.findall(r"(?<!\\)((?:\\\\)*)\|", s))
+    if bars % 2:
+        return s, "skip:| 个数为奇数"
+
+    s, ok = norm_bars(s)
+    if not ok:
+        return s, "skip:范数 \\| 个数为奇数"
+
+    n = len(s)
+    mask = protected_mask(s)
 
     out = []
     i = 0
@@ -139,7 +175,7 @@ def strip_span(s):
         out.append(s[i])
         i += 1
     new = "".join(out)
-    return new, ("changed" if new != s else "same")
+    return new, ("changed" if new != orig else "same")
 
 
 def math_spans(text):

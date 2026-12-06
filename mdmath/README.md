@@ -45,12 +45,14 @@ python strip_layout.py --tsv FILE --apply   # 只洗一个 tsv
 
 - 该段 `\left` 与 `\right` 数量不等（不是人工配好的对）
 - 含 `\left.` / `\right.`（隐形定界符）或 `\middle`
-- 含 `\left\|` / `\right\|`（范数双竖线）：渲染层只配对单竖线 `|`，不认 `\|`，删了就变回固定高度
 - 未转义 `|` 个数为奇数（奇偶配对会错位）
+- `\|` 个数为奇数（见下）
 
-改完拿 `..\topology\verify_strip.py` 复验：它把旧段和新段**都过一遍 `mdmathFix`**，比的是最终送给 KaTeX 的 tex；两者相等才算渲染等价。
+范数双竖线顺手做改写：`\|` 按奇偶换成 `\lVert` / `\rVert`。渲染层的成对定界符表里有 `\lvert` `\rvert` `\lVert` `\rVert`，但没有 `\|`（`\|` 只走单竖线那条奇偶配对，而它被排除在外），所以 `\left\|f_n-f_m\right\|` 写成 `\lVert f_n-f_m\rVert` 才能重新长出 `\left`/`\right`。注意替换后紧跟字母时要补一个空格，否则 `\lVertf` 会被读成一个命令名——踩过这个坑。
 
-2026-12-06 实跑：`\left`/`\right` 各 570 → 各 10（只剩 6 个范数段），`\overline` 19 → 0（改回 `\bar`，渲染时自动变回 `\overline`），886 个公式段渲染等价 0 处不符。
+改完拿 `..\topology\verify_strip.py` 复验：它把旧段和新段都过一遍 `mdmathFix`，再**用 Anki 自带的那份 KaTeX 各自渲染成 HTML**，剥掉只存源码的 `<annotation>` 后逐字节比。相等就说明画出来一模一样。
+
+2026-12-06 实跑：`\left`/`\right` 各 570 → 0，`\overline` 19 → 0（改回 `\bar`），`\|` 14 → 0（改写成 7 对 `\lVert`/`\rVert`），886 个公式段 KaTeX 输出逐字节相同、0 处不符、0 处报错。
 
 ## 与另外两条路的关系
 

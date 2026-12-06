@@ -31,6 +31,27 @@ Anki 必须关掉才能写库。装完重开 Anki，任意一张拓扑卡即可�
 
 开关在 `mdmath_mathfix.js` 顶部：`AUTO_DELIM`、`AUTO_BAR`、`ACCENT_WIDE`、`BRACE_LT`。
 
+## 字段里不必再写这些
+
+装上以后，`Front` / `Back` 里**不需要**再出现 `\left` `\right` `\widehat` `\widetilde` `\overline`——写了也不会坏，只是冗余。历史遗留用 `..\topology\strip_layout.py` 清：
+
+```
+python strip_layout.py           # 报告会删多少
+python strip_layout.py --apply   # 改集合 + 重写 cards.tsv（先备份集合）
+python strip_layout.py --tsv FILE --apply   # 只洗一个 tsv
+```
+
+它只删能安全还原的部分，遇到下列情况整段跳过并在统计里报出来：
+
+- 该段 `\left` 与 `\right` 数量不等（不是人工配好的对）
+- 含 `\left.` / `\right.`（隐形定界符）或 `\middle`
+- 含 `\left\|` / `\right\|`（范数双竖线）：渲染层只配对单竖线 `|`，不认 `\|`，删了就变回固定高度
+- 未转义 `|` 个数为奇数（奇偶配对会错位）
+
+改完拿 `..\topology\verify_strip.py` 复验：它把旧段和新段**都过一遍 `mdmathFix`**，比的是最终送给 KaTeX 的 tex；两者相等才算渲染等价。
+
+2026-12-06 实跑：`\left`/`\right` 各 570 → 各 10（只剩 6 个范数段），`\overline` 19 → 0（改回 `\bar`，渲染时自动变回 `\overline`），886 个公式段渲染等价 0 处不符。
+
 ## 与另外两条路的关系
 
 | 场景 | 谁负责 |

@@ -201,67 +201,67 @@ CARDS = [
 
 ("pde::4",
  r"<br><br>- 全直线上的 $u_{tt}-a^2u_{xx}=0$ 怎么求通解?"
- r"<br><br>- 特征线为什么是 $x\\pm at=C$?"
+ r"<br><br>- 特征线为什么是 $x\pm at=C$?"
  r"<br><br>- 通解 $u=F(x+at)+G(x-at)$ 里两项各往哪边走?"
  r"<br><br>- 再加初始条件, 自由度是怎么被钉死的?",
  r"- 方程是二阶双曲型, 特征方程给两族实特征线 $x+at=C_1$ 与 $x-at=C_2$; 取 $y=x+at$, $s=x-at$ 后 $U_{ys}=0$, 故 $U=F(y)+G(s)$."
- r"<br><br>- $F(x+at)$ 沿 $\\frac{dx}{dt}=-a$ 取定值, 是左行波; $G(x-at)$ 沿 $\\frac{dx}{dt}=a$ 取定值, 是右行波. 波形只平移, 不变形."
- r"<br><br>- 初始条件给 $F+G=\\varphi$ 与 $aF'-aG'=\\psi$, 两式恰定住 $F'$ 与 $G'$; 积分后各带一个常数, 相加时消掉, 故通解差一个常数不影响定解问题."),
+ r"<br><br>- $F(x+at)$ 沿 $\frac{dx}{dt}=-a$ 取定值, 是左行波; $G(x-at)$ 沿 $\frac{dx}{dt}=a$ 取定值, 是右行波. 波形只平移, 不变形."
+ r"<br><br>- 初始条件给 $F+G=\varphi$ 与 $aF'-aG'=\psi$, 两式恰定住 $F'$ 与 $G'$; 积分后各带一个常数, 相加时消掉, 故通解差一个常数不影响定解问题."),
 
 ("pde::4",
- r"<br><br>- d'Alembert 公式里 $\\frac12$ 与 $\\frac1{2a}$ 各从哪来?"
- r"<br><br>- 为什么 $\\varphi(x+at)$ 与 $\\varphi(x-at)$ 各占一半?"
+ r"<br><br>- d'Alembert 公式里 $\frac12$ 与 $\frac1{2a}$ 各从哪来?"
+ r"<br><br>- 为什么 $\varphi(x+at)$ 与 $\varphi(x-at)$ 各占一半?"
  r"<br><br>- 初始速度的贡献为什么写成积分?",
- r"- 由 $F'=\\frac1{2a}(a\\varphi'+\\psi)$ 与 $G'=\\frac1{2a}(a\\varphi'-\\psi)$, $\\frac12$ 来自 $F+G=\\varphi$ 的均分, $\\frac1{2a}$ 里那个 $\\frac1a$ 来自 $aF'-aG'=\\psi$ 的波速: 波速越大, 同样的速度初值对应的位移越小."
- r"<br><br>- 位移初值的两项是特征线上回推的两点 $x\\pm at$, 各取一半, 因为左行波只带 $x+at$ 处的值, 右行波只带 $x-at$ 处的值."
+ r"- 由 $F'=\frac1{2a}(a\varphi'+\psi)$ 与 $G'=\frac1{2a}(a\varphi'-\psi)$, $\frac12$ 来自 $F+G=\varphi$ 的均分, $\frac1{2a}$ 里那个 $\frac1a$ 来自 $aF'-aG'=\psi$ 的波速: 波速越大, 同样的速度初值对应的位移越小."
+ r"<br><br>- 位移初值的两项是特征线上回推的两点 $x\pm at$, 各取一半, 因为左行波只带 $x+at$ 处的值, 右行波只带 $x-at$ 处的值."
  r"<br><br>- 速度初值要在特征区间 $[x-at,x+at]$ 上累积, 故为积分; 区间外的初值对此点无影响, 这就是有限传播速度."),
 
 ("pde::4",
  r"<br><br>- 依赖区域, 影响区域, 决定区域三者的方向为什么不同?"
- r"<br><br>- 决定区域为什么是 $x_1+at\\le x\\le x_2-at$?"
+ r"<br><br>- 决定区域为什么是 $x_1+at\le x\le x_2-at$?"
  r"<br><br>- 有限传播速度排除了什么?",
  r"- 依赖区域与特征三角形往回看, 是解读初值的方向; 影响区域往前看, 是初值能到哪; 决定区域是影响区域的反向陈述, 特征三角形整块落在 $[x_1,x_2]$ 上方时解被这段初值锁死."
- r"<br><br>- 两条斜边就是斜率 $\\pm\\frac1a$ 的特征线 $x=x_1+at$ 与 $x=x_2-at$; 随 $t$ 增大区域收窄, 到 $t=\\frac{x_2-x_1}{2a}$ 缩成一点, 再往后不存在."
+ r"<br><br>- 两条斜边就是斜率 $\pm\frac1a$ 的特征线 $x=x_1+at$ 与 $x=x_2-at$; 随 $t$ 增大区域收窄, 到 $t=\frac{x_2-x_1}{2a}$ 缩成一点, 再往后不存在."
  r"<br><br>- 排除的是无限传播速度: 初值在一处改动, 影响只及光锥内. 热方程没有这条, 一处改动立刻影响全空间."),
 
 ("pde::4",
  r"<br><br>- 两条特征线上给数据 (Darboux 问题) 怎么定解?"
- r"<br><br>- 为什么改设 $u=F(t+\\frac xa)+G(t-\\frac xa)$?"
- r"<br><br>- 相容性条件 $\\varphi(0)=\\psi(0)$ 少了会怎样?",
- r"- 边界 $x=0$ 与 $x=at$ 本身就是特征线; 换到 $t\\pm\\frac xa$ 坐标, 两条边界分别化为 $F(t)+G(t)=\\varphi(t)$ 与 $F(2t)+G(0)=\\psi(t)$, 每个方程只含一个未知函数."
- r"<br><br>- 解得 $F(t)=\\psi(\\frac t2)-G(0)$, $G(t)=\\varphi(t)-\\psi(\\frac t2)+G(0)$, 相加得 $u=\\varphi(t-\\frac xa)+\\psi(\\frac12(t+\\frac xa))-\\psi(\\frac12(t-\\frac xa))$; $G(0)$ 在相加时消掉, 与通解差常数的自由度一致."
+ r"<br><br>- 为什么改设 $u=F(t+\frac xa)+G(t-\frac xa)$?"
+ r"<br><br>- 相容性条件 $\varphi(0)=\psi(0)$ 少了会怎样?",
+ r"- 边界 $x=0$ 与 $x=at$ 本身就是特征线; 换到 $t\pm\frac xa$ 坐标, 两条边界分别化为 $F(t)+G(t)=\varphi(t)$ 与 $F(2t)+G(0)=\psi(t)$, 每个方程只含一个未知函数."
+ r"<br><br>- 解得 $F(t)=\psi(\frac t2)-G(0)$, $G(t)=\varphi(t)-\psi(\frac t2)+G(0)$, 相加得 $u=\varphi(t-\frac xa)+\psi(\frac12(t+\frac xa))-\psi(\frac12(t-\frac xa))$; $G(0)$ 在相加时消掉, 与通解差常数的自由度一致."
  r"<br><br>- 少这条, 两条边界在角点 $(0,0)$ 给出的值不同, 解在角点断裂, 只在区域内部是古典解."),
 
 ("pde::4",
  r"<br><br>- Duhamel 原理为什么把非齐次项搬到初速度上?"
- r"<br><br>- $u=\\int_0^tw\\,\\mathrm d\\tau$ 上限求导为什么不多出一项?"
+ r"<br><br>- $u=\int_0^tw\,\mathrm d\tau$ 上限求导为什么不多出一项?"
  r"<br><br>- 与常微分方程的常数变易法是什么关系?",
- r"- 记 $w(x,t;\\tau)$ 是齐次方程以 $f(x,\\tau)$ 为瞬时初速度的解: $w(x,\\tau;\\tau)=0$, $w_t(x,\\tau;\\tau)=f(x,\\tau)$. 一个冲量的效果按齐次方程演化, $t$ 时刻的结果是全部冲量的叠加."
- r"<br><br>- 上限求导带出的项是 $w(x,t;t)$, 而 $w(x,\\tau;\\tau)=0$ 使这一项为零; 若初位移不为零, 这里就多出非零项, 公式要加一项."
- r"<br><br>- $w_t(x,t;t)=f(x,t)$ 使 $u_{tt}$ 里多出的那一项正好补上源项. 这与 $y''+\\omega^2y=f$ 的 $\\int_0^t\\sin\\omega(t-\\tau)f(\\tau)\\,\\mathrm d\\tau$ 同源, 只是把标量响应换成算子 $\\mathrm e^{(t-\\tau)a^2\\Delta}$."),
+ r"- 记 $w(x,t;\tau)$ 是齐次方程以 $f(x,\tau)$ 为瞬时初速度的解: $w(x,\tau;\tau)=0$, $w_t(x,\tau;\tau)=f(x,\tau)$. 一个冲量的效果按齐次方程演化, $t$ 时刻的结果是全部冲量的叠加."
+ r"<br><br>- 上限求导带出的项是 $w(x,t;t)$, 而 $w(x,\tau;\tau)=0$ 使这一项为零; 若初位移不为零, 这里就多出非零项, 公式要加一项."
+ r"<br><br>- $w_t(x,t;t)=f(x,t)$ 使 $u_{tt}$ 里多出的那一项正好补上源项. 这与 $y''+\omega^2y=f$ 的 $\int_0^t\sin\omega(t-\tau)f(\tau)\,\mathrm d\tau$ 同源, 只是把标量响应换成算子 $\mathrm e^{(t-\tau)a^2\Delta}$."),
 
 ("pde::4",
  r"<br><br>- 半无界问题为什么奇延拓 (Neumann 边界为什么改用偶延拓)?"
- r"<br><br>- $x\\ge at$ 与 $x&lt;at$ 两段的公式为什么不同?"
+ r"<br><br>- $x\ge at$ 与 $x&lt;at$ 两段的公式为什么不同?"
  r"<br><br>- 角点要几条相容性条件?",
- r"- 奇延拓使延拓后的初值在 $x=0$ 处给出的解恒为零, 偶延拓使 $u_x(0,t)\\equiv0$; 边界条件被翻译成初值关于 $x=0$ 的对称性. 非齐次方程还要把 $f$ 关于 $x$ 一并奇延拓."
- r"<br><br>- $x\\ge at$ 时特征三角形不过 $x=0$, 公式与全直线相同; $x&lt;at$ 时 $x-at&lt;0$, 要用延拓值, 于是出现 $-\\varphi(at-x)$ 与 $[at-x,at+x]$ 上的积分, 那是反射波, 奇延拓使它变号."
- r"<br><br>- 三条: $\\varphi(0)=g(0)$, $\\psi(0)=g'(0)$, $g''(0)-a^2\\varphi''(0)=f(0,0)$, 分别是 $C$, $C^1$, $C^2$ 在角点的连续性要求; 非齐次边界先令 $v=u-g(t)$ 化回齐次."),
+ r"- 奇延拓使延拓后的初值在 $x=0$ 处给出的解恒为零, 偶延拓使 $u_x(0,t)\equiv0$; 边界条件被翻译成初值关于 $x=0$ 的对称性. 非齐次方程还要把 $f$ 关于 $x$ 一并奇延拓."
+ r"<br><br>- $x\ge at$ 时特征三角形不过 $x=0$, 公式与全直线相同; $x&lt;at$ 时 $x-at&lt;0$, 要用延拓值, 于是出现 $-\varphi(at-x)$ 与 $[at-x,at+x]$ 上的积分, 那是反射波, 奇延拓使它变号."
+ r"<br><br>- 三条: $\varphi(0)=g(0)$, $\psi(0)=g'(0)$, $g''(0)-a^2\varphi''(0)=f(0,0)$, 分别是 $C$, $C^1$, $C^2$ 在角点的连续性要求; 非齐次边界先令 $v=u-g(t)$ 化回齐次."),
 
 ("pde::4",
  r"<br><br>- 三维球对称的情形为什么能靠 $v=rw$ 压成一维波动方程?"
  r"<br><br>- 球面平均 $U(r,t)$ 满足什么方程, 哪一步用散度定理?"
- r"<br><br>- 最后为什么令 $r\\to0$ 再取极限?",
- r"- $v_{rr}=2w_r+rw_{rr}=r(w_{rr}+\\frac2rw_r)=r\\Delta w$, 径向 Laplace 算子里那个 $\\frac2r$ 被 $r$ 正好乘掉, 故 $w_{tt}=a^2\\Delta w$ 等价于 $v_{tt}=a^2v_{rr}$."
- r"<br><br>- $U_r$ 先把球面平均对内半径求导, 用 $\\frac{y-x}{r}$ 作外法向写成通量, 再用散度定理换成 $\\Delta u$ 的体积分, 代 $\\Delta u=\\frac{u_{tt}}{a^2}$ 后得 $(rU)_{tt}=a^2(rU)_{rr}$, 即 $\\bar U=rU$ 满足一维波动方程."
- r"<br><br>- $\\bar U(0,t)=0$ 且 $\\bar U(r,0)=0$, 于是半无界问题的解在 $0&lt;r\\le at$ 上是 $\\frac1{2a}\\int_{at-r}^{at+r}\\Psi$, 而 $u=\\lim_{r\\to0}\\frac{\\bar U}r$ 由 $\\bar U$ 在原点附近线性于 $r$ 得到, 结果为 $\\frac1{4\\pi a^2t}\\int_{\\partial B_{at}(x)}\\psi\\,\\mathrm dS$."),
+ r"<br><br>- 最后为什么令 $r\to0$ 再取极限?",
+ r"- $v_{rr}=2w_r+rw_{rr}=r(w_{rr}+\frac2rw_r)=r\Delta w$, 径向 Laplace 算子里那个 $\frac2r$ 被 $r$ 正好乘掉, 故 $w_{tt}=a^2\Delta w$ 等价于 $v_{tt}=a^2v_{rr}$."
+ r"<br><br>- $U_r$ 先把球面平均对内半径求导, 用 $\frac{y-x}{r}$ 作外法向写成通量, 再用散度定理换成 $\Delta u$ 的体积分, 代 $\Delta u=\frac{u_{tt}}{a^2}$ 后得 $(rU)_{tt}=a^2(rU)_{rr}$, 即 $\bar U=rU$ 满足一维波动方程."
+ r"<br><br>- $\bar U(0,t)=0$ 且 $\bar U(r,0)=0$, 于是半无界问题的解在 $0&lt;r\le at$ 上是 $\frac1{2a}\int_{at-r}^{at+r}\Psi$, 而 $u=\lim_{r\to0}\frac{\bar U}r$ 由 $\bar U$ 在原点附近线性于 $r$ 得到, 结果为 $\frac1{4\pi a^2t}\int_{\partial B_{at}(x)}\psi\,\mathrm dS$."),
 
 ("pde::4",
- r"<br><br>- Kirchhoff 公式为什么只积在球面 $\\partial B_{at}(x)$ 上?"
- r"<br><br>- $(y-x)\\cdot\\nabla\\varphi$ 这一项从哪来?"
+ r"<br><br>- Kirchhoff 公式为什么只积在球面 $\partial B_{at}(x)$ 上?"
+ r"<br><br>- $(y-x)\cdot\nabla\varphi$ 这一项从哪来?"
  r"<br><br>- 三维与二维在扰动过后有什么差别?",
- r"- 初始速度项由球面平均直接给出 $\\frac1{4\\pi a^2t}\\int\\psi\\,\\mathrm dS$; 初始位移项按 $u=w_t^{\\varphi}$ 处理, 球面半径 $at$ 随时间胀大, 对 $t$ 求导必分两项."
- r"<br><br>- 一项是球面上的 $\\varphi$, 另一项来自 $\\partial_t(at)=a$ 与 $z\\cdot\\nabla\\varphi$ 的乘积, 换回 $y$ 即 $(y-x)\\cdot\\nabla\\varphi$; 这就是球面扩张带来的方向导数项."
+ r"- 初始速度项由球面平均直接给出 $\frac1{4\pi a^2t}\int\psi\,\mathrm dS$; 初始位移项按 $u=w_t^{\varphi}$ 处理, 球面半径 $at$ 随时间胀大, 对 $t$ 求导必分两项."
+ r"<br><br>- 一项是球面上的 $\varphi$, 另一项来自 $\partial_t(at)=a$ 与 $z\cdot\nabla\varphi$ 的乘积, 换回 $y$ 即 $(y-x)\cdot\nabla\varphi$; 这就是球面扩张带来的方向导数项."
  r"<br><br>- 只读球面说明扰动过后不留尾: 球面扫过的点解归零. 二维的相应公式要积到球体 $B_{at}(x)$ 上, 留下尾波, 本讲未涉及."),
 
 # ---------------- 第 5 章 ----------------

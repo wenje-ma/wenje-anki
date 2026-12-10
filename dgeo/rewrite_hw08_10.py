@@ -3,7 +3,7 @@
 CARDS = [
 (1796611504180,
 r"""**week8 · 2.1 (由第一基本形式求 Gauss 曲率)**<br><br>已知曲面的第一基本形式, 求 Gauss 曲率:<br><br>- $\mathrm{I}=dudu+u^{2}dvdv$;<br><br>- $\mathrm{I}=dudu+\sin^{2}u\,dvdv$;<br><br>- $\mathrm{I}=\frac{dudu+dvdv}{(c+u^{2}+v^{2})^{2}}$;<br><br>- $\mathrm{I}=dudu+2\cos\theta\,dudv+dvdv$ ($\theta$ 是常数).""",
-r"""四个都是正交网, 一律用正交网下的曲率公式<br><br>$K=-\frac{1}{\sqrt{g_{11}g_{22}}}\Big(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}}\Big)$,<br><br>它是绝妙定理"$K$ 只由 $I$ 决定"的可计算形态.<br><br>- $g_{11}=1$, $g_{22}=u^2$: 第二个括号里是 $\partial_1(1)=0$, 第一个括号也含 $\partial_2$ 常数的项, 故 $K=0$, 这是平面极坐标的度量.<br><br>- $g_{11}=1$, $g_{22}=\sin^2u$: $\partial_1\sqrt{g_{22}}=\cos{}u$, 再求一次导得 $-\sin{}u$, 除以 $\sqrt{g_{11}g_{22}}=\sin{}u$ 得 $K=1$, 即单位球面.<br><br>- 令 $\lambda=(c+u^2+v^2)^{-1}$, 度量是等温形式 $\lambda^2(du^2+dv^2)$, 用 $K=-\frac{1}{\lambda^2}\Delta\ln\lambda$. 由 $\Delta\ln(c+u^2+v^2)=\frac{4c}{(c+u^2+v^2)^2}$ 得 $K=4c$.<br><br>- $g$ 是常矩阵, 六个 Christoffel 符号全为零, 故 $K=0$; 这是圆柱面展开后的度量, 与平面极坐标的度量一样平坦."""),
+r"""四个都是正交网, 一律用正交网下的曲率公式<br><br>$K=-\frac{1}{\sqrt{g_{11}g_{22}}}(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})$,<br><br>它是绝妙定理"$K$ 只由 $I$ 决定"的可计算形态.<br><br>- $g_{11}=1$, $g_{22}=u^2$: 第二个括号里是 $\partial_1(1)=0$, 第一个括号也含 $\partial_2$ 常数的项, 故 $K=0$, 这是平面极坐标的度量.<br><br>- $g_{11}=1$, $g_{22}=\sin^2u$: $\partial_1\sqrt{g_{22}}=\cos{}u$, 再求一次导得 $-\sin{}u$, 除以 $\sqrt{g_{11}g_{22}}=\sin{}u$ 得 $K=1$, 即单位球面.<br><br>- 令 $\lambda=(c+u^2+v^2)^{-1}$, 度量是等温形式 $\lambda^2(du^2+dv^2)$, 用 $K=-\frac{1}{\lambda^2}\Delta\ln\lambda$. 由 $\Delta\ln(c+u^2+v^2)=\frac{4c}{(c+u^2+v^2)^2}$ 得 $K=4c$.<br><br>- $g$ 是常矩阵, 六个 Christoffel 符号全为零, 故 $K=0$; 这是圆柱面展开后的度量, 与平面极坐标的度量一样平坦."""),
 
 (1796611504182,
 r"""**week8 · 2.2 (第一基本形式成比例的两个曲面)**<br><br>设两个曲面 $S$ 和 $\tilde{S}$ 的第一基本形式满足 $\mathrm{I}=\lambda\tilde{\mathrm{I}}$ ($\lambda&gt;0$, 常数), 证明: $K=\frac{1}{\lambda}\tilde{K}$.""",
@@ -15,7 +15,7 @@ r"""绝妙定理说 $K$ 是内蕴量, 等距变换保持 $K$, 所以只要各算
 
 (1796611504190,
 r"""**week8 · 2.9 (切向量场沿曲线平行的充要条件)**<br><br>设曲面 $S$ 的参数表示为 $r=r(u^{1},u^{2})$, 证明: 切向量场 $v=\frac{r_1}{\sqrt{E}}$ 沿曲线 $C:(u^{1}(t),u^{2}(t))$ 平行的充要条件是: 沿着 $C$ 有 $\Gamma^{2}_{1\alpha}\frac{du^{\alpha}}{dt}=0$.""",
-r"""把 $v$ 写成参数分量 $V^1=\frac{1}{\sqrt{E}}$, $V^2=0$, 代入平行移动方程 $\frac{dV^k}{dt}+\Gamma^k{}_{\alpha\beta}V^\alpha\frac{du^\beta}{dt}=0$, 得到两个式子.<br><br>- $k=2$ 的式子: $\frac{d}{dt}0+\Gamma^2{}_{1\alpha}\cdot\frac{1}{\sqrt{E}}\cdot\frac{du^\alpha}{dt}=0$, 约去 $\frac{1}{\sqrt{E}}$ 正是 $\Gamma^2{}_{1\alpha}\frac{du^\alpha}{dt}=0$, 即题给条件.<br><br>- $k=1$ 的式子: $\big(\frac{1}{\sqrt{E}}\big)'=-\frac{\dot{E}}{2E^{3/2}}=-\frac{E_\alpha\dot{u}^\alpha}{2E^{3/2}}$, 而正交参数下 $\Gamma^1{}_{1\alpha}=\frac{E_\alpha}{2E}$, 故第二项是 $\frac{E_\alpha\dot{u}^\alpha}{2E^{3/2}}$, 两项恰好相消, 这一式自动成立.<br><br>于是"充要"两半都齐: 条件成立则两个分量方程都为零, $v$ 平行; 反之 $v$ 平行则 $k=2$ 的式子成立. 直观上, 这就是"沿曲线保持与 $u$ 线同向"的条件, 与"沿测地线的切向场平行"是同一类现象."""),
+r"""把 $v$ 写成参数分量 $V^1=\frac{1}{\sqrt{E}}$, $V^2=0$, 代入平行移动方程 $\frac{dV^k}{dt}+\Gamma^k{}_{\alpha\beta}V^\alpha\frac{du^\beta}{dt}=0$, 得到两个式子.<br><br>- $k=2$ 的式子: $\frac{d}{dt}0+\Gamma^2{}_{1\alpha}\cdot\frac{1}{\sqrt{E}}\cdot\frac{du^\alpha}{dt}=0$, 约去 $\frac{1}{\sqrt{E}}$ 正是 $\Gamma^2{}_{1\alpha}\frac{du^\alpha}{dt}=0$, 即题给条件.<br><br>- $k=1$ 的式子: $(\frac{1}{\sqrt{E}})'=-\frac{\dot{E}}{2E^{3/2}}=-\frac{E_\alpha\dot{u}^\alpha}{2E^{3/2}}$, 而正交参数下 $\Gamma^1{}_{1\alpha}=\frac{E_\alpha}{2E}$, 故第二项是 $\frac{E_\alpha\dot{u}^\alpha}{2E^{3/2}}$, 两项恰好相消, 这一式自动成立.<br><br>于是"充要"两半都齐: 条件成立则两个分量方程都为零, $v$ 平行; 反之 $v$ 平行则 $k=2$ 的式子成立. 直观上, 这就是"沿曲线保持与 $u$ 线同向"的条件, 与"沿测地线的切向场平行"是同一类现象."""),
 
 (1796611504200,
 r"""**week9 · 1.11 (旋转面上纬线的测地曲率)**<br><br>求旋转曲面上纬线的测地曲率.""",
@@ -38,6 +38,6 @@ r"""**week10 · 1.21 (负曲率曲面上测地线不再相交)**<br><br>设 $r:D
 r"""(1) 反证: 设两条测地线从 $P$ 出发, 在另一点 $Q$ 再次相交. 由于 $D$ 单连通, 它们围成的区域 $A$ 可以由 $D$ 中的一片曲面给出.<br><br>- 在 $A$ 上用 Gauss-Bonnet 的内角形式: $\iint_A K\,dA=\beta_P+\beta_Q-\pi$, 其中 $\beta_P,\beta_Q$ 是 $A$ 在 $P,Q$ 处的内角; 边界积分项为零, 因为两条边界弧都是测地线, $k_g=0$.<br><br>- 由 $K&lt;0$ 得左端为负, 故 $\beta_P+\beta_Q&lt;\pi$.<br><br>- 但两条从 $P$ 出发又在 $Q$ 相遇的测地线, 在 $P$ 处的张角与在 $Q$ 处的张角是同一对切线的交角, 一个在区域内侧一个在外侧, 二者互补, 故 $\beta_P+\beta_Q=\pi$, 与上一步矛盾.<br><br>所以两条测地线只能相交一次. 对照: 球面上经线在南北极两次相交, 正是 $K&gt;0$ 时允许的现象."""),
 
 (1796611504232,
-r"""**week10 · 2.3 (双锥面不是正则曲面)**<br><br>证明: 以原点为顶点的双叶锥面, 即集合 $\{(x,y,z)\in\mathbf{R}^3\mid{}x^2+y^2-z^2=0\}$, 不是正则曲面.""",
+r"""**week10 · 2.3 (双锥面不是正则曲面)**<br><br>证明: 以原点为顶点的双叶锥面, 即集合 $\{(x,y,z)\in\mathbb{R}^3\mid{}x^2+y^2-z^2=0\}$, 不是正则曲面.""",
 r"""(1) 看集合的形状: $x^2+y^2=z^2$ 在原点附近是上锥与下锥两叶, 只在原点相接; 除原点外每一点附近都是光滑的锥面片, 问题只出在顶点.<br><br>- 反证: 若它是正则曲面, 则存在原点附近的参数邻域 $U$ 与 $\mathbb{R}^2$ 中开集 $V$ 的同胚, 把原点送到某点 $q\in{}V$.<br><br>- 数连通分支: $U\setminus\{\text{原点}\}$ 分成上下两叶, 是两个连通分支; 而 $V\setminus\{q\}$ 是开圆盘挖去一点, 仍然连通.<br><br>- 同胚保持连通分支数, 两边不一致, 矛盾. 故双锥面在原点处不是正则曲面.<br><br>要点: 正则性的失效往往在锥顶、交线、切点这些位置, 检验的工具是局部拓扑不变量 (连通分支数), 而不是直接算偏导."""),
 ]

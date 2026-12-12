@@ -11,8 +11,9 @@ DECK, OUT = sys.argv[1], sys.argv[2]
 d = tempfile.mkdtemp()
 p = os.path.join(d, "c.anki2")
 shutil.copy2(COL, p)
-if os.path.exists(COL + "-wal"):
-    shutil.copy2(COL + "-wal", p + "-wal")
+for suf in ("-wal", "-shm"):
+    if os.path.exists(COL + suf):
+        shutil.copy2(COL + suf, p + suf)
 con = sqlite3.connect(p)
 con.create_collation("unicase", lambda a, b: (a.lower() > b.lower()) - (a.lower() < b.lower()))
 did = con.execute("select id from decks where name=?", (DECK,)).fetchone()[0]
